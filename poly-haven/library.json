@@ -1,0 +1,766 @@
+{
+ "format": 1,
+ "models": {
+  "armchair": {
+   "name": "Armchair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    820.4,
+    1023.0,
+    986.6
+   ],
+   "triangles": 5000,
+   "bytes": 937428,
+   "sha256": "592eddb845a0cbfb5dab3180504630761a82b5417eaf3e1bbff8e3de7d860738",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"modern_arm_chair_01\" by Vibrant Nordic, on Poly Haven.",
+   "source": "modern_arm_chair_01",
+   "by": "Vibrant Nordic",
+   "link": "https://polyhaven.com/a/modern_arm_chair_01"
+  },
+  "lounge_chair": {
+   "name": "Lounge chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    1008.7,
+    1169.1,
+    1190.4
+   ],
+   "triangles": 4999,
+   "bytes": 836008,
+   "sha256": "9b979a7729d5ce9529f2a9643703a863d942f4b09689fbbf89c39bfc05367806",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"mid_century_lounge_chair\" by Kuutti Siitonen, on Poly Haven.",
+   "source": "mid_century_lounge_chair",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/mid_century_lounge_chair"
+  },
+  "classic_armchair": {
+   "name": "Classic armchair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    848.2,
+    1065.3,
+    765.5
+   ],
+   "triangles": 5000,
+   "bytes": 399452,
+   "sha256": "6344151ff20d5c92146e78f6582777d79e759af1006a355870f68d244b35b89f",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"ArmChair_01\" by Kirill Sannikov, on Poly Haven.",
+   "source": "ArmChair_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/ArmChair_01"
+  },
+  "rocking_chair": {
+   "name": "Rocking chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    707.6,
+    994.6,
+    833.7
+   ],
+   "triangles": 5000,
+   "bytes": 347344,
+   "sha256": "326d33fcfe293a5ad0bae9765f0a3246edef147e82f9d42cbb180f37537192a9",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"Rockingchair_01\" by Jorge Camacho, on Poly Haven.",
+   "source": "Rockingchair_01",
+   "by": "Jorge Camacho",
+   "link": "https://polyhaven.com/a/Rockingchair_01"
+  },
+  "dining_chair": {
+   "name": "Dining chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    433.2,
+    973.2,
+    576.8
+   ],
+   "triangles": 2998,
+   "bytes": 132384,
+   "sha256": "ccfdb63e19c03f89303a9fcf1b14996e38426a66362eec727671450f37f764e9",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"dining_chair_02\" by James Ray Cock, on Poly Haven.",
+   "source": "dining_chair_02",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/dining_chair_02"
+  },
+  "ottoman": {
+   "name": "Ottoman",
+   "group": "Seating",
+   "type": "box",
+   "size": [
+    884.6,
+    624.3,
+    621.1
+   ],
+   "triangles": 4240,
+   "bytes": 320964,
+   "sha256": "0a48260a1dacfcdd8412b24995b754e00b941847e1701464fabdb1c4e3365512",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"Ottoman_01\" by Caspian Fortune, on Poly Haven.",
+   "source": "Ottoman_01",
+   "by": "Caspian Fortune",
+   "link": "https://polyhaven.com/a/Ottoman_01"
+  },
+  "round_coffee_table": {
+   "name": "Round coffee table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1301.3,
+    491.0,
+    1301.3
+   ],
+   "triangles": 4044,
+   "bytes": 631436,
+   "sha256": "070938b0ae46c0e62e9f9bad49887e2147e62bc1dc60a10de3569aaebe6b6057",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"coffee_table_round_01\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "coffee_table_round_01",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/coffee_table_round_01"
+  },
+  "stone_coffee_table": {
+   "name": "Stone coffee table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1201.8,
+    390.0,
+    600.0
+   ],
+   "triangles": 4504,
+   "bytes": 603412,
+   "sha256": "c346fe88b94c1a15e3efed9ed320f2cf38cba523b6073122135a6123877aa6f8",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"modern_coffee_table_01\" by Amin, on Poly Haven.",
+   "source": "modern_coffee_table_01",
+   "by": "Amin",
+   "link": "https://polyhaven.com/a/modern_coffee_table_01"
+  },
+  "side_table": {
+   "name": "Side table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    550.0,
+    550.7,
+    450.0
+   ],
+   "triangles": 2756,
+   "bytes": 173600,
+   "sha256": "2ee58f575efc3aa8353424d24eb8eb03a95ec463fbed9d3974a0527f2d7789bf",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"side_table_01\" by James Ray Cock, on Poly Haven.",
+   "source": "side_table_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/side_table_01"
+  },
+  "plant_stand": {
+   "name": "Plant stand",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    383.8,
+    761.1,
+    383.7
+   ],
+   "triangles": 2500,
+   "bytes": 137388,
+   "sha256": "7e67975dc0352014a6c87308c7741bd8c9c5707f302f7db2065177e9d2cd675a",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"side_table_tall_01\" by James Ray Cock, on Poly Haven.",
+   "source": "side_table_tall_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/side_table_tall_01"
+  },
+  "wooden_table": {
+   "name": "Wooden table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1134.4,
+    799.5,
+    706.0
+   ],
+   "triangles": 196,
+   "bytes": 245064,
+   "sha256": "52e5aa70477b8582947cd8d2a2ee6d86f4513fbb187baee9c942d22d8af751cf",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wooden_table_02\" by Serhii Khromov, on Poly Haven.",
+   "source": "wooden_table_02",
+   "by": "Serhii Khromov",
+   "link": "https://polyhaven.com/a/wooden_table_02"
+  },
+  "round_table": {
+   "name": "Round table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1049.5,
+    753.4,
+    1049.5
+   ],
+   "triangles": 3999,
+   "bytes": 289676,
+   "sha256": "e8bf731402e21664bd7b73eaa7fa2cdeb5039f1f3b12c0736b2a249957109655",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"round_wooden_table_01\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "round_wooden_table_01",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/round_wooden_table_01"
+  },
+  "sideboard": {
+   "name": "Sideboard",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    2440.0,
+    680.1,
+    520.4
+   ],
+   "triangles": 6000,
+   "bytes": 1087300,
+   "sha256": "6297d8f36f4aa53c5ed9feb4f843189694a63785ef5145e926f743de3d507d22",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"modern_wooden_cabinet\" by Patrik Pangerl, on Poly Haven.",
+   "source": "modern_wooden_cabinet",
+   "by": "Patrik Pangerl",
+   "link": "https://polyhaven.com/a/modern_wooden_cabinet"
+  },
+  "drawer_chest": {
+   "name": "Drawer chest",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1029.1,
+    654.5,
+    604.1
+   ],
+   "triangles": 4000,
+   "bytes": 900484,
+   "sha256": "1219d8da3a476c6e758e6c5fe0648d2c3567ed877cb25fab99a19d2e1e7953b4",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"vintage_wooden_drawer_01\" by James Ray Cock, on Poly Haven.",
+   "source": "vintage_wooden_drawer_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/vintage_wooden_drawer_01"
+  },
+  "drawer_shelf": {
+   "name": "Drawer shelf",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    1140.9,
+    1880.8,
+    488.2
+   ],
+   "triangles": 5000,
+   "bytes": 427688,
+   "sha256": "183e8200b753419ab2f5d63911968ff0200e33e3d39a24896ef82a81e5fb26dd",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"drawer_cabinet\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "drawer_cabinet",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/drawer_cabinet"
+  },
+  "steel_shelf": {
+   "name": "Steel shelf",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    2351.1,
+    2311.8,
+    721.2
+   ],
+   "triangles": 5000,
+   "bytes": 1327256,
+   "sha256": "9c715e6ea4d86ee1bf5003a0ac0977566083d3199b8208df2c7408006c0b8156",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"steel_frame_shelves_03\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "steel_frame_shelves_03",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/steel_frame_shelves_03"
+  },
+  "cube_shelf": {
+   "name": "Cube shelf",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    1077.8,
+    1556.2,
+    371.5
+   ],
+   "triangles": 3174,
+   "bytes": 293664,
+   "sha256": "c1d90de983ddf427a4d443f77a2df80b5e32c76fe4dcedf3f88bc67294c183c7",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wooden_display_shelves_01\" by James Ray Cock, on Poly Haven.",
+   "source": "wooden_display_shelves_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/wooden_display_shelves_01"
+  },
+  "slim_shelf": {
+   "name": "Slim shelf",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    1097.4,
+    2140.5,
+    502.1
+   ],
+   "triangles": 4348,
+   "bytes": 188520,
+   "sha256": "297ce9ac0f5908d68005a0faf0933d45a64e27225386ad409100bd3f7887649f",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"steel_frame_shelves_01\" by James Ray Cock, on Poly Haven.",
+   "source": "steel_frame_shelves_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/steel_frame_shelves_01"
+  },
+  "globe_pendant": {
+   "name": "Globe pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    431.6,
+    951.6,
+    431.7
+   ],
+   "triangles": 2499,
+   "bytes": 107020,
+   "sha256": "211ab103bab1234228c032c9a243df95d29dfc5fec0e792e81149f4f5381bda7",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"modern_ceiling_lamp_01\" by James Ray Cock, on Poly Haven.",
+   "source": "modern_ceiling_lamp_01",
+   "by": "James Ray Cock",
+   "hangs": "ceiling",
+   "link": "https://polyhaven.com/a/modern_ceiling_lamp_01"
+  },
+  "ceiling_fan": {
+   "name": "Ceiling fan",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    1462.8,
+    516.4,
+    1462.8
+   ],
+   "triangles": 3999,
+   "bytes": 202928,
+   "sha256": "31b0640836d09658ef97acdfd66123766a567feaa7ba6a3e6748c4e139e1aaf0",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"ceiling_fan\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "ceiling_fan",
+   "by": "Ulan Cabanilla",
+   "hangs": "ceiling",
+   "link": "https://polyhaven.com/a/ceiling_fan"
+  },
+  "desk_lamp": {
+   "name": "Desk lamp",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    262.0,
+    364.1,
+    183.0
+   ],
+   "triangles": 3499,
+   "bytes": 184584,
+   "sha256": "18639898e5bd48cfae0a5de463aa6125733d3082554300cfe6f1fb77f34e5a81",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"industrial_pipe_lamp\" by Mateusz Sadek, on Poly Haven.",
+   "source": "industrial_pipe_lamp",
+   "by": "Mateusz Sadek",
+   "rests": true,
+   "link": "https://polyhaven.com/a/industrial_pipe_lamp"
+  },
+  "wall_picture": {
+   "name": "Wall picture",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    751.8,
+    500.0,
+    33.1
+   ],
+   "triangles": 1500,
+   "bytes": 410636,
+   "sha256": "81f31c23873808faf2db7855d4a88e82056713b6743bcb8efc1ceb79cc3a4935",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"hanging_picture_frame_02\" by James Ray Cock, on Poly Haven.",
+   "source": "hanging_picture_frame_02",
+   "by": "James Ray Cock",
+   "hangs": 1350,
+   "link": "https://polyhaven.com/a/hanging_picture_frame_02"
+  },
+  "arched_mirror": {
+   "name": "Arched mirror",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    486.4,
+    744.1,
+    26.0
+   ],
+   "triangles": 2999,
+   "bytes": 147888,
+   "sha256": "e220fcdc95622de1655fca3078c7a2d92da60c92799ee9143dfba217f194b45d",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"ornate_mirror_01\" by James Ray Cock, on Poly Haven.",
+   "source": "ornate_mirror_01",
+   "by": "James Ray Cock",
+   "hangs": 1050,
+   "link": "https://polyhaven.com/a/ornate_mirror_01"
+  },
+  "photo_frame": {
+   "name": "Photo frame",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    216.9,
+    266.4,
+    102.3
+   ],
+   "triangles": 1500,
+   "bytes": 130356,
+   "sha256": "adf5cd5c382b2e92a4c20f3a4b7ad094bc10e3efad4c6a135b3c16c5e6088793",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"standing_picture_frame_02\" by James Ray Cock, on Poly Haven.",
+   "source": "standing_picture_frame_02",
+   "by": "James Ray Cock",
+   "rests": true,
+   "link": "https://polyhaven.com/a/standing_picture_frame_02"
+  },
+  "books": {
+   "name": "Books",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    551.3,
+    237.4,
+    163.2
+   ],
+   "triangles": 3999,
+   "bytes": 534340,
+   "sha256": "19f970113348e3b7c1509d4b2487f1ea0d9dc4e01e3fa1b6dfd9bcd5432e7fc9",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"book_encyclopedia_set_01\" by John Malcolm, on Poly Haven.",
+   "source": "book_encyclopedia_set_01",
+   "by": "John Malcolm",
+   "rests": true,
+   "link": "https://polyhaven.com/a/book_encyclopedia_set_01"
+  },
+  "slim_vase": {
+   "name": "Slim vase",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    203.4,
+    400.2,
+    203.4
+   ],
+   "triangles": 1498,
+   "bytes": 56356,
+   "sha256": "bda4e08f312257c6765d1b2446e82b3e4ff773ef3d00d094199b312ebd3201eb",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"ceramic_vase_01\" by James Ray Cock, on Poly Haven.",
+   "source": "ceramic_vase_01",
+   "by": "James Ray Cock",
+   "rests": true,
+   "link": "https://polyhaven.com/a/ceramic_vase_01"
+  },
+  "wide_vase": {
+   "name": "Wide vase",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    218.3,
+    309.3,
+    218.5
+   ],
+   "triangles": 1500,
+   "bytes": 74612,
+   "sha256": "66ce42e9ddedeaa004920a03cad6edaf08a896ab1ff3b74ca3d7f0d17e53338b",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"ceramic_vase_02\" by James Ray Cock, on Poly Haven.",
+   "source": "ceramic_vase_02",
+   "by": "James Ray Cock",
+   "rests": true,
+   "link": "https://polyhaven.com/a/ceramic_vase_02"
+  },
+  "wooden_bowl": {
+   "name": "Wooden bowl",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    313.2,
+    93.5,
+    309.0
+   ],
+   "triangles": 2000,
+   "bytes": 91288,
+   "sha256": "4b0e440b12952316fcec095a6fb715e384cc4afb2a2b8aff341b2986278938f5",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wooden_bowl_01\" by Oliver Harries, on Poly Haven.",
+   "source": "wooden_bowl_01",
+   "by": "Oliver Harries",
+   "rests": true,
+   "link": "https://polyhaven.com/a/wooden_bowl_01"
+  },
+  "basket": {
+   "name": "Basket",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    384.9,
+    118.1,
+    293.6
+   ],
+   "triangles": 4944,
+   "bytes": 224136,
+   "sha256": "7a32a7f8068056fa4d85268d964b9c0631fc4364ed7bfc55b6eebc38be6e36d3",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wicker_basket_01\" by Kuutti Siitonen, on Poly Haven.",
+   "source": "wicker_basket_01",
+   "by": "Kuutti Siitonen",
+   "rests": true,
+   "link": "https://polyhaven.com/a/wicker_basket_01"
+  },
+  "whale_statue": {
+   "name": "Whale statue",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    279.7,
+    321.9,
+    409.8
+   ],
+   "triangles": 2499,
+   "bytes": 120660,
+   "sha256": "de400f19bd26f470b80a2addf4fd7a7fc65d12a9cbff25b1f62275b25c3cf68a",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"bronze_whale_statue\" by Tina, on Poly Haven.",
+   "source": "bronze_whale_statue",
+   "by": "Tina",
+   "rests": true,
+   "link": "https://polyhaven.com/a/bronze_whale_statue"
+  },
+  "small_plant": {
+   "name": "Small plant",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    168.0,
+    267.7,
+    184.6
+   ],
+   "triangles": 2999,
+   "bytes": 166280,
+   "sha256": "aef91aa8337a1149101c4af58ffd285ac4dcf2dfc9cd9b586d39154f3c82aa4c",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"potted_plant_04\" by James Ray Cock, on Poly Haven.",
+   "source": "potted_plant_04",
+   "by": "James Ray Cock",
+   "rests": true,
+   "link": "https://polyhaven.com/a/potted_plant_04"
+  },
+  "leafy_plant": {
+   "name": "Leafy plant",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    700.9,
+    841.1,
+    659.4
+   ],
+   "triangles": 6998,
+   "bytes": 1791540,
+   "sha256": "60f20c3ef29b01a6292ba502e34b72e8fa9c31d9b6347dcb1ba87fc6d0d4fc8b",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"potted_plant_02\" by Rico Cilliers, on Poly Haven.",
+   "source": "potted_plant_02",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/potted_plant_02"
+  },
+  "garden_set": {
+   "name": "Garden set",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1717.7,
+    858.6,
+    741.8
+   ],
+   "triangles": 5999,
+   "bytes": 758160,
+   "sha256": "fa907820f3a23666aab0087ca11f9c5b3149f77f75e3233ba604c2444f7ce0ed",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"outdoor_table_chair_set_01\" by James Ray Cock, on Poly Haven.",
+   "source": "outdoor_table_chair_set_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/outdoor_table_chair_set_01"
+  },
+  "picnic_table": {
+   "name": "Picnic table",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    3022.3,
+    746.0,
+    2241.0
+   ],
+   "triangles": 4999,
+   "bytes": 1653180,
+   "sha256": "c2973901dfc527c1008268db01079c44f10a9b71b139acf10aba96afb046ca1c",
+   "added": "2026-12-23",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wooden_picnic_table\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "wooden_picnic_table",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/wooden_picnic_table"
+  }
+ }
+}

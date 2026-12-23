@@ -1,0 +1,4 @@
+interface:
+  display_name: "DraftTour Assets"
+  short_description: "Add and check models in DraftTour's assets"
+  default_prompt: "Use $drafttour-assets to add this model to the library and check its credits."
