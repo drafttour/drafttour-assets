@@ -1,5 +1,8 @@
 {
  "format": 1,
+ "name": "Poly Haven",
+ "about": "Furniture, plants and decoration from Poly Haven, made lighter for the web",
+ "licence": "CC0 1.0",
  "models": {
   "armchair": {
    "name": "Armchair",

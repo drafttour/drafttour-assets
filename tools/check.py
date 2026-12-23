@@ -1,7 +1,7 @@
-"""Check every library in this repository, and write its list of credits.
+"""Check every library in this repository, and write its list of credits and the list of all libraries.
 
     python tools/check.py                  # says what is wrong, and ends with 1 when something is
-    python tools/check.py --write          # also writes CREDITS.md of each library again
+    python tools/check.py --write          # also writes CREDITS.md of each library, and collections.json, again
     python tools/check.py --since main     # also says which models were changed or removed since that version in git
 
 A model that is published stays as it is, under its name: plans and versions of DraftTour name it, and DraftTour takes a
@@ -9,9 +9,12 @@ file only when it has the checksum it knows. A better version of a model gets a 
 
 A library is a folder with a library.json, as DraftTour's Library screen keeps one:
 
-    library.json          what is known about each model
+    library.json          its name, what it holds and its licence, and what is known about each model
     models/<id>.glb       the model
     pictures/<id>.webp    its small picture
+
+collections.json at the top lists every library with its name and size. DraftTour reads it to show what can be downloaded,
+and calls a library that it downloads a collection.
 
 Nothing but Python is needed.
 """
@@ -26,6 +29,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ID = r'[a-z0-9][a-z0-9_-]{0,63}'
 MOST = 24 * 1024 * 1024                                    # bytes of one model: what DraftTour takes
 NEEDED = 'name', 'group', 'type', 'size', 'triangles', 'bytes', 'sha256', 'licence', 'source', 'by'
+SAID = 'name', 'about', 'licence'                          # what a library says about itself, for the list of all of them
+TAKEN = 'models',                                          # no name for a library: DraftTour reads models/<id>.glb as a model of the studio
 
 
 def credits(listed):
@@ -47,6 +52,11 @@ def check(folder, write=False):
         assert found.get('format') == 1 and isinstance(listed, dict) and all(isinstance(m, dict) for m in listed.values())
     except (OSError, ValueError, KeyError, AssertionError):
         return [f'{name}/library.json cannot be read as a list of models in format 1.']
+    if not re.fullmatch(ID, name) or name in TAKEN:
+        wrong.append(f'"{name}" is no name for a library. Use small letters, digits, _ and -, and not "{TAKEN[0]}".')
+    for field in SAID:
+        if not isinstance(found.get(field), str) or not 0 < len(found[field].strip()) <= 200:
+            wrong.append(f'{name}/library.json does not say its {field} at the top, in 200 letters at most.')
     for key, m in listed.items():
         if not re.fullmatch(ID, key):
             wrong.append(f'{name}: "{key}" is no name for a model. Use small letters, digits, _ and -.')
@@ -91,6 +101,20 @@ def libraries():
     return sorted(file.parent for file in ROOT.glob('*/library.json'))
 
 
+def listing(found):
+    """collections.json: every library with what DraftTour shows before one is downloaded."""
+    out = {}
+    for folder in found:
+        try:
+            said = json.loads((folder / 'library.json').read_text(encoding='utf-8'))
+            models = said['models']
+            out[folder.name] = dict({field: str(said.get(field, '')).strip() for field in SAID}, models=len(models),
+                                    bytes=sum(int(m.get('bytes') or 0) for m in models.values()))
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
+            pass                                           # check() says what is wrong with it
+    return json.dumps(dict(format=1, collections=out), ensure_ascii=False, indent=1) + '\n'
+
+
 def since(version):
     """What was published at this version in git and is now another file, or gone, as sentences."""
     if not version.strip('0'):                             # GitHub's name for "nothing before this"
@@ -122,6 +146,11 @@ if __name__ == '__main__':
     wrong = [line for folder in found for line in check(folder, '--write' in sys.argv[1:])]
     if not found:
         wrong.append('There is no library here: no folder with a library.json.')
+    index = ROOT / 'collections.json'
+    if '--write' in sys.argv[1:]:
+        index.write_text(listing(found), encoding='utf-8')
+    elif not index.is_file() or index.read_text(encoding='utf-8') != listing(found):
+        wrong.append('collections.json does not match the libraries. Run: python tools/check.py --write')
     if '--since' in sys.argv[1:-1]:
         wrong += since(sys.argv[sys.argv.index('--since') + 1])
     for line in wrong:

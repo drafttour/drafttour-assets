@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "collections": {
+  "poly-haven": {
+   "name": "Poly Haven",
+   "about": "Furniture, plants and decoration from Poly Haven, made lighter for the web",
+   "licence": "CC0 1.0",
+   "models": 34,
+   "bytes": 15933032
+  }
+ }
+}
