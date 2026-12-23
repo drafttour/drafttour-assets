@@ -1,7 +1,11 @@
 """Check every library in this repository, and write its list of credits.
 
-    python tools/check.py            # says what is wrong, and ends with 1 when something is
-    python tools/check.py --write    # also writes CREDITS.md of each library again
+    python tools/check.py                  # says what is wrong, and ends with 1 when something is
+    python tools/check.py --write          # also writes CREDITS.md of each library again
+    python tools/check.py --since main     # also says which models were changed or removed since that version in git
+
+A model that is published stays as it is, under its name: plans and versions of DraftTour name it, and DraftTour takes a
+file only when it has the checksum it knows. A better version of a model gets a new name.
 
 A library is a folder with a library.json, as DraftTour's Library screen keeps one:
 
@@ -14,6 +18,7 @@ Nothing but Python is needed.
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -86,11 +91,39 @@ def libraries():
     return sorted(file.parent for file in ROOT.glob('*/library.json'))
 
 
+def since(version):
+    """What was published at this version in git and is now another file, or gone, as sentences."""
+    if not version.strip('0'):                             # GitHub's name for "nothing before this"
+        return []
+    git = lambda *words: subprocess.run(['git', '-C', str(ROOT), *words], capture_output=True, text=True, encoding='utf-8')
+    if git('rev-parse', '--verify', '--quiet', f'{version}^{{commit}}').returncode:
+        return [f'There is no version "{version}" in git to compare with.']
+    wrong = []
+    for line in git('ls-tree', '--name-only', version).stdout.split():
+        was = git('show', f'{version}:{line}/library.json')
+        if was.returncode:
+            continue                                       # not a library then
+        try:
+            before = json.loads(was.stdout)['models']
+            now = json.loads((ROOT / line / 'library.json').read_text(encoding='utf-8'))['models']
+        except (OSError, ValueError, KeyError):
+            wrong.append(f'{line}/library.json was a list of models at {version} and cannot be read as one now.')
+            continue
+        for key, m in before.items():
+            if key not in now:
+                wrong.append(f'{line}: {key} was published and is gone. Plans and versions of DraftTour may name it, so keep it.')
+            elif now[key].get('sha256') != m.get('sha256'):
+                wrong.append(f'{line}: models/{key}.glb was published and is another file now. Keep it as it was, and give the new one a new name.')
+    return wrong
+
+
 if __name__ == '__main__':
     found = libraries()
     wrong = [line for folder in found for line in check(folder, '--write' in sys.argv[1:])]
     if not found:
         wrong.append('There is no library here: no folder with a library.json.')
+    if '--since' in sys.argv[1:-1]:
+        wrong += since(sys.argv[sys.argv.index('--since') + 1])
     for line in wrong:
         print(line)
     if wrong:

@@ -40,6 +40,8 @@ Connecting a whole library by its address is planned and not built yet.
 
 A new collection is a new folder with these parts and its own `LICENCE.md`.
 
+**A published model stays as it is.** Plans name a model by its id, and DraftTour takes a file only when it has the checksum it knows. So a model here is not changed, renamed or removed: a better version is added under a new id. `python tools/check.py --since main` says when a change breaks this, and GitHub runs it on every pull request.
+
 ## Licences
 
 - **Models and pictures:** each library says its own in its `LICENCE.md`. The poly-haven library is CC0 1.0.
