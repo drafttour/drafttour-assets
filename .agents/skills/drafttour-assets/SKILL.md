@@ -11,7 +11,9 @@ This repository holds models for DraftTour that are not part of the app's starte
 
 Each folder at the top with a `library.json` is one library, in the format of DraftTour's studio library:
 
-- `library.json`: `{"format": 1, "models": {"<id>": {...}}}`. The id is the file name, small letters, digits, `_` and `-`, and never changes once people use it: plans name a model by its id.
+- `library.json`: `{"format": 1, "name": "...", "about": "...", "licence": "...", "models": {"<id>": {...}}}`. The id is the file name, small letters, digits, `_` and `-`, and never changes once people use it: plans name a model by its id.
+- DraftTour offers each library as a collection to download, and a plan then names a model `<folder>/<id>`. So a folder's name never changes either, and no folder is called `models`.
+- `collections.json` at the top lists every library with its name, model count and size. DraftTour reads it from the main branch, so a library is offered to everyone as soon as it is merged. `tools/check.py --write` writes it: never edit it by hand.
 - `models/<id>.glb` and `pictures/<id>.webp`.
 - `CREDITS.md`, written by the check. `LICENCE.md`, written by hand.
 
@@ -28,7 +30,7 @@ Every entry needs `name`, `group`, `type`, `size` (width, height, depth in milli
 1. Let DraftTour make the entry: its Library screen (or `drafttour.collection.add` in the app's checkout) measures the model and stores the file unchanged. The Library screen also draws the picture.
 2. Copy the entry, the `.glb` and the `.webp` into the library here. Fill `source`, `link`, `by`, `licence`, and `type`, `hangs`, `rests` where the app needs them.
 3. Keep it light: a `.glb` of 24 MB at most. Aim for what is here already: 7,000 triangles or fewer and under 2 MB.
-4. Run `python tools/check.py --write`, read what it says, and commit the model together with the changed `library.json` and `CREDITS.md`.
+4. Run `python tools/check.py --write`, read what it says, and commit the model together with the changed `library.json`, `CREDITS.md` and `collections.json`.
 
 Do not rename or remove an id, and do not replace the file under it: a published model stays as it is, and a better version gets a new id. `python tools/check.py --since main` fails when this is broken, and so does the check on GitHub. If a model has to go, for example because its licence turns out wrong, say so and let the user decide.
 
@@ -36,4 +38,4 @@ Do not rename or remove an id, and do not replace the file under it: a published
 
     python tools/check.py
 
-It fails when a file is missing, is not what `library.json` describes, has no licence or maker, or when `CREDITS.md` is out of date. GitHub runs it on every pull request.
+It fails when a file is missing, is not what `library.json` describes, has no licence or maker, or when `CREDITS.md` or `collections.json` is out of date. GitHub runs it on every pull request.
