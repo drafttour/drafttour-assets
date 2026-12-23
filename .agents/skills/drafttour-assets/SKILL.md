@@ -30,7 +30,7 @@ Every entry needs `name`, `group`, `type`, `size` (width, height, depth in milli
 3. Keep it light: a `.glb` of 24 MB at most. Aim for what is here already: 7,000 triangles or fewer and under 2 MB.
 4. Run `python tools/check.py --write`, read what it says, and commit the model together with the changed `library.json` and `CREDITS.md`.
 
-Do not rename an id, and do not replace a file under an id that a released app or a plan may use, unless the user asks for exactly that.
+Do not rename or remove an id, and do not replace the file under it: a published model stays as it is, and a better version gets a new id. `python tools/check.py --since main` fails when this is broken, and so does the check on GitHub. If a model has to go, for example because its licence turns out wrong, say so and let the user decide.
 
 ## Check
 
