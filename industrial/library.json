@@ -1,0 +1,484 @@
+{
+ "format": 1,
+ "name": "Industrial",
+ "about": "Metal, worn wood and caged lamps for workshops, lofts and cafes, from Poly Haven, made lighter for the web",
+ "licence": "CC0 1.0",
+ "models": {
+  "leather_bar_stool": {
+   "name": "Leather bar stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    352.0,
+    882.8,
+    354.6
+   ],
+   "triangles": 6964,
+   "bytes": 916864,
+   "sha256": "2981a9abc5886912ada89fd4552ec2fd347d6d1ab29d674f5f7eef6fef7e622d",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"metal_stool_01\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "metal_stool_01",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/metal_stool_01"
+  },
+  "workshop_stool": {
+   "name": "Workshop stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    448.1,
+    458.1,
+    473.1
+   ],
+   "triangles": 6532,
+   "bytes": 1034992,
+   "sha256": "1caa2d8df3b18f693624772a88eab8774ce50ed9508de9db22291954cb51c12a",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"metal_stool_02\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "metal_stool_02",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/metal_stool_02"
+  },
+  "metal_bar_chair": {
+   "name": "Metal bar chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    460.6,
+    1023.1,
+    470.6
+   ],
+   "triangles": 6576,
+   "bytes": 943188,
+   "sha256": "ae645fa67dd6c043230a61aaea25900a2002d792e0bfaeef6712e40df250f5b6",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"metal_stool_03\" by Flo Tasser, on Poly Haven.",
+   "source": "metal_stool_03",
+   "by": "Flo Tasser",
+   "link": "https://polyhaven.com/a/metal_stool_03"
+  },
+  "round_bar_chair": {
+   "name": "Round bar chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    482.8,
+    750.2,
+    484.1
+   ],
+   "triangles": 6964,
+   "bytes": 1026240,
+   "sha256": "71393d5fd3e6190e8665331efa3bf04d955e843eb86516feaeb7cc58a0935eff",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"bar_chair_round_01\" by Dairon Sanchez, on Poly Haven.",
+   "source": "bar_chair_round_01",
+   "by": "Dairon Sanchez",
+   "link": "https://polyhaven.com/a/bar_chair_round_01"
+  },
+  "school_chair": {
+   "name": "School chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    452.7,
+    804.8,
+    540.2
+   ],
+   "triangles": 5072,
+   "bytes": 246184,
+   "sha256": "70a5001a37cd75d7f3db9771bd4fa2085b3ba5c981145c1b963eec67f9b4f98c",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"SchoolChair_01\" by Ethan Place, on Poly Haven. Set to 80% of its size.",
+   "source": "SchoolChair_01",
+   "by": "Ethan Place",
+   "link": "https://polyhaven.com/a/SchoolChair_01"
+  },
+  "school_desk": {
+   "name": "School desk",
+   "group": "Office",
+   "type": "coffee_table",
+   "size": [
+    605.0,
+    750.2,
+    464.1
+   ],
+   "triangles": 4162,
+   "bytes": 256188,
+   "sha256": "a066092f3f2bfb42b114743abea0a4c831500cc336900dace594a6b5b85b35b4",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"SchoolDesk_01\" by Ethan Place, on Poly Haven. Set to 85% of its size.",
+   "source": "SchoolDesk_01",
+   "by": "Ethan Place",
+   "link": "https://polyhaven.com/a/SchoolDesk_01"
+  },
+  "steel_desk": {
+   "name": "Steel desk",
+   "group": "Office",
+   "type": "coffee_table",
+   "size": [
+    2000.0,
+    787.5,
+    947.2
+   ],
+   "triangles": 6898,
+   "bytes": 772392,
+   "sha256": "61956fffdb4ae2299e2305f412b91c8668812c5b3013558164cfd0f04a6f4ce2",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"metal_office_desk\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "metal_office_desk",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/metal_office_desk"
+  },
+  "riveted_side_table": {
+   "name": "Riveted side table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    773.9,
+    638.2,
+    753.6
+   ],
+   "triangles": 6961,
+   "bytes": 1101308,
+   "sha256": "056045ffc8e6eac86b6e647ea2e7e3edb01aab10dc6cc149d1e0af87ab155a06",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"industrial_coffee_table\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "industrial_coffee_table",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/industrial_coffee_table"
+  },
+  "workshop_sideboard": {
+   "name": "Workshop sideboard",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1326.9,
+    830.1,
+    575.3
+   ],
+   "triangles": 2298,
+   "bytes": 347496,
+   "sha256": "3fcc0687651e3196bfaca3ffed88399e46542a592ecbf1102012abc2a0895d04",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"WoodenTable_03\" by Gabriel Radić, on Poly Haven. Its door is closed.",
+   "source": "WoodenTable_03",
+   "by": "Gabriel Radić",
+   "link": "https://polyhaven.com/a/WoodenTable_03"
+  },
+  "storage_cart": {
+   "name": "Storage cart",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1042.1,
+    895.2,
+    716.7
+   ],
+   "triangles": 6010,
+   "bytes": 893476,
+   "sha256": "194f1853f66b7c8490e5ba6dae71da2c1ffe531d6c7574aa2cf2aee7153e9cda",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"industrial_storage_cart\" by Jule Bielitz, on Poly Haven. Set to 65% of its size.",
+   "source": "industrial_storage_cart",
+   "by": "Jule Bielitz",
+   "link": "https://polyhaven.com/a/industrial_storage_cart"
+  },
+  "metal_rack": {
+   "name": "Metal rack",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    915.4,
+    1900.0,
+    600.0
+   ],
+   "triangles": 6372,
+   "bytes": 935692,
+   "sha256": "3fac3431009c0766e0d5a08dbf838c9bb34e214ff55e16a698088fd5e7782d98",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"worn_metal_rack\" by Luca B, on Poly Haven.",
+   "source": "worn_metal_rack",
+   "by": "Luca B",
+   "link": "https://polyhaven.com/a/worn_metal_rack"
+  },
+  "slim_steel_shelf": {
+   "name": "Slim steel shelf",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    593.3,
+    2141.6,
+    502.4
+   ],
+   "triangles": 4348,
+   "bytes": 338000,
+   "sha256": "e8d6408e730876dfd5718bac9734eca87c5d51149331e3b5874997ef586672c8",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"steel_frame_shelves_02\" by James Ray Cock, on Poly Haven.",
+   "source": "steel_frame_shelves_02",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/steel_frame_shelves_02"
+  },
+  "weathered_shelf": {
+   "name": "Weathered shelf",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    1003.4,
+    2080.3,
+    257.0
+   ],
+   "triangles": 182,
+   "bytes": 235956,
+   "sha256": "7f2256ac73a25db71ac951eaabcc5966778a431ca952b333d402da512f33b365",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"Shelf_01\" by Gabriel Radić, on Poly Haven.",
+   "source": "Shelf_01",
+   "by": "Gabriel Radić",
+   "link": "https://polyhaven.com/a/Shelf_01"
+  },
+  "coffee_cart": {
+   "name": "Coffee cart",
+   "group": "Kitchen",
+   "type": "cabinet",
+   "size": [
+    1516.8,
+    1202.5,
+    751.2
+   ],
+   "triangles": 6965,
+   "bytes": 809600,
+   "sha256": "1ba959b6684c18970b3393caf812aef498d931dcaa7d6d9c6bf952e3eb7cb44d",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"CoffeeCart_01\" by Joe Seabuhr, on Poly Haven. Set to 70% of its size.",
+   "source": "CoffeeCart_01",
+   "by": "Joe Seabuhr",
+   "link": "https://polyhaven.com/a/CoffeeCart_01"
+  },
+  "factory_pendant": {
+   "name": "Factory pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    329.8,
+    813.2,
+    329.8
+   ],
+   "triangles": 5970,
+   "bytes": 1127056,
+   "sha256": "d61d1aacedbcabcc18771988972e5c010f20e852073a5ba4cd8e3186b67d7c23",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"hanging_industrial_lamp\" by Kuutti Siitonen, on Poly Haven. Set to 60% of its size.",
+   "source": "hanging_industrial_lamp",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "hangs": "ceiling",
+   "lampWatts": 20
+  },
+  "caged_strip_light": {
+   "name": "Caged strip light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    1162.9,
+    750.0,
+    314.9
+   ],
+   "triangles": 6965,
+   "bytes": 1165824,
+   "sha256": "6c3ac0ca8a1e89b494d3655a2a55874ce509a5fa0bd8987c17d09ed3107c12da",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"caged_hanging_light\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "caged_hanging_light",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/caged_hanging_light",
+   "hangs": "ceiling",
+   "lampWatts": 32
+  },
+  "clamp_desk_lamp": {
+   "name": "Clamp desk lamp",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    202.0,
+    892.6,
+    613.9
+   ],
+   "triangles": 5970,
+   "bytes": 1059676,
+   "sha256": "361a4e8cede2b839c2f02824681f569517c2fc961fa2b7af13f6c99d07a239fb",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"desk_lamp_arm_01\" by Yann Kervran, Kuutti Siitonen, on Poly Haven.",
+   "source": "desk_lamp_arm_01",
+   "by": "Yann Kervran, Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/desk_lamp_arm_01",
+   "rests": true,
+   "lampWatts": 6
+  },
+  "caged_wall_light": {
+   "name": "Caged wall light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    210.2,
+    381.9,
+    205.9
+   ],
+   "triangles": 4936,
+   "bytes": 944932,
+   "sha256": "fc2eb72cb8abfbad4115742bbee83d92f6efeb4d4e3681462635e7bd3095ea94",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"industrial_caged_sconce\" by Ulan Cabanilla, on Poly Haven. One of the lamps in it.",
+   "source": "industrial_caged_sconce",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/industrial_caged_sconce",
+   "hangs": 1700,
+   "lampWatts": 9
+  },
+  "caged_double_light": {
+   "name": "Caged double wall light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    556.0,
+    382.2,
+    326.9
+   ],
+   "triangles": 6964,
+   "bytes": 1036588,
+   "sha256": "bdcc830095913c76e5bc2868484080ee8d7dc64bb6d0b7d06f54bead0d52a98f",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"industrial_caged_sconce\" by Ulan Cabanilla, on Poly Haven. One of the lamps in it.",
+   "source": "industrial_caged_sconce",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/industrial_caged_sconce",
+   "hangs": 1700,
+   "lampWatts": 14
+  },
+  "bulkhead_light": {
+   "name": "Bulkhead wall light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    273.5,
+    429.9,
+    140.4
+   ],
+   "triangles": 4446,
+   "bytes": 949668,
+   "sha256": "6c59817b817071ee41601ed7902fa9a196005db5e6853651410c425f4bf5c0d5",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"industrial_wall_lamp\" by Kuutti Siitonen, on Poly Haven. Its glass is milky.",
+   "source": "industrial_wall_lamp",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/industrial_wall_lamp",
+   "hangs": 1700,
+   "lampWatts": 9
+  },
+  "shaded_wall_light": {
+   "name": "Shaded wall light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    150.3,
+    341.8,
+    251.6
+   ],
+   "triangles": 4975,
+   "bytes": 1042980,
+   "sha256": "207c39938a4b324fd4c12bfef0f8eb14614d6db2d30c67323e00c59e014c54c2",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"industrial_wall_sconce\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "industrial_wall_sconce",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/industrial_wall_sconce",
+   "hangs": 1600,
+   "lampWatts": 9
+  }
+ }
+}

@@ -1,6 +1,13 @@
 {
  "format": 1,
  "collections": {
+  "asian": {
+   "name": "Asian",
+   "about": "Chinese hardwood furniture, brassware and lanterns from Poly Haven, made lighter for the web",
+   "licence": "CC0 1.0",
+   "models": 19,
+   "bytes": 13174444
+  },
   "classic": {
    "name": "Classic",
    "about": "Carved wood and brass in Victorian and Gothic styles, from Poly Haven, made lighter for the web",
@@ -14,6 +21,13 @@
    "licence": "CC0 1.0",
    "models": 22,
    "bytes": 17044660
+  },
+  "industrial": {
+   "name": "Industrial",
+   "about": "Metal, worn wood and caged lamps for workshops, lofts and cafes, from Poly Haven, made lighter for the web",
+   "licence": "CC0 1.0",
+   "models": 21,
+   "bytes": 17184300
   },
   "poly-haven": {
    "name": "Poly Haven",

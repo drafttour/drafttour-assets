@@ -1,0 +1,439 @@
+{
+ "format": 1,
+ "name": "Asian",
+ "about": "Chinese hardwood furniture, brassware and lanterns from Poly Haven, made lighter for the web",
+ "licence": "CC0 1.0",
+ "models": {
+  "yoke_armchair": {
+   "name": "Yoke-back armchair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    593.8,
+    1111.2,
+    552.1
+   ],
+   "triangles": 2675,
+   "bytes": 674004,
+   "sha256": "50a4e4d593f79b4623d5f3c7444366ef7487d4ae8f6d9478a9d6533bc470f9ca",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_armchair\" by Kirill Sannikov, on Poly Haven. Set to 70% of its size.",
+   "source": "chinese_armchair",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_armchair"
+  },
+  "couch_bed": {
+   "name": "Couch bed",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    2285.4,
+    860.0,
+    968.9
+   ],
+   "triangles": 704,
+   "bytes": 605328,
+   "sha256": "21a1c155ebf306a63ef65e9aca90e6fd23e5f4e42271f922c6a95b4e49b12f03",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_sofa\" by Kirill Sannikov, on Poly Haven.",
+   "source": "chinese_sofa",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_sofa"
+  },
+  "square_stool": {
+   "name": "Square stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    449.2,
+    472.9,
+    379.8
+   ],
+   "triangles": 1090,
+   "bytes": 643288,
+   "sha256": "45bf71ab1601c74c89c0e320339af8cdbe7159cbad2cd322219f58f93c9fd752",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_stool\" by Kirill Sannikov, on Poly Haven. Set to 75% of its size.",
+   "source": "chinese_stool",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_stool"
+  },
+  "display_cabinet": {
+   "name": "Display cabinet",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    909.0,
+    2067.8,
+    392.6
+   ],
+   "triangles": 6965,
+   "bytes": 1006852,
+   "sha256": "c619d6ab4ae3b124b9efa5fa5044bf24b41d362cd6b58045286f40807c1580a5",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_cabinet\" by Kirill Sannikov, on Poly Haven. Set to 72% of its size.",
+   "source": "chinese_cabinet",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_cabinet"
+  },
+  "altar_sideboard": {
+   "name": "Sideboard with drawers",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    2020.7,
+    908.9,
+    526.5
+   ],
+   "triangles": 6775,
+   "bytes": 852732,
+   "sha256": "a2f7e325659f00391f13081a4da05c2620b8e54157124b81defddd3740f90d52",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_commode\" by Kirill Sannikov, on Poly Haven. Set to 45% of its size.",
+   "source": "chinese_commode",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_commode"
+  },
+  "tea_table": {
+   "name": "Tea table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    841.3,
+    498.6,
+    835.6
+   ],
+   "triangles": 2508,
+   "bytes": 580176,
+   "sha256": "2e300c65307fcd4fd6fc551c11679fb2efe69ab4f8cc4a489d182ab7c194a4e7",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_tea_table\" by Kirill Sannikov, on Poly Haven.",
+   "source": "chinese_tea_table",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_tea_table"
+  },
+  "altar_table": {
+   "name": "Altar table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    2063.6,
+    793.6,
+    406.3
+   ],
+   "triangles": 6964,
+   "bytes": 1176116,
+   "sha256": "9331fa78f67e1c1575a75067fbe877ec529c8c95bfbc8e371b9a6a0051a4106d",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_console_table\" by Kirill Sannikov, on Poly Haven. Set to 120% of its size.",
+   "source": "chinese_console_table",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_console_table"
+  },
+  "folding_screen": {
+   "name": "Folding screen",
+   "group": "Decor",
+   "type": "box",
+   "size": [
+    1423.4,
+    1763.4,
+    414.6
+   ],
+   "triangles": 784,
+   "bytes": 764412,
+   "sha256": "6d4f2e7114e9872a55ec8c2ff5e55fa7f82e23dd52d4aa27892ace1b3288471c",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_screen_panels\" by Kirill Sannikov, on Poly Haven. Set to 110% of its size.",
+   "source": "chinese_screen_panels",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_screen_panels"
+  },
+  "lantern_pendant": {
+   "name": "Painted lantern pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    702.7,
+    598.6,
+    703.0
+   ],
+   "triangles": 6964,
+   "bytes": 932932,
+   "sha256": "f54478c15253bbed654d50a0ea3614c8b3ae6f1643fb0efe76d76de6ab47111d",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"chinese_chandelier\" by Kirill Sannikov, on Poly Haven. Set to 80% of its size. Its glass is milky.",
+   "source": "chinese_chandelier",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/chinese_chandelier",
+   "hangs": "ceiling",
+   "lampWatts": 20
+  },
+  "diya_lantern": {
+   "name": "Hanging diya lantern",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    123.0,
+    380.8,
+    123.0
+   ],
+   "triangles": 5969,
+   "bytes": 936016,
+   "sha256": "919d72a7ed364f18b9ec588a577fff0e31b27b9add6c41899994daf59beefeae",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"brass_diya_lantern\" by Bhargav Kubal, on Poly Haven. Its glass is milky.",
+   "source": "brass_diya_lantern",
+   "by": "Bhargav Kubal",
+   "link": "https://polyhaven.com/a/brass_diya_lantern",
+   "hangs": "ceiling",
+   "lampWatts": 6
+  },
+  "blue_white_vase": {
+   "name": "Blue and white vase",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    255.4,
+    439.6,
+    255.4
+   ],
+   "triangles": 3980,
+   "bytes": 320312,
+   "sha256": "70fb7a2ed85e3a8442f16f701fd172045989d6ec017b8f5999301b11acfd8c32",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"antique_ceramic_vase_01\" by James Ray Cock, on Poly Haven.",
+   "source": "antique_ceramic_vase_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/antique_ceramic_vase_01",
+   "rests": true
+  },
+  "tall_brass_vase": {
+   "name": "Tall brass vase",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    227.6,
+    692.6,
+    227.6
+   ],
+   "triangles": 3979,
+   "bytes": 296548,
+   "sha256": "a192dd49617bbe75452fc82bfdd0d1185130b79a366810ed3205cdb8d59b5861",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"brass_vase_01\" by Rico Cilliers, on Poly Haven.",
+   "source": "brass_vase_01",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/brass_vase_01",
+   "rests": true
+  },
+  "brass_ewer": {
+   "name": "Brass ewer",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    210.2,
+    528.7,
+    210.2
+   ],
+   "triangles": 3979,
+   "bytes": 809612,
+   "sha256": "52d07e36171936a2577d21cc9906c12eab9976929b43bedcf604a5e743294abd",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"brass_vase_02\" by Rico Cilliers, on Poly Haven.",
+   "source": "brass_vase_02",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/brass_vase_02",
+   "rests": true
+  },
+  "small_brass_vase": {
+   "name": "Small brass vase",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    82.5,
+    200.4,
+    82.5
+   ],
+   "triangles": 2616,
+   "bytes": 675328,
+   "sha256": "9adb23bce541f4f4f0805ef4b4951a11c4872176a97ac0bc1d9a91b7ce0a7d0a",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"brass_vase_03\" by Rico Cilliers, on Poly Haven.",
+   "source": "brass_vase_03",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/brass_vase_03",
+   "rests": true
+  },
+  "brass_jug": {
+   "name": "Slim brass jug",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    82.0,
+    170.3,
+    61.0
+   ],
+   "triangles": 2760,
+   "bytes": 258204,
+   "sha256": "1d97e373a6c013a269280f6263bd5e4ce307a544261afab40114e3292156f445",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"brass_vase_04\" by Rico Cilliers, on Poly Haven.",
+   "source": "brass_vase_04",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/brass_vase_04",
+   "rests": true
+  },
+  "sword_stand": {
+   "name": "Sword stand",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    295.8,
+    181.9,
+    53.5
+   ],
+   "triangles": 3780,
+   "bytes": 333908,
+   "sha256": "d847f7f01f31a14190af54b72a48d32e55878c7c851a19443bd6da416478bbe6",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"katana_stand_01\" by Rico Cilliers, on Poly Haven.",
+   "source": "katana_stand_01",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/katana_stand_01",
+   "rests": true
+  },
+  "carved_elephant": {
+   "name": "Carved elephant",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    109.2,
+    96.2,
+    57.6
+   ],
+   "triangles": 2752,
+   "bytes": 721800,
+   "sha256": "b790922f56626fe0ca9e072c52a13d0aef91bbe80fb823729c753488b73f2768",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"carved_wooden_elephant\" by Greg Zaal, on Poly Haven.",
+   "source": "carved_wooden_elephant",
+   "by": "Greg Zaal",
+   "link": "https://polyhaven.com/a/carved_wooden_elephant",
+   "rests": true
+  },
+  "carved_plate": {
+   "name": "Carved plate",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    271.8,
+    38.1,
+    268.8
+   ],
+   "triangles": 2112,
+   "bytes": 581392,
+   "sha256": "fc79720635e7f262906b095b589ef6efbffd9a8e3cd20146167604ac19a0012a",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"carved_wooden_plate\" by Jan Martens, on Poly Haven.",
+   "source": "carved_wooden_plate",
+   "by": "Jan Martens",
+   "link": "https://polyhaven.com/a/carved_wooden_plate",
+   "rests": true
+  },
+  "burl_bowl": {
+   "name": "Burl wood bowl",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    130.7,
+    73.1,
+    124.5
+   ],
+   "triangles": 3980,
+   "bytes": 1005484,
+   "sha256": "cef39ceea9b872a29c92497cd0e59f94b367394205100e11e6c439d1ab4bf7b7",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wooden_bowl_02\" by Kuutti Siitonen, on Poly Haven.",
+   "source": "wooden_bowl_02",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/wooden_bowl_02",
+   "rests": true
+  }
+ }
+}

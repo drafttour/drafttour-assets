@@ -9,6 +9,8 @@ Models and materials for [DraftTour](https://github.com/orcamedia/drafttour), be
 | [poly-haven](poly-haven) | 34 | Furniture, plants and decoration from [Poly Haven](https://polyhaven.com), made lighter for the web | [CC0 1.0](poly-haven/LICENCE.md) |
 | [classic](classic) | 32 | Carved wood and brass in Victorian and Gothic styles, from Poly Haven | [CC0 1.0](classic/LICENCE.md) |
 | [farmhouse](farmhouse) | 22 | Painted and weathered country furniture, from Poly Haven | [CC0 1.0](farmhouse/LICENCE.md) |
+| [industrial](industrial) | 21 | Metal, worn wood and caged lamps, from Poly Haven | [CC0 1.0](industrial/LICENCE.md) |
+| [asian](asian) | 19 | Chinese hardwood furniture, brassware and lanterns, from Poly Haven | [CC0 1.0](asian/LICENCE.md) |
 
 ![The 34 models of the poly-haven library](poly-haven/preview.webp)
 
@@ -17,6 +19,10 @@ DraftTour comes with the 34 models of the poly-haven library. Its source code do
 ![The 32 models of the classic library](classic/preview.webp)
 
 ![The 22 models of the farmhouse library](farmhouse/preview.webp)
+
+![The 21 models of the industrial library](industrial/preview.webp)
+
+![The 19 models of the asian library](asian/preview.webp)
 
 ## How a library is laid out
 
