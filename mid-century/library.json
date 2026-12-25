@@ -1,0 +1,1374 @@
+{
+ "format": 1,
+ "name": "Orbit",
+ "about": "Mid-century modern: walnut on tapered legs, ochre tweed, teal and brass, for every room",
+ "licence": "CC0 1.0",
+ "models": {
+  "orbit_loveseat": {
+   "name": "Orbit walnut-frame loveseat",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    1520.0,
+    777.1,
+    875.5
+   ],
+   "triangles": 6188,
+   "bytes": 263720,
+   "sha256": "250f5fdfc05038e230e9e2b2fafd224c4cb38b377825168fdc46a2270b47667c",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_sectional": {
+   "name": "Orbit sectional with chaise",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    2500.0,
+    776.9,
+    1675.0
+   ],
+   "triangles": 10304,
+   "bytes": 384264,
+   "sha256": "7cc6617b6e79e7be95140db66c7b15adcdc48a3d2b78d936c10faf72f9f1ca3b",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "long": "right"
+  },
+  "orbit_lounge_chair": {
+   "name": "Orbit paddle-arm lounge chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    722.0,
+    836.9,
+    791.2
+   ],
+   "triangles": 3236,
+   "bytes": 186628,
+   "sha256": "c57acfa5064da9731e46ecdd8bffab18cd71bab63a7e1c7e48e740d79f0b8c99",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_slat_bench": {
+   "name": "Orbit slat bench",
+   "group": "Seating",
+   "type": "bench",
+   "size": [
+    1400.0,
+    487.7,
+    410.0
+   ],
+   "triangles": 2452,
+   "bytes": 158512,
+   "sha256": "e66bb75dea2bf7305432e722949519496d7801530a4d6d5da0dd1c000076511c",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_ottoman": {
+   "name": "Orbit round ottoman",
+   "group": "Seating",
+   "type": "box",
+   "size": [
+    562.0,
+    432.6,
+    562.0
+   ],
+   "triangles": 1904,
+   "bytes": 139516,
+   "sha256": "d3ac1459b9d0d2c52bbbb69e0807a3a9591c97e1cae376a67c9983e54725431f",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_dining_table": {
+   "name": "Orbit boat-top dining table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1800.0,
+    744.6,
+    950.0
+   ],
+   "triangles": 1176,
+   "bytes": 77848,
+   "sha256": "5035d8c99365c1650d66888981fa629c69a3ab1520cd03e5275d840f43dbac7a",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_cafe_table": {
+   "name": "Orbit tripod café table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    800.0,
+    745.0,
+    800.0
+   ],
+   "triangles": 1120,
+   "bytes": 79320,
+   "sha256": "d7298af5b6a9dc3bfe8c8fefce333fedf34fdcec3fc5cabcfd1e4871dc490e24",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_dining_chair": {
+   "name": "Orbit bow-back dining chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    451.6,
+    791.8,
+    494.0
+   ],
+   "triangles": 1896,
+   "bytes": 141076,
+   "sha256": "f15e94d7ef892a0466a1c9c22071758420f753196dd0f25cb2911b1cd8652c40",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_counter_stool": {
+   "name": "Orbit counter stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    517.0,
+    902.0,
+    517.0
+   ],
+   "triangles": 1916,
+   "bytes": 90960,
+   "sha256": "322689bec78493f8515746e8d0e2172576f5dad0a5cbb41f0cb39368974cdf0c",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_single_bed": {
+   "name": "Orbit single bed",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    980.0,
+    953.6,
+    2063.7
+   ],
+   "triangles": 3776,
+   "bytes": 200240,
+   "sha256": "cd9a72be20d92e114e404b6d8328192839945f61b4e1138d5fbd9d94b17c0637",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_platform_bed": {
+   "name": "Orbit platform bed with side drawers",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    2700.0,
+    950.0,
+    2135.0
+   ],
+   "triangles": 8184,
+   "bytes": 325660,
+   "sha256": "dee6173a1ce99fa48e36f0206b311f0b63e0d2b0bc2371cb662c549898210153",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_canopy_bed": {
+   "name": "Orbit four-poster bed",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1710.0,
+    2024.0,
+    2110.0
+   ],
+   "triangles": 5804,
+   "bytes": 287232,
+   "sha256": "0927f99e246d1f6db7bd6615a194109cb8ed8b62e3c5ba8a33d2a451b3fc2846",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_nightstand": {
+   "name": "Orbit nightstand",
+   "group": "Bedroom",
+   "type": "cabinet",
+   "size": [
+    500.0,
+    563.0,
+    412.0
+   ],
+   "triangles": 1436,
+   "bytes": 86636,
+   "sha256": "44a8cc02ccb363a60427e0940e48aed3a4f044752ca11114d236e76d38998a5a",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_wardrobe": {
+   "name": "Orbit cane-door wardrobe",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    1100.0,
+    1903.7,
+    584.0
+   ],
+   "triangles": 3708,
+   "bytes": 180676,
+   "sha256": "1f3d1ce0f09c085d01cdec6a56f9bd05b9cf81f1728fdde4fb864bc167e3d8fd",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_wall_unit": {
+   "name": "Orbit wall unit",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    1596.0,
+    1993.8,
+    358.0
+   ],
+   "triangles": 9368,
+   "bytes": 299772,
+   "sha256": "68f791eb07979f510cd939ef3cf715fe60fae7fdc8a928896211ed2bded6a900",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_sideboard": {
+   "name": "Orbit credenza",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1800.0,
+    783.7,
+    464.0
+   ],
+   "triangles": 3540,
+   "bytes": 176748,
+   "sha256": "e8ec43d6da5066e01fbe65d4a66166384165977353236d64b5ae9574dcdc888c",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_tallboy": {
+   "name": "Orbit tallboy chest",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    900.0,
+    1123.3,
+    472.0
+   ],
+   "triangles": 2144,
+   "bytes": 110440,
+   "sha256": "e8be0024b34842bd941ff76d999df6238d754c414f7eee5df107e8b855144431",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_writing_desk": {
+   "name": "Orbit writing desk",
+   "group": "Office",
+   "type": "coffee_table",
+   "size": [
+    1300.0,
+    869.6,
+    620.0
+   ],
+   "triangles": 2196,
+   "bytes": 116064,
+   "sha256": "653852fb31fb3f70144d425ba7e689f5ad7cf7748302d2bbf3178069f3300565",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_task_chair": {
+   "name": "Orbit swivel desk chair",
+   "group": "Office",
+   "type": "chair",
+   "size": [
+    480.0,
+    880.0,
+    533.3
+   ],
+   "triangles": 2840,
+   "bytes": 168504,
+   "sha256": "749fc19d9b1568aa22bd829580bb8f82df5e7fa8e8a60ca0c269d693c363c301",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_file_pedestal": {
+   "name": "Orbit filing pedestal",
+   "group": "Office",
+   "type": "cabinet",
+   "size": [
+    420.0,
+    642.8,
+    524.0
+   ],
+   "triangles": 1992,
+   "bytes": 104788,
+   "sha256": "df140351161372d61f124a32a02593bae42e85adbd16c8a8a9aac608e47697b5",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_kitchen_island": {
+   "name": "Orbit kitchen island",
+   "group": "Kitchen",
+   "type": "cabinet",
+   "size": [
+    1500.0,
+    900.0,
+    750.0
+   ],
+   "triangles": 3848,
+   "bytes": 160260,
+   "sha256": "bc3d9185e954dc77d98d0192a50fd817ab66fafd2371c8a7adb77aa5118f5528",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_hutch": {
+   "name": "Orbit hutch pantry",
+   "group": "Kitchen",
+   "type": "cupboard",
+   "size": [
+    970.0,
+    1903.9,
+    500.0
+   ],
+   "triangles": 5100,
+   "bytes": 203396,
+   "sha256": "e0f3fabd2de86b8060d64e8614942fddeab43da8e32a658b952f2c6994c58aba",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_bar_cart": {
+   "name": "Orbit bar cart",
+   "group": "Kitchen",
+   "type": "cabinet",
+   "size": [
+    843.0,
+    908.0,
+    466.6
+   ],
+   "triangles": 3876,
+   "bytes": 151996,
+   "sha256": "838379ce2b9cdce7c4d600cac46b35d4778dac9bd535b8cae0f69840769ae7ee",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_vanity": {
+   "name": "Orbit vanity with basin",
+   "group": "Bathroom",
+   "type": "basin",
+   "size": [
+    970.0,
+    1083.5,
+    520.0
+   ],
+   "triangles": 4248,
+   "bytes": 165592,
+   "sha256": "85c085aad1ac4f6bcf554a84f4f8a0f3588c5f43cfa6ee812dcbe4be420b5dcf",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_bathtub": {
+   "name": "Orbit oval bathtub",
+   "group": "Bathroom",
+   "type": "box",
+   "size": [
+    1643.2,
+    823.0,
+    790.0
+   ],
+   "triangles": 3160,
+   "bytes": 123164,
+   "sha256": "fc19ff7d0c404f1b4fcb7a9d7f479b40c68cd91c794ded5636b780211b8d3cf0",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_towel_valet": {
+   "name": "Orbit towel valet",
+   "group": "Bathroom",
+   "type": "box",
+   "size": [
+    514.0,
+    1098.7,
+    361.7
+   ],
+   "triangles": 1180,
+   "bytes": 133512,
+   "sha256": "b6cdf87202204805e27ad68d2b42a0765d1957b7c1ab2e346b75e10d1a423095",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_sun_lounger": {
+   "name": "Orbit slatted sun lounger",
+   "group": "Outdoor",
+   "type": "bench",
+   "size": [
+    680.0,
+    767.0,
+    1890.0
+   ],
+   "triangles": 5216,
+   "bytes": 253084,
+   "sha256": "08877fbecced7484fc562e831f0b222d58c9f21d1e928eaa0c120278d84c1a91",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_outdoor_daybed": {
+   "name": "Orbit outdoor daybed",
+   "group": "Outdoor",
+   "type": "sofa",
+   "size": [
+    2000.0,
+    795.3,
+    994.9
+   ],
+   "triangles": 4764,
+   "bytes": 220880,
+   "sha256": "169c2fd9c771423031bc3c47d54a3491bf8aa68829dbbbf4700fe52237bed700",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_cabana": {
+   "name": "Orbit butterfly-roof cabana",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    3200.9,
+    2665.3,
+    3000.0
+   ],
+   "triangles": 10324,
+   "bytes": 336760,
+   "sha256": "37d3cec0f9ac4ef13c2e393d0d6f78de37f603b48c34bfd79df6d111de8f367d",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_garden_shower": {
+   "name": "Orbit garden shower",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    890.0,
+    2201.0,
+    900.0
+   ],
+   "triangles": 2988,
+   "bytes": 141260,
+   "sha256": "42f49ce867f1e10d14fff4dfc4b5e2353d9aac3dfe63957a0a623b290051359a",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_terrace_parasol": {
+   "name": "Orbit scalloped parasol",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    2403.4,
+    2440.0,
+    2403.4
+   ],
+   "triangles": 1008,
+   "bytes": 80456,
+   "sha256": "427fb843154f49523731de0d69e016af47bbb8b27e0fc028f5d535ab2d8c170f",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_floor_lamp": {
+   "name": "Orbit tripod floor lamp",
+   "group": "Lighting",
+   "type": "box",
+   "size": [
+    539.2,
+    1554.9,
+    512.7
+   ],
+   "triangles": 1408,
+   "bytes": 75608,
+   "sha256": "5e7816b7c9fa02293bf3175af68bdc390c91b0c94f7ef4c0b979c02df40082be",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "lampWatts": 18,
+   "lampAt": 1335
+  },
+  "orbit_table_lamp": {
+   "name": "Orbit ceramic table lamp",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    346.0,
+    597.6,
+    346.0
+   ],
+   "triangles": 2868,
+   "bytes": 57608,
+   "sha256": "6e7a3ccd4e54139c63686dd169e2ba55dbb700be4c2303bb138fe728805d7179",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true,
+   "lampWatts": 9,
+   "lampAt": 430
+  },
+  "orbit_starburst_chandelier": {
+   "name": "Orbit starburst chandelier",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    871.6,
+    819.1,
+    834.9
+   ],
+   "triangles": 2164,
+   "bytes": 54780,
+   "sha256": "76119036d0d2e23c70b3bfbd918039b34cd89016b4d3d0001dadd0021cbd1b1a",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 44
+  },
+  "orbit_rubber_plant": {
+   "name": "Orbit bullet planter with rubber plant",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    583.1,
+    1711.5,
+    535.7
+   ],
+   "triangles": 2284,
+   "bytes": 109616,
+   "sha256": "1949f43d4a569b6ee2c40afb34e615de26e63dad98bd446f4a9efac48db28f51",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_cactus": {
+   "name": "Orbit cactus on a stand",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    334.0,
+    1001.1,
+    300.0
+   ],
+   "triangles": 2444,
+   "bytes": 106612,
+   "sha256": "72273c2713098cf5545fe3efdbbab3d8a6e545957727a1b1319b50eaeb149cdb",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_succulent": {
+   "name": "Orbit succulent cup",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    159.0,
+    139.3,
+    161.5
+   ],
+   "triangles": 912,
+   "bytes": 24172,
+   "sha256": "8284c39b85b070fa06d70564e18593ffb0e11a6cf1d9f17645338cdfb83a8d68",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "orbit_bottle_vases": {
+   "name": "Orbit bottle vases",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    331.6,
+    380.0,
+    195.7
+   ],
+   "triangles": 2504,
+   "bytes": 113136,
+   "sha256": "5f463e7c9894fcc1e439ffdbc6c27d0617c2b4a7c594dd2dd5ee9a19e2e56199",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "orbit_fruit_bowl": {
+   "name": "Orbit walnut fruit bowl",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    425.0,
+    164.5,
+    340.0
+   ],
+   "triangles": 2312,
+   "bytes": 143224,
+   "sha256": "cec14c69df1428c1b78c6edecefc387b9587f482b3d2e92b16fb6638f02b4d4b",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "orbit_pierced_sculpture": {
+   "name": "Orbit pierced sculpture",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    250.0,
+    415.2,
+    90.0
+   ],
+   "triangles": 1072,
+   "bytes": 64176,
+   "sha256": "60a379a37f0759f7694ead5a2a99de7a77f4aa69b9d7f99650e62a55d0e9204e",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "orbit_starburst_clock": {
+   "name": "Orbit starburst clock",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    660.0,
+    660.0,
+    51.0
+   ],
+   "triangles": 2488,
+   "bytes": 126820,
+   "sha256": "725868c2f2d397576b84869e30569cc929f34005d671747527bd337f5fb64f44",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1100
+  },
+  "orbit_sofa": {
+   "name": "Orbit three-seat sofa",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    2100.0,
+    777.4,
+    935.2
+   ],
+   "triangles": 8872,
+   "bytes": 344692,
+   "sha256": "36bfe00fc5776025a0c5fe7c8d1f126b475cb5d3f6a27e8b53a1926aaba7b775",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_reading_chair": {
+   "name": "Orbit reading chair with footstool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    722.5,
+    1080.8,
+    1399.6
+   ],
+   "triangles": 6354,
+   "bytes": 278696,
+   "sha256": "5b529901b20e5a8e1fc508a57fe3cdf7efd5f478237c274fe8cd6bd8dd7f3f5e",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_dining_bench": {
+   "name": "Orbit dining bench",
+   "group": "Seating",
+   "type": "bench",
+   "size": [
+    1400.0,
+    467.4,
+    380.0
+   ],
+   "triangles": 2244,
+   "bytes": 156408,
+   "sha256": "342efc097dd20fac86b5f47be5dc0ba48e7ac0d55f655343f6d991c5cbe2cf19",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_coffee_table": {
+   "name": "Orbit oval coffee table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1250.0,
+    403.4,
+    580.0
+   ],
+   "triangles": 1112,
+   "bytes": 83840,
+   "sha256": "d7bc011532f4c9aaaa8d6ecd8cd36297a710bfc941832c8163d2e10e2377e79f",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_side_table": {
+   "name": "Orbit round side table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    460.0,
+    534.7,
+    464.8
+   ],
+   "triangles": 1508,
+   "bytes": 93120,
+   "sha256": "cf4db438aafdb3fc406de77186ada45246da575543f08972330b029d9c298c2b",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_round_table": {
+   "name": "Orbit round dining table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1150.0,
+    743.2,
+    1150.0
+   ],
+   "triangles": 1580,
+   "bytes": 86800,
+   "sha256": "a81d7cc011bb1d4765cbd04d93b76203804d8d137d81272a7c4d454731593c81",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_queen_bed": {
+   "name": "Orbit queen bed with spindles",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1580.0,
+    1004.6,
+    2141.9
+   ],
+   "triangles": 5716,
+   "bytes": 267792,
+   "sha256": "a79face619b3a39c9e3480a89eb7fd29bb09c82ab79c18a68a6a0a15c23ba7ac",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_king_bed": {
+   "name": "Orbit king bed with padded headboard",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1880.0,
+    1050.5,
+    2183.7
+   ],
+   "triangles": 8768,
+   "bytes": 329788,
+   "sha256": "6f3dba57dc9f60f61f7a2ed086c8c6deb169f54703d1b4c62579c4dc5f87b1ee",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_tv_unit": {
+   "name": "Orbit low TV unit",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1900.0,
+    503.9,
+    420.0
+   ],
+   "triangles": 4204,
+   "bytes": 184660,
+   "sha256": "5f35df6ea94cc6baafc72758afaba7ed879910ba39b9d40d4308d14ee168aff4",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_low_bookcase": {
+   "name": "Orbit low bookcase",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    1200.0,
+    843.4,
+    324.0
+   ],
+   "triangles": 5796,
+   "bytes": 191612,
+   "sha256": "45db760327e773aa872076b4cbbbc78147f63e254d0cce492eccb081458bc8a0",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_console_table": {
+   "name": "Orbit hall console",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1100.0,
+    801.0,
+    352.0
+   ],
+   "triangles": 2056,
+   "bytes": 110928,
+   "sha256": "7cf7760a1f098578954eb2e9a6f4bc5493146bdd0cbb2841cead46d85b90615b",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_coat_stand": {
+   "name": "Orbit coat stand",
+   "group": "Storage",
+   "type": "box",
+   "size": [
+    436.0,
+    1795.9,
+    442.9
+   ],
+   "triangles": 2448,
+   "bytes": 104688,
+   "sha256": "6179547acc3bcda3c17015de51528a772339a1edc59ff6a58c3e52d41623c017",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_room_divider": {
+   "name": "Orbit slatted room divider",
+   "group": "Storage",
+   "type": "box",
+   "size": [
+    1500.0,
+    1959.6,
+    354.5
+   ],
+   "triangles": 2620,
+   "bytes": 120916,
+   "sha256": "509cd75f34c261fb7b93c6f31fa3f3fc7975a89cc71855f8d6dac536a5705bad",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "orbit_pendant": {
+   "name": "Orbit spun-metal pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    406.0,
+    901.6,
+    406.0
+   ],
+   "triangles": 3188,
+   "bytes": 112700,
+   "sha256": "11d16ef2a89a0d38f53046d0c86ac0f4c0b80b40664d09158f2b3261fd63a0b6",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 20
+  },
+  "orbit_wall_light": {
+   "name": "Orbit wall light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    205.0,
+    292.2,
+    242.5
+   ],
+   "triangles": 1464,
+   "bytes": 74240,
+   "sha256": "7b99c9a9db92928517bb69b64322f23cb97c09faa484ca514c63b72786fe17d3",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1450,
+   "lampWatts": 14
+  },
+  "orbit_ceiling_light": {
+   "name": "Orbit flush ceiling light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    430.0,
+    120.0,
+    430.0
+   ],
+   "triangles": 1836,
+   "bytes": 79296,
+   "sha256": "9aa917194239106c8966272f97c9ab9e8c35f4f54652b6d351b3ff0803e8f3b8",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 32
+  },
+  "orbit_desk_lamp": {
+   "name": "Orbit desk lamp",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    170.0,
+    468.3,
+    291.4
+   ],
+   "triangles": 1364,
+   "bytes": 71004,
+   "sha256": "14d885de6ca55fd13817da7c73316a483f856c91ee276307cb5ffafe6983c5d0",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true,
+   "lampWatts": 6,
+   "lampAt": 370
+  },
+  "orbit_round_mirror": {
+   "name": "Orbit round mirror",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    760.0,
+    760.0,
+    36.0
+   ],
+   "triangles": 1568,
+   "bytes": 81312,
+   "sha256": "672710e26acadd4cd973d2405e4c6db9bb695fa35fe26e0b93d45c9db4901a36",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1150
+  },
+  "orbit_framed_prints": {
+   "name": "Orbit three framed prints",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    1400.0,
+    580.0,
+    26.0
+   ],
+   "triangles": 2432,
+   "bytes": 127516,
+   "sha256": "64b9c649e295baceb8a5b507adb54bc602de0ae50a447cfdab67bbc6a51e4c81",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1250
+  },
+  "orbit_outdoor_dining_set": {
+   "name": "Orbit outdoor table with four chairs",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    2174.5,
+    816.1,
+    2174.5
+   ],
+   "triangles": 6720,
+   "bytes": 259108,
+   "sha256": "309f2d8e67b0791f16368cf40f2764d0aa1efc17a1c2f16a8de89c2ccb957646",
+   "added": "2026-12-23",
+   "tags": [
+    "Mid-century modern",
+    "Orbit"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  }
+ }
+}
