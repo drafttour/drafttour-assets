@@ -11,6 +11,7 @@ Models and materials for [DraftTour](https://github.com/orcamedia/drafttour), be
 | [farmhouse](farmhouse) | 22 | Painted and weathered country furniture, from Poly Haven | [CC0 1.0](farmhouse/LICENCE.md) |
 | [industrial](industrial) | 21 | Metal, worn wood and caged lamps, from Poly Haven | [CC0 1.0](industrial/LICENCE.md) |
 | [asian](asian) | 19 | Chinese hardwood furniture, brassware and lanterns, from Poly Haven | [CC0 1.0](asian/LICENCE.md) |
+| [mid-century](mid-century) | 61 | Orbit: mid-century modern furniture, lamps and decoration for every room, made for DraftTour | [CC0 1.0](mid-century/LICENCE.md) |
 
 ![The 34 models of the poly-haven library](poly-haven/preview.webp)
 
@@ -23,6 +24,10 @@ DraftTour comes with the 34 models of the poly-haven library. Its source code do
 ![The 21 models of the industrial library](industrial/preview.webp)
 
 ![The 19 models of the asian library](asian/preview.webp)
+
+![The 61 models of the mid-century library](mid-century/preview.webp)
+
+A plan names one of these as `mid-century/orbit_loveseat`. The wood and the upholstery follow a palette: `palette: {oak: "#c9a878", fabric: "#5a6b70"}` makes the set light oak and grey-blue. Without one it is walnut and ochre.
 
 ## How a library is laid out
 
@@ -50,7 +55,7 @@ It takes a model only when the file has the size and SHA-256 that `library.json`
 ## Add a model
 
 1. **Only what may be passed on.** A model goes in when its licence lets anyone use, change and pass it on, also commercially: CC0, CC BY, or your own work that you give away. Nothing bought, and nothing that belongs to a studio or a client.
-2. **Light enough for a phone.** A `.glb` of 24 MB at most. The models here have 7,000 triangles or fewer and are under 2 MB each.
+2. **Light enough for a phone.** A `.glb` of 24 MB at most. Most models here have 7,000 triangles or fewer, none has more than 11,000, and each is under 2 MB.
 3. **Let DraftTour make the entry.** Add the model in DraftTour's Library screen, then copy its three parts from your library folder to the library here: the entry in `library.json`, `models/<id>.glb` and `pictures/<id>.webp`.
 4. **Say where it is from.** In its entry, fill `source` (its name where you got it), `link` (its page), `by` (who made it) and `licence` (the licence first, then anything that was changed).
 5. **Check.** Run `python tools/check.py --write`. It checks every library and writes `CREDITS.md` and `collections.json` again. GitHub runs the same check on every pull request.
@@ -61,7 +66,7 @@ A new collection is a new folder with these parts and its own `LICENCE.md`. Its 
 
 ## Licences
 
-- **Models and pictures:** each library says its own in its `LICENCE.md`. The poly-haven library is CC0 1.0.
+- **Models and pictures:** each library says its own in its `LICENCE.md`. All of them are CC0 1.0.
 - **The scripts in `tools`:** [MIT](tools/LICENSE).
 
 ## For AI agents
