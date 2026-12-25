@@ -1,6 +1,20 @@
 {
  "format": 1,
  "collections": {
+  "classic": {
+   "name": "Classic",
+   "about": "Carved wood and brass in Victorian and Gothic styles, from Poly Haven, made lighter for the web",
+   "licence": "CC0 1.0",
+   "models": 32,
+   "bytes": 20444312
+  },
+  "farmhouse": {
+   "name": "Farmhouse",
+   "about": "Painted and weathered country furniture from Poly Haven, made lighter for the web",
+   "licence": "CC0 1.0",
+   "models": 22,
+   "bytes": 17044660
+  },
   "poly-haven": {
    "name": "Poly Haven",
    "about": "Furniture, plants and decoration from Poly Haven, made lighter for the web",

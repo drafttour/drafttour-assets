@@ -1,0 +1,501 @@
+{
+ "format": 1,
+ "name": "Farmhouse",
+ "about": "Painted and weathered country furniture from Poly Haven, made lighter for the web",
+ "licence": "CC0 1.0",
+ "models": {
+  "trestle_table": {
+   "name": "Trestle table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1876.4,
+    747.7,
+    886.8
+   ],
+   "triangles": 600,
+   "bytes": 582944,
+   "sha256": "527803f00408882fa89da0e272b1b10a112bfd204cda102af5e8832052c39c02",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_table\" by Kirill Sannikov, on Poly Haven. Set to 78% of its size.",
+   "source": "painted_wooden_table",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_table"
+  },
+  "cloth_table": {
+   "name": "Table with checked cloth",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    2255.9,
+    877.0,
+    1390.2
+   ],
+   "triangles": 1048,
+   "bytes": 957400,
+   "sha256": "02cdf175a866f857848703170999db166e9630bf69d7728bdbbbfb2f621c11a3",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"dining_table\" by Aron Łyczek, on Poly Haven.",
+   "source": "dining_table",
+   "by": "Aron Łyczek",
+   "link": "https://polyhaven.com/a/dining_table"
+  },
+  "white_chair": {
+   "name": "White chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    431.8,
+    956.5,
+    539.8
+   ],
+   "triangles": 724,
+   "bytes": 272884,
+   "sha256": "e1c58e398edaa38d806e777063ee95dc2fd5599a779904a343d479d03b5c882c",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_chair_01\" by Kuutti Siitonen, on Poly Haven.",
+   "source": "painted_wooden_chair_01",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/painted_wooden_chair_01"
+  },
+  "blue_chair": {
+   "name": "Blue chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    498.7,
+    985.7,
+    516.4
+   ],
+   "triangles": 1246,
+   "bytes": 780168,
+   "sha256": "3b94626a2ba11ff267e8432bbe42d080195bedfb833c983e66e93a8727af48ed",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_chair_02\" by Kirill Sannikov, on Poly Haven. Set to 78% of its size.",
+   "source": "painted_wooden_chair_02",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_chair_02"
+  },
+  "stool": {
+   "name": "Painted stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    300.2,
+    451.6,
+    316.7
+   ],
+   "triangles": 676,
+   "bytes": 708804,
+   "sha256": "9e84dbfe3930d6973b6e40611ec877144ff3d9b898f219d30dff44c591422e60",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_stool\" by Kirill Sannikov, on Poly Haven. Set to 78% of its size.",
+   "source": "painted_wooden_stool",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_stool"
+  },
+  "bench": {
+   "name": "Painted bench",
+   "group": "Seating",
+   "type": "bench",
+   "size": [
+    908.7,
+    693.6,
+    387.3
+   ],
+   "triangles": 630,
+   "bytes": 634244,
+   "sha256": "44177019a8d00c01d7d636856b7e70f27e6de8adaf6f853f5eafcfddb44b5765",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_bench\" by Kirill Sannikov, on Poly Haven. Set to 78% of its size.",
+   "source": "painted_wooden_bench",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_bench"
+  },
+  "painted_sofa": {
+   "name": "Painted sofa",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    1912.3,
+    999.2,
+    614.1
+   ],
+   "triangles": 5826,
+   "bytes": 893812,
+   "sha256": "f4a234b709a9507b8689ddaf5ab6d3635e10c1440e2c1cf33f60d399eba14eb1",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_sofa\" by Kirill Sannikov, on Poly Haven. Set to 78% of its size.",
+   "source": "painted_wooden_sofa",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_sofa"
+  },
+  "daybed": {
+   "name": "Daybed",
+   "group": "Bedroom",
+   "type": "sofa",
+   "size": [
+    1972.6,
+    1127.3,
+    854.8
+   ],
+   "triangles": 2715,
+   "bytes": 974936,
+   "sha256": "a2a143d14ac240f0c49039e1019e9c839c23f21d187efed349d053385f9a1a89",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"vintage_day_bed\" by Aron Łyczek, on Poly Haven.",
+   "source": "vintage_day_bed",
+   "by": "Aron Łyczek",
+   "link": "https://polyhaven.com/a/vintage_day_bed"
+  },
+  "nightstand": {
+   "name": "Painted nightstand",
+   "group": "Bedroom",
+   "type": "cabinet",
+   "size": [
+    454.1,
+    554.0,
+    457.8
+   ],
+   "triangles": 470,
+   "bytes": 700896,
+   "sha256": "6b8217c9a5a61aad6370bcb51871665d11c282ccc92f90135dce703a838bcfa6",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_nightstand\" by Kirill Sannikov, on Poly Haven. Set to 90% of its size.",
+   "source": "painted_wooden_nightstand",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_nightstand"
+  },
+  "sideboard": {
+   "name": "Painted sideboard",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    931.8,
+    921.9,
+    436.9
+   ],
+   "triangles": 2227,
+   "bytes": 832204,
+   "sha256": "28cd9a51a2f020ab67c201bfb1e047a318e4f386ee9eb771ac1cfa224e8bbb4c",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_cabinet\" by Kirill Sannikov, on Poly Haven. Set to 78% of its size. Its doors are closed.",
+   "source": "painted_wooden_cabinet",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_cabinet"
+  },
+  "dresser": {
+   "name": "Blue dresser",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    777.6,
+    2003.5,
+    547.5
+   ],
+   "triangles": 966,
+   "bytes": 658112,
+   "sha256": "411de8731ba230a5b0124baa71315552c7786e146013131ffe006e00e9608435",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_cabinet_02\" by Kirill Sannikov, on Poly Haven. Set to 78% of its size. Its door is closed.",
+   "source": "painted_wooden_cabinet_02",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_cabinet_02"
+  },
+  "wall_shelf": {
+   "name": "Painted wall shelf",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    398.7,
+    877.6,
+    286.3
+   ],
+   "triangles": 524,
+   "bytes": 603260,
+   "sha256": "2eae77f3abfbff7a784431dc5c70968d036a0e8dd3139dffae5c166fe809667c",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"painted_wooden_shelves\" by Kirill Sannikov, on Poly Haven. Set to 78% of its size.",
+   "source": "painted_wooden_shelves",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/painted_wooden_shelves",
+   "hangs": 1100
+  },
+  "bookshelf": {
+   "name": "Weathered bookshelf",
+   "group": "Storage",
+   "type": "shelf",
+   "size": [
+    1374.0,
+    2063.4,
+    581.3
+   ],
+   "triangles": 4974,
+   "bytes": 1061612,
+   "sha256": "1dd716d09a8af9925ff468e67d8ce5254eb15473399b15dee49115340342b782",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wooden_bookshelf_worn\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "wooden_bookshelf_worn",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/wooden_bookshelf_worn"
+  },
+  "masonry_heater": {
+   "name": "Masonry heater",
+   "group": "Decor",
+   "type": "box",
+   "size": [
+    943.9,
+    2360.5,
+    1335.3
+   ],
+   "triangles": 4974,
+   "bytes": 1072316,
+   "sha256": "965fc3fdea3a4ebc2249566ed244849c47cd9d7621207ae31d2c79f44a3c91ae",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"scandinavian_masonry_heater\" by Kuutti Siitonen, on Poly Haven. It is without the chain of its damper.",
+   "source": "scandinavian_masonry_heater",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/scandinavian_masonry_heater"
+  },
+  "lidded_basket": {
+   "name": "Lidded basket",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    346.5,
+    199.9,
+    254.5
+   ],
+   "triangles": 4974,
+   "bytes": 1107028,
+   "sha256": "c5ef0d2053c348da730c5df27102abb5ccf94a1fa31f40b0c2ae774ebb29c989",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wicker_basket_02\" by Kuutti Siitonen, on Poly Haven.",
+   "source": "wicker_basket_02",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/wicker_basket_02",
+   "rests": true
+  },
+  "milk_can": {
+   "name": "Milk can",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    196.7,
+    287.5,
+    195.4
+   ],
+   "triangles": 3978,
+   "bytes": 649988,
+   "sha256": "9f628ee935d311f875cf90e9606dfaff9acda0045d49b7c85e022b973d9b774b",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"metal_jug\" by Anzor Lezhava, on Poly Haven.",
+   "source": "metal_jug",
+   "by": "Anzor Lezhava",
+   "link": "https://polyhaven.com/a/metal_jug",
+   "rests": true
+  },
+  "tulip_jug": {
+   "name": "Tulip jug",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    275.4,
+    211.3,
+    167.5
+   ],
+   "triangles": 3980,
+   "bytes": 556756,
+   "sha256": "f7062dad96993d20719af16226869e296d46ef8ab70d300b3656f1adf982b34f",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"jug_01\" by Kuutti Siitonen, on Poly Haven.",
+   "source": "jug_01",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/jug_01",
+   "rests": true
+  },
+  "enamel_pot": {
+   "name": "Enamel pot",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    262.6,
+    178.2,
+    180.5
+   ],
+   "triangles": 3980,
+   "bytes": 683080,
+   "sha256": "29b4104e9675f9158de8e784961201022156282e2a677ee6f260ebfcd0c703c5",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"pot_enamel_01\" by Kuutti Siitonen, on Poly Haven.",
+   "source": "pot_enamel_01",
+   "by": "Kuutti Siitonen",
+   "link": "https://polyhaven.com/a/pot_enamel_01",
+   "rests": true
+  },
+  "planter_box": {
+   "name": "Planter box",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    912.6,
+    425.0,
+    413.7
+   ],
+   "triangles": 4974,
+   "bytes": 906944,
+   "sha256": "d497b30c6c1e56007c4503600c2882d36d563d8b40bd87b272da5627c927bfa4",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"planter_box_01\" by James Ray Cock, on Poly Haven.",
+   "source": "planter_box_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/planter_box_01"
+  },
+  "long_planter_box": {
+   "name": "Long planter box",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1251.3,
+    453.2,
+    466.9
+   ],
+   "triangles": 4974,
+   "bytes": 935104,
+   "sha256": "0c9b4c11686a11fe8a870e808b2456f616e628346b3ca470330ad8e67475df77",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"planter_box_02\" by James Ray Cock, on Poly Haven.",
+   "source": "planter_box_02",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/planter_box_02"
+  },
+  "wooden_lantern": {
+   "name": "Wooden lantern",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    221.0,
+    530.1,
+    234.8
+   ],
+   "triangles": 4975,
+   "bytes": 1008972,
+   "sha256": "270ba237d1d7c629961e8660c0d7eb216464bcdef807cc40d54e27cf35b7dbc8",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wooden_lantern_01\" by James Ray Cock, on Poly Haven. Its glass is milky.",
+   "source": "wooden_lantern_01",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/wooden_lantern_01",
+   "rests": true,
+   "lampWatts": 6
+  },
+  "hurricane_lantern": {
+   "name": "Hurricane lantern",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    122.3,
+    294.3,
+    96.6
+   ],
+   "triangles": 5970,
+   "bytes": 463196,
+   "sha256": "aec986a6dc7c70fd279832acdcb9c1ddf2f3f50909901e3d9b58bcfb5d36ecdc",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"Lantern_01\" by Rajil Jose Macatangay, on Poly Haven. Its glass is milky.",
+   "source": "Lantern_01",
+   "by": "Rajil Jose Macatangay",
+   "link": "https://polyhaven.com/a/Lantern_01",
+   "rests": true,
+   "lampWatts": 6
+  }
+ }
+}

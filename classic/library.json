@@ -1,0 +1,733 @@
+{
+ "format": 1,
+ "name": "Classic",
+ "about": "Carved wood and brass in Victorian and Gothic styles, from Poly Haven, made lighter for the web",
+ "licence": "CC0 1.0",
+ "models": {
+  "four_poster_bed": {
+   "name": "Four-poster bed",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1492.0,
+    1535.9,
+    2041.4
+   ],
+   "triangles": 6965,
+   "bytes": 550876,
+   "sha256": "1000c295846b1335786f78cc9c0532ba18ae4c872f42c7561befa6106fe8ca38",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"GothicBed_01\" by Kirill Sannikov, on Poly Haven.",
+   "source": "GothicBed_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/GothicBed_01"
+  },
+  "carved_cabinet": {
+   "name": "Carved cabinet",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    1718.4,
+    2360.9,
+    1015.6
+   ],
+   "triangles": 6965,
+   "bytes": 579332,
+   "sha256": "c8f4c993fbd10bcb37f46416a86550e993a81bb522f93c5e74f714be5ca3d8ca",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"GothicCabinet_01\" by Kirill Sannikov, on Poly Haven. Its doors are closed.",
+   "source": "GothicCabinet_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/GothicCabinet_01"
+  },
+  "carved_commode": {
+   "name": "Carved commode",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1201.4,
+    1212.0,
+    580.7
+   ],
+   "triangles": 3897,
+   "bytes": 349900,
+   "sha256": "1058c5f6641b8c9daecb633e98fcc7b7dd2512075cdfcc59ecc6e08a421fe432",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"GothicCommode_01\" by Kirill Sannikov, on Poly Haven.",
+   "source": "GothicCommode_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/GothicCommode_01"
+  },
+  "glazed_dresser": {
+   "name": "Glazed dresser",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    2021.5,
+    2234.3,
+    669.9
+   ],
+   "triangles": 6965,
+   "bytes": 867640,
+   "sha256": "afc16295be1cbcbc8d67e24ba24080e9f1f602cf83d3405bc039afb1e0844173",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"vintage_cabinet_01\" by Rico Cilliers, on Poly Haven. Its doors are without glass.",
+   "source": "vintage_cabinet_01",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/vintage_cabinet_01"
+  },
+  "nightstand": {
+   "name": "Nightstand",
+   "group": "Bedroom",
+   "type": "cabinet",
+   "size": [
+    567.8,
+    700.0,
+    424.2
+   ],
+   "triangles": 2002,
+   "bytes": 230336,
+   "sha256": "de1fa9f43fc32de9d2dc3d44110c45ae7db35eda94a1a0aa4fb4edaea714a53c",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"ClassicNightstand_01\" by Kirill Sannikov, on Poly Haven.",
+   "source": "ClassicNightstand_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/ClassicNightstand_01"
+  },
+  "green_armchair": {
+   "name": "Green armchair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    673.1,
+    1058.5,
+    664.4
+   ],
+   "triangles": 4213,
+   "bytes": 329656,
+   "sha256": "ee869b59e41a581f2e7b9255a9839cc85b5b3fc8252847bf9fd698b314509418",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"GreenChair_01\" by Kirill Sannikov, on Poly Haven.",
+   "source": "GreenChair_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/GreenChair_01"
+  },
+  "throne_chair": {
+   "name": "Throne chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    688.2,
+    2273.8,
+    658.4
+   ],
+   "triangles": 6965,
+   "bytes": 509264,
+   "sha256": "9479e4d9cfa3a2e4c3608a6759b7c95111248094814ecbadc7e337320afc90ca",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"WoodenChair_01\" by Jake Mobley, on Poly Haven.",
+   "source": "WoodenChair_01",
+   "by": "Jake Mobley",
+   "link": "https://polyhaven.com/a/WoodenChair_01"
+  },
+  "carved_armchair": {
+   "name": "Carved armchair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    580.6,
+    1033.6,
+    603.9
+   ],
+   "triangles": 5969,
+   "bytes": 855464,
+   "sha256": "897a2a9c1594b862cff6073f87b3bf9ffa2f6356dafe465360d143fa4fb477e8",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"gallinera_chair\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "gallinera_chair",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/gallinera_chair"
+  },
+  "barber_chair": {
+   "name": "Barber chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    756.5,
+    1489.0,
+    1327.9
+   ],
+   "triangles": 4280,
+   "bytes": 538316,
+   "sha256": "2258db227ba94cf194656d974e709a5a41e66e4c1c46712e75e0e1ab4a12a005",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"BarberShopChair_01\" by Fernando Quinn, on Poly Haven.",
+   "source": "BarberShopChair_01",
+   "by": "Fernando Quinn",
+   "link": "https://polyhaven.com/a/BarberShopChair_01"
+  },
+  "loveseat": {
+   "name": "Loveseat",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    1571.5,
+    796.5,
+    658.0
+   ],
+   "triangles": 4101,
+   "bytes": 303960,
+   "sha256": "41cc65a4b960fac15740f1d93fde32f47d4b69da70e0fefd22872795b70c0432",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"Sofa_01\" by Kirill Sannikov, on Poly Haven.",
+   "source": "Sofa_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/Sofa_01"
+  },
+  "patterned_sofa": {
+   "name": "Patterned sofa",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    2731.2,
+    1118.3,
+    925.4
+   ],
+   "triangles": 6965,
+   "bytes": 1625976,
+   "sha256": "22a00cddbc01feca673b5076a22453e5a148ebdaf813e508017e809056fc9245",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"sofa_03\" by Fran Calvente, on Poly Haven.",
+   "source": "sofa_03",
+   "by": "Fran Calvente",
+   "link": "https://polyhaven.com/a/sofa_03"
+  },
+  "carved_coffee_table": {
+   "name": "Carved coffee table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1440.9,
+    558.3,
+    1440.9
+   ],
+   "triangles": 6964,
+   "bytes": 1078456,
+   "sha256": "6aec20e404bb420549e741250b21bea52312c73fe2f1ff1bcaa873727b0e85d1",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"gothic_coffee_table\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "gothic_coffee_table",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/gothic_coffee_table"
+  },
+  "console_table": {
+   "name": "Console table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1543.0,
+    949.1,
+    589.3
+   ],
+   "triangles": 5969,
+   "bytes": 477704,
+   "sha256": "b72a887e9301194d5ab4e42c7833e792e8bdde95ebb29e30d2ebc9ab215322cb",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"ClassicConsole_01\" by Kirill Sannikov, on Poly Haven.",
+   "source": "ClassicConsole_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/ClassicConsole_01"
+  },
+  "round_side_table": {
+   "name": "Round side table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    796.2,
+    746.0,
+    796.2
+   ],
+   "triangles": 4254,
+   "bytes": 688936,
+   "sha256": "ec806d396d5136c675cd1bb117280656c30f4dd9ff943c87e524c26cc461c529",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"round_wooden_table_02\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "round_wooden_table_02",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/round_wooden_table_02"
+  },
+  "low_chest": {
+   "name": "Low carved chest",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    830.1,
+    487.8,
+    518.3
+   ],
+   "triangles": 5528,
+   "bytes": 729788,
+   "sha256": "b31701a46c957c3ee9fc689f6e8965d24a4235c4584d9b83b6e96827652477a3",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"gallinera_table\" by Ulan Cabanilla, on Poly Haven.",
+   "source": "gallinera_table",
+   "by": "Ulan Cabanilla",
+   "link": "https://polyhaven.com/a/gallinera_table"
+  },
+  "grandfather_clock": {
+   "name": "Grandfather clock",
+   "group": "Decor",
+   "type": "box",
+   "size": [
+    625.6,
+    2190.6,
+    426.6
+   ],
+   "triangles": 5966,
+   "bytes": 1000480,
+   "sha256": "751cb3fdc8177c629af1447dca45611eaf08a39f3833f8c9996dce2e1967f4f0",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"vintage_grandfather_clock_01\" by Yann Kervran, James Ray Cock, on Poly Haven.",
+   "source": "vintage_grandfather_clock_01",
+   "by": "Yann Kervran, James Ray Cock",
+   "link": "https://polyhaven.com/a/vintage_grandfather_clock_01"
+  },
+  "mantel_clock": {
+   "name": "Mantel clock",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    342.3,
+    160.5,
+    126.2
+   ],
+   "triangles": 3979,
+   "bytes": 785992,
+   "sha256": "ca2a9c5f6bd9891690d85ede2aea6d3154275dcc4eff9904914de5df38f5b4c9",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"mantel_clock_01\" by Yann Kervran, Rico Cilliers, on Poly Haven.",
+   "source": "mantel_clock_01",
+   "by": "Yann Kervran, Rico Cilliers",
+   "link": "https://polyhaven.com/a/mantel_clock_01",
+   "rests": true
+  },
+  "shaded_chandelier": {
+   "name": "Chandelier with shades",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    746.8,
+    798.3,
+    815.2
+   ],
+   "triangles": 6964,
+   "bytes": 547412,
+   "sha256": "55756bf45c04b9d0562dba1c2958725d45e825a9a91aeb003d774f2463b1ecae",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"Chandelier_01\" by Kirill Sannikov, on Poly Haven.",
+   "source": "Chandelier_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/Chandelier_01",
+   "hangs": "ceiling",
+   "lampWatts": 44
+  },
+  "brass_chandelier": {
+   "name": "Brass chandelier",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    678.3,
+    848.0,
+    618.6
+   ],
+   "triangles": 6965,
+   "bytes": 537196,
+   "sha256": "3dff5bb897b46ca7f8c31c1a284a289a0bd13376156983cc6475ee76859685be",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"Chandelier_02\" by Kirill Sannikov, on Poly Haven.",
+   "source": "Chandelier_02",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/Chandelier_02",
+   "hangs": "ceiling",
+   "lampWatts": 44
+  },
+  "candle_chandelier": {
+   "name": "Candle chandelier",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    718.6,
+    1040.6,
+    736.7
+   ],
+   "triangles": 6964,
+   "bytes": 580232,
+   "sha256": "e9bddb506bb61da61a6897ab641414a248478644e1b5e196d69c850a56dd49d2",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"Chandelier_03\" by Kirill Sannikov, on Poly Haven.",
+   "source": "Chandelier_03",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/Chandelier_03",
+   "hangs": "ceiling",
+   "lampWatts": 44
+  },
+  "lantern_pendant": {
+   "name": "Lantern pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    579.2,
+    877.6,
+    574.6
+   ],
+   "triangles": 5971,
+   "bytes": 540236,
+   "sha256": "4a2e9e77f4b11c6f7037d200ec7be5730b105d9eca03ba53bc67a3d7442b848b",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"lantern_chandelier_01\" by Kirill Sannikov, on Poly Haven. Its glass is milky.",
+   "source": "lantern_chandelier_01",
+   "by": "Kirill Sannikov",
+   "link": "https://polyhaven.com/a/lantern_chandelier_01",
+   "hangs": "ceiling",
+   "lampWatts": 20
+  },
+  "oil_lamp": {
+   "name": "Oil lamp",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    220.0,
+    801.6,
+    220.0
+   ],
+   "triangles": 4975,
+   "bytes": 753736,
+   "sha256": "052cdfea92925d3dec8d3d34307e801aa7c2418eae63e441a142597f2424d542",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"vintage_oil_lamp\" by Monsta3D, on Poly Haven. Its glass is milky.",
+   "source": "vintage_oil_lamp",
+   "by": "Monsta3D",
+   "link": "https://polyhaven.com/a/vintage_oil_lamp",
+   "rests": true,
+   "lampWatts": 6
+  },
+  "candelabra": {
+   "name": "Candelabra",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    408.3,
+    809.5,
+    364.0
+   ],
+   "triangles": 6965,
+   "bytes": 1324916,
+   "sha256": "e676491b53298186edfdcd417b56592a12dcce979ed74b98a679097ae8636fd5",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"brass_candleholders\" by Tina, on Poly Haven. One of the three holders in it.",
+   "source": "brass_candleholders",
+   "by": "Tina",
+   "link": "https://polyhaven.com/a/brass_candleholders",
+   "rests": true
+  },
+  "candlesticks": {
+   "name": "Brass candlesticks",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    389.3,
+    379.5,
+    137.4
+   ],
+   "triangles": 4974,
+   "bytes": 411136,
+   "sha256": "86a8cd2e891e17b7563d1a5057953f99d231bfcbb2ca356e5218980b8eea3704",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"brass_candleholders\" by Tina, on Poly Haven. Two of the three holders in it, closer together.",
+   "source": "brass_candleholders",
+   "by": "Tina",
+   "link": "https://polyhaven.com/a/brass_candleholders",
+   "rests": true
+  },
+  "wooden_candlestick": {
+   "name": "Wooden candlestick",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    97.2,
+    219.7,
+    98.6
+   ],
+   "triangles": 2487,
+   "bytes": 902976,
+   "sha256": "39a27eed94328efa963e6096c8df398e622056a7568c8e500f6ec3a187286826",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"wooden_candlestick\" by Josh Dean, on Poly Haven.",
+   "source": "wooden_candlestick",
+   "by": "Josh Dean",
+   "link": "https://polyhaven.com/a/wooden_candlestick",
+   "rests": true
+  },
+  "landscape_painting": {
+   "name": "Landscape painting",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    603.0,
+    464.1,
+    20.0
+   ],
+   "triangles": 938,
+   "bytes": 359336,
+   "sha256": "11830f747027743c02305689d344585390018a019589fc3f170d7113fb9adf0c",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"fancy_picture_frame_01\" by Rob Tuytel, Rico Cilliers, on Poly Haven.",
+   "source": "fancy_picture_frame_01",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/fancy_picture_frame_01",
+   "hangs": 1350
+  },
+  "town_painting": {
+   "name": "Town painting",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    660.8,
+    770.6,
+    88.1
+   ],
+   "triangles": 5969,
+   "bytes": 616816,
+   "sha256": "7b71b7a70d8b3a800c906db8ce6cd09e4879acae7e530d70869b3cdab8dd5610",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"fancy_picture_frame_02\" by Rob Tuytel, Rico Cilliers, on Poly Haven.",
+   "source": "fancy_picture_frame_02",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "hangs": 1200
+  },
+  "oval_photograph": {
+   "name": "Oval photograph",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    385.2,
+    502.6,
+    20.4
+   ],
+   "triangles": 3980,
+   "bytes": 519368,
+   "sha256": "2ba0d33453012190d315477881be2da908fa33a69bcd71452dc8c151d13a73a4",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"hanging_picture_frame_03\" by James Ray Cock, on Poly Haven.",
+   "source": "hanging_picture_frame_03",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/hanging_picture_frame_03",
+   "hangs": 1350
+  },
+  "marble_bust": {
+   "name": "Marble bust",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    272.0,
+    514.9,
+    299.6
+   ],
+   "triangles": 4974,
+   "bytes": 373460,
+   "sha256": "679fe89568d79c62bf75c4c3362d6c3abe82bda941fbb520e45ab36b9cf5394d",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"marble_bust_01\" by Rico Cilliers, on Poly Haven.",
+   "source": "marble_bust_01",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/marble_bust_01",
+   "rests": true
+  },
+  "horse_figurine": {
+   "name": "Horse figurine",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    162.9,
+    220.0,
+    107.8
+   ],
+   "triangles": 4975,
+   "bytes": 381804,
+   "sha256": "d1e68323215cc470ad4dab1195d3d1befa71a0ad3dfa634831fb3881267fcced",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"horse_statue_01\" by Rico Cilliers, on Poly Haven.",
+   "source": "horse_statue_01",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/horse_statue_01",
+   "rests": true
+  },
+  "tea_set": {
+   "name": "Tea set",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    497.1,
+    163.4,
+    320.2
+   ],
+   "triangles": 6964,
+   "bytes": 781164,
+   "sha256": "b52f1672512ff3b8294162bb3bcd0fdd05c43c346521c94eb74707e656608a7c",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"tea_set_01\" by James Ray Cock, Rico Cilliers, Jurita Burger, on Poly Haven. Its pieces stand closer together, without the two large plates.",
+   "source": "tea_set_01",
+   "by": "James Ray Cock, Rico Cilliers, Jurita Burger",
+   "link": "https://polyhaven.com/a/tea_set_01",
+   "rests": true
+  },
+  "goblets": {
+   "name": "Brass goblets",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    453.9,
+    273.4,
+    298.0
+   ],
+   "triangles": 3980,
+   "bytes": 312448,
+   "sha256": "6de655f8fb7a64356c1a2ac4852ef4e2606f7530fc3fb8d946537b5b86a462a0",
+   "added": "2026-12-25",
+   "tags": [
+    "Poly Haven"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"brass_goblets\" by Tina, on Poly Haven.",
+   "source": "brass_goblets",
+   "by": "Tina",
+   "link": "https://polyhaven.com/a/brass_goblets",
+   "rests": true
+  }
+ }
+}
