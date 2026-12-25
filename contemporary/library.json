@@ -1,0 +1,908 @@
+{
+ "format": 1,
+ "name": "Onyx",
+ "about": "Dark contemporary: low deep seating, marble and dark stone, smoked oak, black metal and bronze, for every room",
+ "licence": "CC0 1.0",
+ "models": {
+  "onyx_low_sectional": {
+   "name": "Onyx low corner sofa",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    2950.0,
+    830.4,
+    1730.0
+   ],
+   "triangles": 10828,
+   "bytes": 388864,
+   "sha256": "68d7a02b690cc91e8001407380376b23bde6dc0b4b0aa58d9ba6d8f333f60d40",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "long": "right"
+  },
+  "onyx_sofa": {
+   "name": "Onyx wrapped sofa",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    2338.0,
+    840.4,
+    970.0
+   ],
+   "triangles": 6640,
+   "bytes": 277124,
+   "sha256": "f02ce8b5c0f213ef7776b09a7f04e56e0f3daa0e03d0d22c9dcefeafc2bb01fc",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_curve_armchair": {
+   "name": "Onyx curved armchair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    807.5,
+    758.8,
+    739.9
+   ],
+   "triangles": 3444,
+   "bytes": 226848,
+   "sha256": "e8ef815fbb8713a7533e7e90b9f29b5026fbe5e5f252ea596bd1b9daed74d26c",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_shell_lounge": {
+   "name": "Onyx shell lounge chair with footstool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    872.9,
+    1000.0,
+    1521.1
+   ],
+   "triangles": 5364,
+   "bytes": 193568,
+   "sha256": "1a4b9c81fe65832fcdd763ed7b05f3e54142c61dcb66ab646434393b8c226215",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_tub_chair": {
+   "name": "Onyx tub dining chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    602.0,
+    801.6,
+    540.1
+   ],
+   "triangles": 2060,
+   "bytes": 99460,
+   "sha256": "4249f2d99b5c8404316a638764ff74039864ce48381807f1059a26b1765eca0a",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_bar_stool": {
+   "name": "Onyx counter stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    449.5,
+    900.0,
+    438.2
+   ],
+   "triangles": 2548,
+   "bytes": 57732,
+   "sha256": "ef2ae973a277b208dba2602a49acd8065611e958c41f830d140621439efaa5b9",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_bed_bench": {
+   "name": "Onyx bouclé bench",
+   "group": "Seating",
+   "type": "bench",
+   "size": [
+    1300.0,
+    461.7,
+    440.0
+   ],
+   "triangles": 2084,
+   "bytes": 135580,
+   "sha256": "47351a24df2508cc2cf9a8e4d1811a540237d92f0abc3495d63267c6faa8db49",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_marble_coffee_table": {
+   "name": "Onyx round marble coffee table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    980.0,
+    360.0,
+    980.0
+   ],
+   "triangles": 1992,
+   "bytes": 115812,
+   "sha256": "993745f6bedeef156918d4dd8f5ef9d87f46a622032be7a804d3fc937202e3d1",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_drum_table": {
+   "name": "Onyx drum coffee table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1000.0,
+    360.0,
+    1000.0
+   ],
+   "triangles": 2804,
+   "bytes": 116600,
+   "sha256": "a154f67de7e39834174756061a859ede0cb907fa1cd1c291a383888999968f58",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_nesting_tables": {
+   "name": "Onyx nesting tray tables",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1110.0,
+    439.0,
+    930.0
+   ],
+   "triangles": 3472,
+   "bytes": 180216,
+   "sha256": "4f66b127ee124e87af301b9df0dc95b7e9bbcba74476132d0fbecf137dd59ef1",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_side_table": {
+   "name": "Onyx marble side table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    440.0,
+    478.2,
+    440.0
+   ],
+   "triangles": 2292,
+   "bytes": 86072,
+   "sha256": "2004574d829fb584003c1e1b634dd16602d932391df3bf60fa870fffd284384a",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_dining_table": {
+   "name": "Onyx stone dining table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    2200.0,
+    750.0,
+    1050.0
+   ],
+   "triangles": 1404,
+   "bytes": 67236,
+   "sha256": "d3ed30f2db105c0e2418d5ea15d5d4858c91cc06fa62abe496c04939bb8c4b79",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_linear_pendant": {
+   "name": "Onyx bar pendant with five lamps",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    1500.0,
+    950.0,
+    115.4
+   ],
+   "triangles": 3536,
+   "bytes": 86208,
+   "sha256": "a6a585ebfa1cc6e0558835707de3f8c2d352b8de016f172992bed4b8d371d3a2",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 30
+  },
+  "onyx_ring_cluster": {
+   "name": "Onyx cluster of light rings",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    1214.0,
+    1100.0,
+    944.0
+   ],
+   "triangles": 4120,
+   "bytes": 130352,
+   "sha256": "ce7a1e63b4fc74d55e1f9d8466eb208e673b28dd5a7cdfee983e89526876b756",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 60
+  },
+  "onyx_cylinder_wall_light": {
+   "name": "Onyx up and down wall light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    90.0,
+    320.0,
+    125.0
+   ],
+   "triangles": 632,
+   "bytes": 18400,
+   "sha256": "189825ed1c3b8a956d4610d3b874b2a2019275885403771ca670d3a33af9ad58",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1700,
+   "lampWatts": 18
+  },
+  "onyx_floor_lamp": {
+   "name": "Onyx slim floor lamp",
+   "group": "Lighting",
+   "type": "box",
+   "size": [
+    280.0,
+    1510.3,
+    436.0
+   ],
+   "triangles": 1528,
+   "bytes": 36140,
+   "sha256": "7aca1e5d39c066454325a6ff4be0dbe61537c17e1d35c38dcf0e58f892a2e0ca",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "lampWatts": 12,
+   "lampAt": 1420
+  },
+  "onyx_table_lamp": {
+   "name": "Onyx marble table lamp",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    345.0,
+    482.2,
+    345.0
+   ],
+   "triangles": 1656,
+   "bytes": 65732,
+   "sha256": "00efaa3ae2b24f02ccdfc2a29cb10f5636f83b14daacf6ed467b06aaf99d60e9",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true,
+   "lampWatts": 9,
+   "lampAt": 370
+  },
+  "onyx_media_bench": {
+   "name": "Onyx low marble media bench",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    2400.0,
+    400.0,
+    420.0
+   ],
+   "triangles": 1732,
+   "bytes": 75652,
+   "sha256": "a3debdf6f757bf380e1c713a739a2fa6e14f48847aafcf85b89d17da9ccdb065",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_sideboard": {
+   "name": "Onyx fluted sideboard",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    2010.0,
+    800.0,
+    470.0
+   ],
+   "triangles": 4948,
+   "bytes": 234712,
+   "sha256": "1f1a44f9933a891638a27434d0b43f95e1b5440b51fbb21cb0fe05ecc0f273c4",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_wardrobe": {
+   "name": "Onyx smoked-glass wardrobe",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    1800.0,
+    2300.0,
+    632.0
+   ],
+   "triangles": 4752,
+   "bytes": 164200,
+   "sha256": "e94037303a01f8d7a1618d1ffc5053b711017be03a03b3fc4a4c80ec8830666e",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_display_shelf": {
+   "name": "Onyx display shelf",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    1400.0,
+    2100.0,
+    340.0
+   ],
+   "triangles": 8436,
+   "bytes": 301276,
+   "sha256": "b90ce7236f8dfadf66a0f92486da1dbc14ce4648d00522714ab99dafe8665719",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_console_table": {
+   "name": "Onyx stone-top console",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1300.0,
+    800.0,
+    360.0
+   ],
+   "triangles": 1600,
+   "bytes": 106344,
+   "sha256": "e20d43f1bd901b14b508ca3e4d5ecf5a1b0ca20fe3922589775b0c312f88997c",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_king_bed": {
+   "name": "Onyx king bed with wall panel",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    3040.0,
+    1200.0,
+    2160.0
+   ],
+   "triangles": 11548,
+   "bytes": 453084,
+   "sha256": "2b7a9420c6ef454b11e8e41df373fa08f8df1a639e1dfc73b987e8145acc7ede",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_queen_bed": {
+   "name": "Onyx queen platform bed",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1800.0,
+    939.1,
+    2255.1
+   ],
+   "triangles": 8416,
+   "bytes": 361212,
+   "sha256": "8217d3058497f74881fff0712d76d96bdb2a6a94a215ed46059085c915e081c8",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_nightstand": {
+   "name": "Onyx rounded nightstand",
+   "group": "Bedroom",
+   "type": "cabinet",
+   "size": [
+    556.0,
+    480.0,
+    437.0
+   ],
+   "triangles": 2472,
+   "bytes": 139408,
+   "sha256": "0c04719e86c547f3c3a35b9347cc1044bd7fd75a6b8f08b01e7226701f13f9f6",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_dresser": {
+   "name": "Onyx six-drawer dresser",
+   "group": "Bedroom",
+   "type": "cabinet",
+   "size": [
+    1510.0,
+    820.0,
+    490.0
+   ],
+   "triangles": 2604,
+   "bytes": 142624,
+   "sha256": "be28d75e9c1ad5e6107038d1d4fff10ba6ecf895bab9ba78f4f534721eda1771",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_writing_desk": {
+   "name": "Onyx stone-foot desk",
+   "group": "Office",
+   "type": "coffee_table",
+   "size": [
+    1600.0,
+    753.0,
+    700.0
+   ],
+   "triangles": 3044,
+   "bytes": 159264,
+   "sha256": "7f6f385599f4650d32f6aa91d05f0fb6fe0265bf52334616f074652b4fc9d8fe",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_desk_chair": {
+   "name": "Onyx padded desk chair",
+   "group": "Office",
+   "type": "chair",
+   "size": [
+    630.0,
+    1127.6,
+    643.8
+   ],
+   "triangles": 4584,
+   "bytes": 93400,
+   "sha256": "906337a8ac6bc72b37cc6b52183a2c6376d5cd20f7afe1192daa3239c931c6fb",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_kitchen_island": {
+   "name": "Onyx marble kitchen island",
+   "group": "Kitchen",
+   "type": "cabinet",
+   "size": [
+    2200.0,
+    920.0,
+    950.0
+   ],
+   "triangles": 5148,
+   "bytes": 231280,
+   "sha256": "a494545a076b50c7237041132bfb445ebf0203d5f95bffbcbb0ac1432f278776",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_place_setting": {
+   "name": "Onyx place setting",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    420.0,
+    200.0,
+    387.0
+   ],
+   "triangles": 2960,
+   "bytes": 94716,
+   "sha256": "693d3e0dc35762fb983946e53ee7f7d488b75c19ba27b874ac2b5e176f45db2e",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "onyx_floating_vanity": {
+   "name": "Onyx wall-hung vanity",
+   "group": "Bathroom",
+   "type": "basin",
+   "size": [
+    1208.0,
+    701.0,
+    504.0
+   ],
+   "triangles": 3228,
+   "bytes": 163596,
+   "sha256": "8a990cae15870af4c9f1b41eea8747654d3373e7b6ed59740aae746c6f95f438",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 430
+  },
+  "onyx_towel_rail": {
+   "name": "Onyx towel rail with shelf",
+   "group": "Bathroom",
+   "type": "decor",
+   "size": [
+    624.0,
+    510.0,
+    240.0
+   ],
+   "triangles": 1456,
+   "bytes": 56308,
+   "sha256": "8063b7674af2225e451e410a4b4be425ddf2e40e67bb03c4583db298b1b3385f",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1200
+  },
+  "onyx_lit_mirror": {
+   "name": "Onyx lit mirror",
+   "group": "Bathroom",
+   "type": "decor",
+   "size": [
+    800.0,
+    1000.0,
+    43.5
+   ],
+   "triangles": 2416,
+   "bytes": 70876,
+   "sha256": "f02aa15ab1f4451360e3184980343f0c34044aec91ccf59024fcbe2ad1d1fa70",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1050,
+   "lampWatts": 12
+  },
+  "onyx_outdoor_sofa": {
+   "name": "Onyx teak outdoor sofa",
+   "group": "Outdoor",
+   "type": "sofa",
+   "size": [
+    1860.0,
+    842.1,
+    820.0
+   ],
+   "triangles": 6284,
+   "bytes": 276184,
+   "sha256": "8236126c3018d5974bbb25f9677cd18c15566cb89c720398fd96d7e9c43f0bb2",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_woven_chair": {
+   "name": "Onyx woven bowl chair",
+   "group": "Outdoor",
+   "type": "chair",
+   "size": [
+    842.0,
+    731.4,
+    757.0
+   ],
+   "triangles": 7212,
+   "bytes": 300988,
+   "sha256": "8eae0c1abfcd09b5c8b8b73984f1c1e8ca68b18e83cd82d0dbda9a093fb2a542",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_long_planter": {
+   "name": "Onyx long planter with grasses",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1879.1,
+    1061.3,
+    808.6
+   ],
+   "triangles": 5448,
+   "bytes": 148932,
+   "sha256": "de9fb4ebb28b740e49a5a4b179a8f973c8a65e1c75158e87abcf4a503c3edc04",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_pot_group": {
+   "name": "Onyx group of three pots",
+   "group": "Outdoor",
+   "type": "plant",
+   "size": [
+    1223.6,
+    1132.1,
+    1003.2
+   ],
+   "triangles": 3400,
+   "bytes": 93620,
+   "sha256": "c0301e0aae547e72184a3e257fddcd034f8445a3c52a7ce37c501557b5211413",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "onyx_branch_vase": {
+   "name": "Onyx vase with branches",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    919.4,
+    1013.5,
+    799.0
+   ],
+   "triangles": 3792,
+   "bytes": 119548,
+   "sha256": "333a50c3b3617ecc829c7f65cc8af3adad0a704b63fed68c66c7a7c390502694",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "onyx_abstract_painting": {
+   "name": "Onyx large abstract painting",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    1400.0,
+    950.0,
+    32.0
+   ],
+   "triangles": 620,
+   "bytes": 52376,
+   "sha256": "dae430f5dd9751244c1a38255ea47a03b2b1b58fd1170fe5d5698106d04b89b0",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1100
+  },
+  "onyx_figure_sculpture": {
+   "name": "Onyx pair of figures",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    200.0,
+    498.4,
+    120.0
+   ],
+   "triangles": 2604,
+   "bytes": 82216,
+   "sha256": "4c960f5e43430765984a5b39b93f2ada058cbd0e588e1f0cb319ff03bf7309d8",
+   "added": "2026-12-25",
+   "tags": [
+    "Dark contemporary",
+    "Onyx"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  }
+ }
+}

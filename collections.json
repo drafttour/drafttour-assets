@@ -15,6 +15,13 @@
    "models": 32,
    "bytes": 20444312
   },
+  "contemporary": {
+   "name": "Onyx",
+   "about": "Dark contemporary: low deep seating, marble and dark stone, smoked oak, black metal and bronze, for every room",
+   "licence": "CC0 1.0",
+   "models": 40,
+   "bytes": 6203760
+  },
   "farmhouse": {
    "name": "Farmhouse",
    "about": "Painted and weathered country furniture from Poly Haven, made lighter for the web",
