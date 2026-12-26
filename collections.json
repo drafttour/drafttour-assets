@@ -29,6 +29,13 @@
    "models": 22,
    "bytes": 17044660
   },
+  "garden": {
+   "name": "Garden",
+   "about": "Plants, flowers, rocks and planters for gardens and terraces, from Poly Haven, made lighter for the web",
+   "licence": "CC0 1.0",
+   "models": 26,
+   "bytes": 15539340
+  },
   "industrial": {
    "name": "Industrial",
    "about": "Metal, worn wood and caged lamps for workshops, lofts and cafes, from Poly Haven, made lighter for the web",

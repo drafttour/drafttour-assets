@@ -1,0 +1,610 @@
+{
+ "format": 1,
+ "name": "Garden",
+ "about": "Plants, flowers, rocks and planters for gardens and terraces, from Poly Haven, made lighter for the web",
+ "licence": "CC0 1.0",
+ "models": {
+  "big_leaf_plant": {
+   "name": "Big-leaf plant",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    840.8,
+    594.0,
+    735.9
+   ],
+   "triangles": 5904,
+   "bytes": 363428,
+   "sha256": "7ce1e22f40c926fc849629d069898ee96047c6fca2b976f265ba5469817dcf68",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"calathea_orbifolia_01\" by Rob Tuytel, Rico Cilliers, on Poly Haven. Set to 140% of its size.",
+   "source": "calathea_orbifolia_01",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  "big_leaf_group": {
+   "name": "Big-leaf plants",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1013.5,
+    394.2,
+    608.7
+   ],
+   "triangles": 6988,
+   "bytes": 390544,
+   "sha256": "0df2393729da174c13b3386b5f110e7e0d1aca82ab9d1d0fddce294839c7510a",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"calathea_orbifolia_01\" by Rob Tuytel, Rico Cilliers, on Poly Haven. Put together from several parts. Set to 130% of its size.",
+   "source": "calathea_orbifolia_01",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/calathea_orbifolia_01"
+  },
+  "fern": {
+   "name": "Fern",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    989.7,
+    427.7,
+    893.7
+   ],
+   "triangles": 2384,
+   "bytes": 196184,
+   "sha256": "e08697774e1cb8abafd0c9d98147268fe538bb5fb280b3476a0fab9c2cc4a0b2",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"fern_02\" by Rob Tuytel, Rico Cilliers, on Poly Haven.",
+   "source": "fern_02",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/fern_02"
+  },
+  "fern_bed": {
+   "name": "Bed of ferns",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    2089.9,
+    427.7,
+    1161.9
+   ],
+   "triangles": 6232,
+   "bytes": 305936,
+   "sha256": "863dab37891b2c6fdddf691709fc3c1495c8f08932786312c9927f43450e0127",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"fern_02\" by Rob Tuytel, Rico Cilliers, on Poly Haven. Put together from several parts.",
+   "source": "fern_02",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/fern_02"
+  },
+  "anthurium": {
+   "name": "Anthurium",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1075.5,
+    599.6,
+    1370.4
+   ],
+   "triangles": 6930,
+   "bytes": 347540,
+   "sha256": "16cae705279d3ca0081243f5e2a53f328dddab179765f54f3ef8fc0631ac0731",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"anthurium_botany_01\" by Rob Tuytel, Rico Cilliers, on Poly Haven. Set to 120% of its size.",
+   "source": "anthurium_botany_01",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/anthurium_botany_01"
+  },
+  "anthurium_group": {
+   "name": "Low anthuriums",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    769.9,
+    301.5,
+    542.2
+   ],
+   "triangles": 6930,
+   "bytes": 366432,
+   "sha256": "99d1367b824ede214856aec117cae3f6ab769723da32ae72f617e8f43fa5ad7b",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"anthurium_botany_01\" by Rob Tuytel, Rico Cilliers, on Poly Haven. Put together from several parts.",
+   "source": "anthurium_botany_01",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/anthurium_botany_01"
+  },
+  "gazania": {
+   "name": "Gazania",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    337.6,
+    165.5,
+    326.2
+   ],
+   "triangles": 3540,
+   "bytes": 504232,
+   "sha256": "6cbf19eca099e230c1fa8cc042688c0233a0575303ae7309df1c38303f662531",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"flower_gazania\" by James Ray Cock, Jenelle van Heerden, on Poly Haven.",
+   "source": "flower_gazania",
+   "by": "James Ray Cock, Jenelle van Heerden",
+   "link": "https://polyhaven.com/a/flower_gazania"
+  },
+  "gazania_bed": {
+   "name": "Bed of gazanias",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    660.0,
+    118.2,
+    502.7
+   ],
+   "triangles": 6930,
+   "bytes": 741696,
+   "sha256": "6b02032c21a91d5bcd54eac90d02ee68deb0314a424985f9bacd0db09bf7cc7e",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"flower_gazania\" by James Ray Cock, Jenelle van Heerden, on Poly Haven. Put together from several parts. Its parts are set to other sizes.",
+   "source": "flower_gazania",
+   "by": "James Ray Cock, Jenelle van Heerden",
+   "link": "https://polyhaven.com/a/flower_gazania"
+  },
+  "periwinkle": {
+   "name": "Periwinkle",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    270.1,
+    114.7,
+    261.1
+   ],
+   "triangles": 5660,
+   "bytes": 566752,
+   "sha256": "1e6f2a2b4714217c22bf27d9f3f95cb450454e597198023d73ba04e1cee17767",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"periwinkle_plant\" by Amal Kumar, on Poly Haven. Put together from several parts. Its parts are set to other sizes. The feet of its stems are cut off.",
+   "source": "periwinkle_plant",
+   "by": "Amal Kumar",
+   "link": "https://polyhaven.com/a/periwinkle_plant"
+  },
+  "leafy_shrub": {
+   "name": "Leafy shrub",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    619.1,
+    854.7,
+    584.2
+   ],
+   "triangles": 6929,
+   "bytes": 398988,
+   "sha256": "ff9a7214016ece900f6dedd5086cd7c893d46630ef41b5dae1cc5cb0520c1e00",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"shrub_04\" by Rico Cilliers, on Poly Haven. Set to 400% of its size. Its leaves are a deeper green.",
+   "source": "shrub_04",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/shrub_04"
+  },
+  "low_shrub": {
+   "name": "Low leafy shrub",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    334.8,
+    487.0,
+    390.2
+   ],
+   "triangles": 6589,
+   "bytes": 329904,
+   "sha256": "e98a863634484c8f8faca847644c6ac92769e1d32023476e64c075527ebe4fc7",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"shrub_04\" by Rico Cilliers, on Poly Haven. Set to 300% of its size. Its leaves are a deeper green.",
+   "source": "shrub_04",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/shrub_04"
+  },
+  "bush": {
+   "name": "Bush",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1098.1,
+    1430.5,
+    992.7
+   ],
+   "triangles": 7000,
+   "bytes": 756948,
+   "sha256": "fdde8d93c0b258f959bf828f39d5ac195f9443a6392cb350d6925b8a7591223b",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"searsia_lucida\" by James Ray Cock, Jenelle van Heerden, on Poly Haven. It has fewer and larger leaves, in a deeper green.",
+   "source": "searsia_lucida",
+   "by": "James Ray Cock, Jenelle van Heerden",
+   "link": "https://polyhaven.com/a/searsia_lucida"
+  },
+  "tall_bush": {
+   "name": "Tall bush",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1691.2,
+    2145.8,
+    1594.9
+   ],
+   "triangles": 7000,
+   "bytes": 756824,
+   "sha256": "4320ac92b0316fa4498797f468a02888f6caf8dec782e7f541002377e1794944",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"searsia_lucida\" by James Ray Cock, Jenelle van Heerden, on Poly Haven. Set to 150% of its size. It has fewer and larger leaves, in a deeper green.",
+   "source": "searsia_lucida",
+   "by": "James Ray Cock, Jenelle van Heerden",
+   "link": "https://polyhaven.com/a/searsia_lucida"
+  },
+  "money_tree": {
+   "name": "Money tree",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1077.1,
+    1912.1,
+    944.9
+   ],
+   "triangles": 6997,
+   "bytes": 1113888,
+   "sha256": "67ee992dcc0e49c26758c986ff0dc28e4565c7f17dd00bcb580ada4e502b7756",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"pachira_aquatica_01\" by Rob Tuytel, Rico Cilliers, on Poly Haven. It has fewer leaves.",
+   "source": "pachira_aquatica_01",
+   "by": "Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/pachira_aquatica_01"
+  },
+  "potted_big_leaf": {
+   "name": "Big-leaf plant in a clay pot",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    451.7,
+    624.2,
+    572.4
+   ],
+   "triangles": 6526,
+   "bytes": 1029712,
+   "sha256": "9b645f6e1fc1ce35f3492b6536474a487020db1bacbd9506612eb8e3685aca71",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"planter_pot_clay\" and \"calathea_orbifolia_01\" by Amal Kumar, Rob Tuytel, Rico Cilliers, on Poly Haven. Put together from several parts. Its parts are set to other sizes.",
+   "source": "planter_pot_clay, calathea_orbifolia_01",
+   "by": "Amal Kumar, Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/planter_pot_clay"
+  },
+  "potted_gazania": {
+   "name": "Gazania in a clay pot",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    296.7,
+    254.4,
+    294.4
+   ],
+   "triangles": 5808,
+   "bytes": 537928,
+   "sha256": "84e1ee3b9c0a269f4a013c2858d5ab4e4a4c7bda5e9b0997d10b461cee141e5e",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"planter_pot_clay\" and \"flower_gazania\" by Amal Kumar, James Ray Cock, Jenelle van Heerden, on Poly Haven. Put together from several parts. Its parts are set to other sizes.",
+   "source": "planter_pot_clay, flower_gazania",
+   "by": "Amal Kumar, James Ray Cock, Jenelle van Heerden",
+   "link": "https://polyhaven.com/a/planter_pot_clay",
+   "rests": true
+  },
+  "clay_pot": {
+   "name": "Clay pot",
+   "group": "Outdoor",
+   "type": "decor",
+   "size": [
+    266.0,
+    221.9,
+    263.5
+   ],
+   "triangles": 3080,
+   "bytes": 726124,
+   "sha256": "4248dc156f6672083adaddec6d34da5854e3075a5dfadc153bff475aa6121f8c",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"planter_pot_clay\" by Amal Kumar, on Poly Haven.",
+   "source": "planter_pot_clay",
+   "by": "Amal Kumar",
+   "link": "https://polyhaven.com/a/planter_pot_clay",
+   "rests": true
+  },
+  "planter_box": {
+   "name": "Raised planter",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    913.7,
+    855.1,
+    655.6
+   ],
+   "triangles": 4950,
+   "bytes": 946636,
+   "sha256": "4c66d5caf0995b056e0afd6412729e2433e8003eaa42706f63da74f71ac27517",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"planter_box_03\" by James Ray Cock, on Poly Haven.",
+   "source": "planter_box_03",
+   "by": "James Ray Cock",
+   "link": "https://polyhaven.com/a/planter_box_03"
+  },
+  "planted_box": {
+   "name": "Raised planter with ferns",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1027.6,
+    1016.8,
+    655.5
+   ],
+   "triangles": 6930,
+   "bytes": 1136652,
+   "sha256": "d10039d27a887a419b78d02a008fd64d75f4553ebc7263f495087a37632d28e9",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"planter_box_03\" and \"fern_02\" by James Ray Cock, Rob Tuytel, Rico Cilliers, on Poly Haven. Put together from several parts.",
+   "source": "planter_box_03, fern_02",
+   "by": "James Ray Cock, Rob Tuytel, Rico Cilliers",
+   "link": "https://polyhaven.com/a/planter_box_03"
+  },
+  "fire_pit": {
+   "name": "Stone fire pit",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1448.5,
+    388.3,
+    1433.2
+   ],
+   "triangles": 3887,
+   "bytes": 968904,
+   "sha256": "466ea29cf2a1b70ef49fb1ca462cd1d778e8299bde84a97e38ac3b1d02a8667d",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"stone_fire_pit\" by Sebastian Platen, on Poly Haven.",
+   "source": "stone_fire_pit",
+   "by": "Sebastian Platen",
+   "link": "https://polyhaven.com/a/stone_fire_pit"
+  },
+  "wall_lantern": {
+   "name": "Wall lantern",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    193.3,
+    837.5,
+    403.4
+   ],
+   "triangles": 6928,
+   "bytes": 317196,
+   "sha256": "19195378dd6ac7d2d444f018562334a162124035536981605b53f6ccae8031e7",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"street_lamp_02\" by Josh Dean, on Poly Haven. Set to 50% of its size. Its glass is milky.",
+   "source": "street_lamp_02",
+   "by": "Josh Dean",
+   "link": "https://polyhaven.com/a/street_lamp_02",
+   "hangs": 1700,
+   "lampWatts": 14
+  },
+  "boulder": {
+   "name": "Boulder",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1276.2,
+    999.3,
+    1829.3
+   ],
+   "triangles": 4950,
+   "bytes": 1287612,
+   "sha256": "f7927ee1fbb55cfbddfe6cd616a11ca1d63e6f582e0fb9d0b14a27272c559c34",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"boulder_01\" by Rico Cilliers, on Poly Haven.",
+   "source": "boulder_01",
+   "by": "Rico Cilliers",
+   "link": "https://polyhaven.com/a/boulder_01"
+  },
+  "mossy_rock": {
+   "name": "Mossy rock",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1566.1,
+    1030.2,
+    2358.4
+   ],
+   "triangles": 4950,
+   "bytes": 357212,
+   "sha256": "c16b1119c07fafe026762bd360cb81695cdecd159aa8cbe43ed76278bf8f07c8",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"rock_moss_set_01\" by Kless Gyzen, on Poly Haven. Set to 70% of its size.",
+   "source": "rock_moss_set_01",
+   "by": "Kless Gyzen",
+   "link": "https://polyhaven.com/a/rock_moss_set_01"
+  },
+  "low_rock": {
+   "name": "Low rock",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1459.7,
+    696.3,
+    1795.4
+   ],
+   "triangles": 4950,
+   "bytes": 377468,
+   "sha256": "fd409de9aea3c6115955e90855fa3f66ea14b540bfaaa9218a0c4d832677e327",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"rock_moss_set_01\" by Kless Gyzen, on Poly Haven. Set to 55% of its size.",
+   "source": "rock_moss_set_01",
+   "by": "Kless Gyzen",
+   "link": "https://polyhaven.com/a/rock_moss_set_01"
+  },
+  "stone_block": {
+   "name": "Stone block",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    948.9,
+    495.1,
+    935.8
+   ],
+   "triangles": 3960,
+   "bytes": 318348,
+   "sha256": "a7da57ebd3192dbfa312b32d4bc56043a3ed6e756d81a88cdc78610c692c67cf",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"rock_moss_set_01\" by Kless Gyzen, on Poly Haven. Set to 45% of its size.",
+   "source": "rock_moss_set_01",
+   "by": "Kless Gyzen",
+   "link": "https://polyhaven.com/a/rock_moss_set_01"
+  },
+  "rock_group": {
+   "name": "Group of rocks",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1672.1,
+    796.1,
+    1342.9
+   ],
+   "triangles": 6929,
+   "bytes": 396252,
+   "sha256": "06b19b97b2cb6bbc23b34f984db2f0a38d6f1d04d7d99a1484c1a6820c5fafc6",
+   "added": "2026-12-26",
+   "tags": [
+    "Poly Haven",
+    "Garden"
+   ],
+   "supplier": "Poly Haven",
+   "licence": "CC0 1.0. Made lighter for the web from \"rock_moss_set_01\" by Kless Gyzen, on Poly Haven. Put together from several parts. Its parts are set to other sizes.",
+   "source": "rock_moss_set_01",
+   "by": "Kless Gyzen",
+   "link": "https://polyhaven.com/a/rock_moss_set_01"
+  }
+ }
+}
