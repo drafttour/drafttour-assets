@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Garden",
- "about": "Plants, flowers, rocks and planters for gardens and terraces, from Poly Haven, made lighter for the web",
+ "about": "Plants, flowers, rocks and planters from Poly Haven, made lighter for the web, and teak furniture and parasols made for DraftTour",
  "licence": "CC0 1.0",
  "models": {
   "big_leaf_plant": {
@@ -605,6 +605,160 @@
    "source": "rock_moss_set_01",
    "by": "Kless Gyzen",
    "link": "https://polyhaven.com/a/rock_moss_set_01"
+  },
+  "teak_dining_table": {
+   "name": "Teak dining table for eight",
+   "group": "Outdoor",
+   "type": "coffee_table",
+   "size": [
+    2200.0,
+    750.0,
+    1000.0
+   ],
+   "triangles": 960,
+   "bytes": 105212,
+   "sha256": "85d1e78a81e2875e62b82614c68122a2daa20500066f5402cfec2546a2703341",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Teak"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "rope_dining_chair": {
+   "name": "Teak and rope dining chair",
+   "group": "Outdoor",
+   "type": "chair",
+   "size": [
+    572.5,
+    805.4,
+    563.2
+   ],
+   "triangles": 3692,
+   "bytes": 213208,
+   "sha256": "53656ede05d13c7258b98d1eeec9d624667001fa17c1f9e5fb705de52be0c739",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Teak"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "teak_garden_bench": {
+   "name": "Teak garden bench",
+   "group": "Outdoor",
+   "type": "bench",
+   "size": [
+    1614.0,
+    892.3,
+    679.5
+   ],
+   "triangles": 1804,
+   "bytes": 169460,
+   "sha256": "95fd5f19d3c9f9198c37dddbd7d62b0b72192d6bab0fc7f8cfb86b8de87dd984",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Teak"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "teak_sun_lounger": {
+   "name": "Teak sun lounger",
+   "group": "Outdoor",
+   "type": "bench",
+   "size": [
+    698.0,
+    856.6,
+    2000.0
+   ],
+   "triangles": 5164,
+   "bytes": 266632,
+   "sha256": "80889ce959e70796ffe1d74b27f9fd39714c64a942fae8d8670b2f73f32569fb",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Teak"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "teak_side_table": {
+   "name": "Teak side table",
+   "group": "Outdoor",
+   "type": "coffee_table",
+   "size": [
+    480.0,
+    420.0,
+    473.0
+   ],
+   "triangles": 924,
+   "bytes": 102736,
+   "sha256": "6a6250a5e86654deb00d13dd36fd7924dab522817cfbfb0d7a51c98c738f7221",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Teak"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "side_arm_parasol": {
+   "name": "Side-arm parasol",
+   "group": "Outdoor",
+   "type": "decor",
+   "size": [
+    3000.0,
+    2924.4,
+    3850.0
+   ],
+   "triangles": 2688,
+   "bytes": 118052,
+   "sha256": "2ae81246956acc2296ae4e779607ba0782a98b739b864be6301d8487c2f94b92",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Parasol"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "square_parasol": {
+   "name": "Large square parasol",
+   "group": "Outdoor",
+   "type": "decor",
+   "size": [
+    3000.0,
+    2832.2,
+    3000.0
+   ],
+   "triangles": 1928,
+   "bytes": 114908,
+   "sha256": "572cfe6c434818c3eec7eee4b952064f69b11024365436e3e25b196feb6fa790",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Parasol"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
   }
  }
 }
