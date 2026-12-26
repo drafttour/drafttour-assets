@@ -17,6 +17,8 @@ Each folder at the top with a `library.json` is one library, in the format of Dr
 - `models/<id>.glb` and `pictures/<id>.webp`.
 - `CREDITS.md`, written by the check. `LICENCE.md`, written by hand.
 
+A piece that people walk under, such as a parasol or a pergola, has the type `decor` and `posts: [[x, z, radius], ...]`, in mm from its middle, front at the larger `z`: visitors walk around those.
+
 Every entry needs `name`, `group`, `type`, `size` (width, height, depth in millimetres), `triangles`, `bytes`, `sha256`, `source`, `by` and `licence`. `link` is the page of the original. `hangs` and `rests` say where the app places the model, as in the app's `drafttour/library/models.json`.
 
 ## Before a model goes in
