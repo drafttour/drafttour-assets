@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Garden",
- "about": "Plants, flowers, rocks and planters from Poly Haven, made lighter for the web, and teak furniture and parasols made for DraftTour",
+ "about": "Plants, flowers, rocks and planters from Poly Haven, made lighter for the web, and teak furniture, parasols, a pergola, a barbecue and an outdoor kitchen made for DraftTour",
  "licence": "CC0 1.0",
  "models": {
   "big_leaf_plant": {
@@ -736,7 +736,14 @@
    "supplier": "DraftTour",
    "licence": "CC0 1.0. An original design, made for DraftTour.",
    "source": "Made for DraftTour",
-   "by": "DraftTour"
+   "by": "DraftTour",
+   "posts": [
+    [
+     0,
+     -1425,
+     480
+    ]
+   ]
   },
   "square_parasol": {
    "name": "Large square parasol",
@@ -754,6 +761,167 @@
    "tags": [
     "Garden",
     "Parasol"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     0,
+     0,
+     310
+    ]
+   ]
+  },
+  "teak_pergola": {
+   "name": "Teak pergola",
+   "group": "Outdoor",
+   "type": "decor",
+   "size": [
+    4000.0,
+    2593.0,
+    3000.0
+   ],
+   "triangles": 2200,
+   "bytes": 200380,
+   "sha256": "28d31a58ad8e79aedb4d19157bd0013608b64707b1a50514d80c5d093bf9161f",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Teak"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -1790,
+     -1290,
+     90
+    ],
+    [
+     -1790,
+     1290,
+     90
+    ],
+    [
+     1790,
+     -1290,
+     90
+    ],
+    [
+     1790,
+     1290,
+     90
+    ]
+   ]
+  },
+  "gas_barbecue": {
+   "name": "Gas barbecue",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1336.0,
+    1178.6,
+    602.5
+   ],
+   "triangles": 3992,
+   "bytes": 197872,
+   "sha256": "4471add7adfe3296c0a0f8c66a45ec1a408bc26ef39f8e0ba89e0fb9cda2c12e",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Barbecue"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "outdoor_kitchen": {
+   "name": "Outdoor kitchen with grill and sink",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    2600.0,
+    1235.6,
+    726.5
+   ],
+   "triangles": 5444,
+   "bytes": 361684,
+   "sha256": "a0f0966cd032c281fb972e787a58b21b397619e5de07fef691939d8700959175",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Barbecue"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "hanging_chair": {
+   "name": "Hanging chair on a stand",
+   "group": "Outdoor",
+   "type": "chair",
+   "size": [
+    1080.0,
+    2048.1,
+    1102.7
+   ],
+   "triangles": 6580,
+   "bytes": 260224,
+   "sha256": "58dd0cb9c42fbeb2877271accb1960fe02e2ee496769c6365b57c8788e12d649",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Seating"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "long_planter": {
+   "name": "Long planter with grasses",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1432.2,
+    1126.9,
+    659.0
+   ],
+   "triangles": 4680,
+   "bytes": 246868,
+   "sha256": "8d04cd11f6fe1aa683738c79692b76d6d38097001c13265bb678e6a947b4e81e",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Planter"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "round_planter": {
+   "name": "Round concrete planter with grasses",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    810.3,
+    1065.5,
+    829.2
+   ],
+   "triangles": 5513,
+   "bytes": 275256,
+   "sha256": "3c5008295e84bec7accbcc8eeaa4a9283065d9e7636b4f63704848fc701ae051",
+   "added": "2026-12-26",
+   "tags": [
+    "Garden",
+    "Planter"
    ],
    "supplier": "DraftTour",
    "licence": "CC0 1.0. An original design, made for DraftTour.",

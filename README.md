@@ -11,7 +11,7 @@ Models and materials for [DraftTour](https://github.com/orcamedia/drafttour), be
 | [farmhouse](farmhouse) | 22 | Painted and weathered country furniture, from Poly Haven | [CC0 1.0](farmhouse/LICENCE.md) |
 | [industrial](industrial) | 21 | Metal, worn wood and caged lamps, from Poly Haven | [CC0 1.0](industrial/LICENCE.md) |
 | [asian](asian) | 19 | Chinese hardwood furniture, brassware and lanterns, from Poly Haven | [CC0 1.0](asian/LICENCE.md) |
-| [garden](garden) | 33 | Plants, flowers, rocks and planters from Poly Haven, and teak furniture and parasols made for DraftTour | [CC0 1.0](garden/LICENCE.md) |
+| [garden](garden) | 39 | Plants, flowers, rocks and planters from Poly Haven, and teak furniture, parasols, a pergola, a barbecue and an outdoor kitchen made for DraftTour | [CC0 1.0](garden/LICENCE.md) |
 | [mid-century](mid-century) | 61 | Orbit: mid-century modern furniture, lamps and decoration for every room, made for DraftTour | [CC0 1.0](mid-century/LICENCE.md) |
 | [contemporary](contemporary) | 40 | Onyx: dark contemporary furniture, lamps and decoration for every room and the balcony, made for DraftTour | [CC0 1.0](contemporary/LICENCE.md) |
 
@@ -27,9 +27,9 @@ DraftTour comes with the 34 models of the poly-haven library. Its source code do
 
 ![The 19 models of the asian library](asian/preview.webp)
 
-![The 33 models of the garden library](garden/preview.webp)
+![The 39 models of the garden library](garden/preview.webp)
 
-The wall lantern hangs on a wall and gives light at night. The others stand on the ground, and the clay pots and small plants also on a terrace or a balcony. The cushions of the teak furniture follow `linen` in a palette; the teak and the parasols stay as they are.
+The wall lantern hangs on a wall and gives light at night. The others stand on the ground, and the clay pots and small plants also on a terrace or a balcony. The cushions of the teak furniture follow `linen` in a palette; the teak and the parasols stay as they are. Visitors of a tour walk under the parasols and the pergola, and around their posts.
 
 ![The 61 models of the mid-century library](mid-century/preview.webp)
 
