@@ -15,6 +15,13 @@
    "models": 32,
    "bytes": 20444312
   },
+  "coastal": {
+   "name": "Lagoon",
+   "about": "Light coastal: honey-coloured wood, cane and rattan, sea blue, coral and plaster, for the house, the bathroom and the beach",
+   "licence": "CC0 1.0",
+   "models": 24,
+   "bytes": 4333948
+  },
   "contemporary": {
    "name": "Onyx",
    "about": "Dark contemporary: low deep seating, marble and dark stone, smoked oak, black metal and bronze, for every room",
