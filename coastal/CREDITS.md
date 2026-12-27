@@ -4,6 +4,7 @@ Every model here, where it comes from, who made it and its licence.
 
 | Model | File | From | By | Licence |
 | --- | --- | --- | --- | --- |
+| Lagoon bentwood chair with a cane back | `models/lagoon_bentwood_chair.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Lagoon cane sideboard | `models/lagoon_cane_sideboard.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Lagoon cane-back dining chair | `models/lagoon_cane_chair.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Lagoon coral vanity with basin | `models/lagoon_coral_vanity.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
