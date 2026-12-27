@@ -269,6 +269,28 @@
    "source": "Made for DraftTour",
    "by": "DraftTour"
   },
+  "lagoon_twin_bed": {
+   "name": "Lagoon twin bed with a round headboard",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1151.4,
+    1104.0,
+    2104.0
+   ],
+   "triangles": 6372,
+   "bytes": 280168,
+   "sha256": "4638669fad84ccb633556343c033461f92a8ff61634a1519c8881210dbbd9164",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
   "lagoon_nightstand": {
    "name": "Lagoon round reeded nightstand",
    "group": "Bedroom",

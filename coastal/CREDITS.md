@@ -26,5 +26,6 @@ Every model here, where it comes from, who made it and its licence.
 | Lagoon slatted sofa | `models/lagoon_slat_sofa.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Lagoon stacked-stone table lamp | `models/lagoon_stone_lamp.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Lagoon striped sun lounger | `models/lagoon_striped_lounger.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
+| Lagoon twin bed with a round headboard | `models/lagoon_twin_bed.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Lagoon woven drum stool | `models/lagoon_drum_stool.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Lagoon woven pendant | `models/lagoon_woven_pendant.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
