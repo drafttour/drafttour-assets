@@ -14,7 +14,7 @@ Models and materials for [DraftTour](https://github.com/orcamedia/drafttour), be
 | [garden](garden) | 39 | Plants, flowers, rocks and planters from Poly Haven, and teak furniture, parasols, a pergola, a barbecue and an outdoor kitchen made for DraftTour | [CC0 1.0](garden/LICENCE.md) |
 | [mid-century](mid-century) | 61 | Orbit: mid-century modern furniture, lamps and decoration for every room, made for DraftTour | [CC0 1.0](mid-century/LICENCE.md) |
 | [contemporary](contemporary) | 40 | Onyx: dark contemporary furniture, lamps and decoration for every room and the balcony, made for DraftTour | [CC0 1.0](contemporary/LICENCE.md) |
-| [coastal](coastal) | 25 | Lagoon: light coastal furniture in honey-coloured wood, cane and rattan, with lamps, a bathroom and a beach pavilion, made for DraftTour | [CC0 1.0](coastal/LICENCE.md) |
+| [coastal](coastal) | 26 | Lagoon: light coastal furniture in honey-coloured wood, cane and rattan, with lamps, a bathroom and a beach pavilion, made for DraftTour | [CC0 1.0](coastal/LICENCE.md) |
 
 ![The 34 models of the poly-haven library](poly-haven/preview.webp)
 
@@ -40,7 +40,7 @@ A plan names one of these as `mid-century/orbit_loveseat`. The wood and the upho
 
 This one is `contemporary/onyx_sofa` and so on. Its wood, upholstery, leather and linen follow a palette too; its marble, dark stone, bronze and black metal stay as they are.
 
-![The 25 models of the coastal library](coastal/preview.webp)
+![The 26 models of the coastal library](coastal/preview.webp)
 
 This one is `coastal/lagoon_slat_sofa` and so on. Its wood, upholstery and linen follow a palette; its cane, rattan, plaster, sea blue, aqua and coral stay as they are. The pavilion stands on the ground of a garden, 3.7 m wide under its roof.
 

@@ -70,6 +70,28 @@
    "source": "Made for DraftTour",
    "by": "DraftTour"
   },
+  "lagoon_bentwood_chair": {
+   "name": "Lagoon bentwood chair with a cane back",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    450.0,
+    898.8,
+    511.8
+   ],
+   "triangles": 3006,
+   "bytes": 155524,
+   "sha256": "7193d70ea73df0249aa3216666731314ee383a7a423a265e85857ddbae38c5b9",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
   "lagoon_drum_stool": {
    "name": "Lagoon woven drum stool",
    "group": "Seating",
