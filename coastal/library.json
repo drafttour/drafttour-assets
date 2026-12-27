@@ -1,0 +1,568 @@
+{
+ "format": 1,
+ "name": "Lagoon",
+ "about": "Light coastal: honey-coloured wood, cane and rattan, sea blue, coral and plaster, for the house, the bathroom and the beach",
+ "licence": "CC0 1.0",
+ "models": {
+  "lagoon_curl_chair": {
+   "name": "Lagoon curved lounge chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    744.0,
+    956.3,
+    924.3
+   ],
+   "triangles": 2774,
+   "bytes": 174184,
+   "sha256": "5990c1614741e32ab9beaac3826a8a49533f085339e884171cecae461e9d37ed",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_slat_sofa": {
+   "name": "Lagoon slatted sofa",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    2100.0,
+    833.7,
+    880.0
+   ],
+   "triangles": 6816,
+   "bytes": 315384,
+   "sha256": "4aeacb9616496f1079c7047846bcded3b81c529688323c96c0ed04b26f555a18",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_cane_chair": {
+   "name": "Lagoon cane-back dining chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    470.0,
+    888.1,
+    517.3
+   ],
+   "triangles": 2192,
+   "bytes": 139084,
+   "sha256": "cd778a87f458c9d215933b110f02de1ae929f685c3fa5bf249c6afb277b21691",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_drum_stool": {
+   "name": "Lagoon woven drum stool",
+   "group": "Seating",
+   "type": "box",
+   "size": [
+    386.0,
+    486.0,
+    386.0
+   ],
+   "triangles": 5960,
+   "bytes": 226888,
+   "sha256": "5f854e09bcb2e74c262149d06e8f7c428216a14196aab075fc6d2fbafce922e1",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_pebble_table": {
+   "name": "Lagoon pebble coffee table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1305.0,
+    445.0,
+    690.0
+   ],
+   "triangles": 1696,
+   "bytes": 88636,
+   "sha256": "62cdcd59b135cade5c1d1fc132a2f315a8e549e97b0c627f918ec311a3634c44",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_pebble_side_table": {
+   "name": "Lagoon pebble side table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    460.0,
+    525.0,
+    400.0
+   ],
+   "triangles": 1668,
+   "bytes": 80620,
+   "sha256": "933f9c36d13c491982c633e69441625acdbcdfbaf79fb37d5b5ff42945abac9c",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_dining_table": {
+   "name": "Lagoon oval dining table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1900.0,
+    745.0,
+    980.0
+   ],
+   "triangles": 2132,
+   "bytes": 124060,
+   "sha256": "6b9d5830f110df9248a17d0869d897472a9728ee654f59b84aaab3cb5f9e4e60",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_cane_sideboard": {
+   "name": "Lagoon cane sideboard",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    1700.0,
+    780.0,
+    450.0
+   ],
+   "triangles": 4552,
+   "bytes": 205232,
+   "sha256": "6f13bb410202501476f85f89d6d54aad55015e19253ece7b8ea1ac464205b88f",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_rail_shelf": {
+   "name": "Lagoon rail shelf with pegs",
+   "group": "Storage",
+   "type": "decor",
+   "size": [
+    1000.0,
+    1544.0,
+    248.9
+   ],
+   "triangles": 6020,
+   "bytes": 230920,
+   "sha256": "43152b721e7b729414f142f91e71b1c07b49885534cfea98146327f95cf38e03",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 700
+  },
+  "lagoon_open_wardrobe": {
+   "name": "Lagoon open wardrobe",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    1500.0,
+    1996.4,
+    549.9
+   ],
+   "triangles": 9616,
+   "bytes": 326872,
+   "sha256": "7a159b4d92cc816c3a54913f8fca9a635b0fa0d92a5ca309871f7371c62fcb47",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_king_bed": {
+   "name": "Lagoon king bed with three cane arches",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1900.0,
+    1240.0,
+    2085.0
+   ],
+   "triangles": 7132,
+   "bytes": 312428,
+   "sha256": "a2cc6d434b16e986616e8b2284e66f656a7dc198bd5a2984557385438bebec24",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_queen_bed": {
+   "name": "Lagoon queen bed with a round headboard",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1652.0,
+    1103.3,
+    2104.0
+   ],
+   "triangles": 8004,
+   "bytes": 327276,
+   "sha256": "37d944802359b2ae8b18d830740769322bc0c59decd5ecdf6148a88c214062cc",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_twin_bed": {
+   "name": "Lagoon twin bed with a round headboard",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1151.4,
+    1104.0,
+    2104.0
+   ],
+   "triangles": 6372,
+   "bytes": 280168,
+   "sha256": "4638669fad84ccb633556343c033461f92a8ff61634a1519c8881210dbbd9164",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_nightstand": {
+   "name": "Lagoon round reeded nightstand",
+   "group": "Bedroom",
+   "type": "cabinet",
+   "size": [
+    470.0,
+    480.0,
+    481.0
+   ],
+   "triangles": 2124,
+   "bytes": 121932,
+   "sha256": "717da83fc384d35af40c7214d9b28adc87e7d9b4f821de9646142a0aeb5f0703",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_round_desk": {
+   "name": "Lagoon round-legged desk",
+   "group": "Office",
+   "type": "coffee_table",
+   "size": [
+    1350.0,
+    750.0,
+    620.0
+   ],
+   "triangles": 1464,
+   "bytes": 107300,
+   "sha256": "c2deea3bb466ca03d3acca1456d8cdecf844af83de2c00923aef93ef9d5620b5",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_palm_fan": {
+   "name": "Lagoon palm-leaf ceiling fan",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    1251.5,
+    420.0,
+    1312.5
+   ],
+   "triangles": 2668,
+   "bytes": 188724,
+   "sha256": "bc0fc592ff7eab505c66e48201c788788dd7d80cb9ed1dafb29681fec06b2513",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling"
+  },
+  "lagoon_shell_light": {
+   "name": "Lagoon shell wall light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    381.6,
+    280.4,
+    111.0
+   ],
+   "triangles": 1808,
+   "bytes": 37852,
+   "sha256": "49912cd0df77cf3920abe1afcc4e68ab42bcbc9f65e2d5bb5fe0847b84ae3267",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1600,
+   "lampWatts": 12
+  },
+  "lagoon_woven_pendant": {
+   "name": "Lagoon woven pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    508.5,
+    908.7,
+    508.0
+   ],
+   "triangles": 6680,
+   "bytes": 250988,
+   "sha256": "b2b1d5a1c6c84fbfbda43d109e99c171af529588b52e5ea0c24bb77630068728",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 22
+  },
+  "lagoon_stone_lamp": {
+   "name": "Lagoon stacked-stone table lamp",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    340.0,
+    521.8,
+    340.0
+   ],
+   "triangles": 1892,
+   "bytes": 60396,
+   "sha256": "d18afee0e230e0806d8e56086991c86b67b6d88d78cebefeaf24e10c0581b783",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true,
+   "lampWatts": 9,
+   "lampAt": 390
+  },
+  "lagoon_scallop_mirror": {
+   "name": "Lagoon scalloped mirror",
+   "group": "Bathroom",
+   "type": "decor",
+   "size": [
+    692.9,
+    920.0,
+    31.8
+   ],
+   "triangles": 1416,
+   "bytes": 43556,
+   "sha256": "ee1dcf349435f1ab644a0c3a31e55871cc6a46ba03653cfdaf818fb8c8922ed2",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1000
+  },
+  "lagoon_coral_vanity": {
+   "name": "Lagoon coral vanity with basin",
+   "group": "Bathroom",
+   "type": "basin",
+   "size": [
+    1020.0,
+    1088.1,
+    538.0
+   ],
+   "triangles": 4680,
+   "bytes": 190260,
+   "sha256": "6dbb6b6021fd3dea9f7b97de490996ce2e4f950a0a4ed326037a8c78167f8e37",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_ribbed_tub": {
+   "name": "Lagoon ribbed bathtub",
+   "group": "Bathroom",
+   "type": "box",
+   "size": [
+    1681.0,
+    590.0,
+    825.2
+   ],
+   "triangles": 3622,
+   "bytes": 134672,
+   "sha256": "8596591ede9b711f7228f9ab648125da6c9e93767be30a9bc0594ae5eedffe9f",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_striped_lounger": {
+   "name": "Lagoon striped sun lounger",
+   "group": "Outdoor",
+   "type": "bench",
+   "size": [
+    700.0,
+    818.1,
+    1949.1
+   ],
+   "triangles": 3454,
+   "bytes": 162092,
+   "sha256": "6ea2f9c7691f27197e878b29a706b67e6fd76df86eb713fa7d8ca630eacfc799",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_deck_chair": {
+   "name": "Lagoon folding deck chair",
+   "group": "Outdoor",
+   "type": "chair",
+   "size": [
+    608.5,
+    995.8,
+    1046.6
+   ],
+   "triangles": 1716,
+   "bytes": 112432,
+   "sha256": "0e2d8a93f234708aad99e957c67522ff2378464ae54fe7512361c408e537b4d8",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "lagoon_round_pavilion": {
+   "name": "Lagoon round pavilion with a curved seat",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    3740.0,
+    3100.0,
+    3740.0
+   ],
+   "triangles": 8876,
+   "bytes": 372160,
+   "sha256": "c12d98bdc0bcc04301ab98849988675c6bd1cca83b183d5a858f5d52e8d63dbf",
+   "added": "2026-12-27",
+   "tags": [
+    "Coastal",
+    "Lagoon"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  }
+ }
+}
