@@ -1,0 +1,679 @@
+{
+ "format": 1,
+ "name": "Pebble",
+ "about": "Children's rooms: pale birch and white with sage, clay, mustard and dusty blue, for the baby, for sleep, for homework and for play",
+ "licence": "CC0 1.0",
+ "models": {
+  "pebble_cot": {
+   "name": "Pebble cot with bars",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    680.0,
+    1040.0,
+    1280.0
+   ],
+   "triangles": 2964,
+   "bytes": 157588,
+   "sha256": "fd86e6afc16cb8b39d0a91de179b5697aba3e43bf07d70edb28a87b0e33539c0",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_toddler_bed": {
+   "name": "Pebble toddler bed with bear ears",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    780.0,
+    730.0,
+    1500.0
+   ],
+   "triangles": 4248,
+   "bytes": 236256,
+   "sha256": "c7b2c93306de0063a22e74d3daa679f7f6ea3e60c13cfcaa48da5fbadd8ca168",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_house_bed": {
+   "name": "Pebble house-frame bed",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1020.0,
+    1867.5,
+    2066.5
+   ],
+   "triangles": 5996,
+   "bytes": 250504,
+   "sha256": "721c690436740273391c4becb33a9ec85de2fa338603cb1833f252151a8e8096",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_bunk_bed": {
+   "name": "Pebble bunk bed",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1204.2,
+    1680.0,
+    2080.0
+   ],
+   "triangles": 9524,
+   "bytes": 369092,
+   "sha256": "fffebe9937d2d9e63c823cdfed0a42c0a94b32203606c288db047f0d9b44e82d",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_loft_bed": {
+   "name": "Pebble loft bed with a desk below",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1205.0,
+    1842.2,
+    2080.0
+   ],
+   "triangles": 9652,
+   "bytes": 325632,
+   "sha256": "80025b66cc45b862e91301eac977cc9117369bf48d4c37a36bd7865c9edee679",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_pull_out_bed": {
+   "name": "Pebble bed with a pull-out bed",
+   "group": "Bedroom",
+   "type": "bed",
+   "size": [
+    1000.0,
+    840.0,
+    2060.0
+   ],
+   "triangles": 5588,
+   "bytes": 248000,
+   "sha256": "6f6147a3aecc3dc5431e368bd1a5321ee610c19984e7e9cd753e4b0d1b297fdd",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_changing_table": {
+   "name": "Pebble changing table with drawers",
+   "group": "Bedroom",
+   "type": "cabinet",
+   "size": [
+    900.0,
+    996.0,
+    564.0
+   ],
+   "triangles": 4328,
+   "bytes": 184524,
+   "sha256": "e95f390c95078a96676a48b15985e72b720b7291515320f96d5eeadad6c1ca51",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_nursing_chair": {
+   "name": "Pebble nursing chair with footstool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    786.1,
+    1048.1,
+    1536.0
+   ],
+   "triangles": 4620,
+   "bytes": 221832,
+   "sha256": "678da7e452b2b23f935a6e6b206204f1636b0dd45f92341205e8f1ae5dfcf9be",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_ears_chair": {
+   "name": "Pebble small chair with ears",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    340.0,
+    623.3,
+    361.8
+   ],
+   "triangles": 816,
+   "bytes": 67868,
+   "sha256": "d9d4e03ff29e02d1016931ea2e47a308bec60bc388a6d794cb71d899fb1655c2",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_play_table": {
+   "name": "Pebble play table with two stools",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1420.0,
+    544.6,
+    720.0
+   ],
+   "triangles": 2192,
+   "bytes": 117224,
+   "sha256": "1f447141e7746cc61243374df288823725b15bc1313052a639250ad85a7faff8",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_growing_desk": {
+   "name": "Pebble desk that grows",
+   "group": "Office",
+   "type": "coffee_table",
+   "size": [
+    1000.0,
+    750.5,
+    582.5
+   ],
+   "triangles": 2836,
+   "bytes": 140176,
+   "sha256": "d006b512485c1ad511a13e3ba19d073975c3ac8c657a0d1c46c4e105e3da6d1d",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_book_display": {
+   "name": "Pebble book display",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    800.0,
+    980.0,
+    320.0
+   ],
+   "triangles": 3588,
+   "bytes": 144336,
+   "sha256": "95e6fc13c6139093e25badfc68b4f70fa762a2cfde5b6db39246bcd77a57b24c",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_toy_bins": {
+   "name": "Pebble toy bins",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    920.0,
+    800.0,
+    437.4
+   ],
+   "triangles": 8172,
+   "bytes": 239900,
+   "sha256": "c27d49d0d7db15d1f19881e8c6073f9c114996d2830fa7a985dca2060f834170",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_low_wardrobe": {
+   "name": "Pebble low wardrobe",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    960.0,
+    1300.0,
+    486.0
+   ],
+   "triangles": 6864,
+   "bytes": 250412,
+   "sha256": "61b55c41637e3dc9f885f0a0caeff47a1838c0a8d74234c72758f8d2b47cda2a",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_peg_shelf": {
+   "name": "Pebble shelf with pegs",
+   "group": "Storage",
+   "type": "decor",
+   "size": [
+    840.0,
+    592.0,
+    200.0
+   ],
+   "triangles": 5148,
+   "bytes": 240112,
+   "sha256": "dc30f02870e63f77ad95ade7e51d2805aea84504e5a585673ae779c803c55264",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 850
+  },
+  "pebble_play_tent": {
+   "name": "Pebble play tent",
+   "group": "Decor",
+   "type": "box",
+   "size": [
+    1225.5,
+    1635.1,
+    1225.5
+   ],
+   "triangles": 3104,
+   "bytes": 136132,
+   "sha256": "7727fb13643fc002534debf9d15552e5d3a1a2b5d899354ea5ee74bed9b3f9fa",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_play_kitchen": {
+   "name": "Pebble play kitchen",
+   "group": "Decor",
+   "type": "cabinet",
+   "size": [
+    860.0,
+    1020.0,
+    370.7
+   ],
+   "triangles": 5688,
+   "bytes": 222632,
+   "sha256": "1b394dacff9974eb95921178f37af9eea412e16601246cea06345dde03ac3d4a",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_climbing_frame": {
+   "name": "Pebble climbing frame with a ramp",
+   "group": "Decor",
+   "type": "box",
+   "size": [
+    782.0,
+    876.0,
+    1853.0
+   ],
+   "triangles": 1620,
+   "bytes": 91520,
+   "sha256": "32529aca981dfee3a13dd44f4a7735698d3b627c115589a3f622eec0a3c0aa17",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_rocking_sheep": {
+   "name": "Pebble rocking sheep",
+   "group": "Decor",
+   "type": "box",
+   "size": [
+    340.0,
+    682.8,
+    882.6
+   ],
+   "triangles": 3432,
+   "bytes": 187956,
+   "sha256": "547700fb8200d0bf1afc4b97eb90ecf54880b8a9c53ba522ef9aea4c305c83a0",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_balance_bike": {
+   "name": "Pebble balance bike",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    380.0,
+    558.0,
+    844.0
+   ],
+   "triangles": 3116,
+   "bytes": 134352,
+   "sha256": "08d8d83b969678fdabad03cfce0c8102a5c6d46a11d7257af80daa4670b78fc7",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_train_track": {
+   "name": "Pebble wooden train track",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    1180.0,
+    160.0,
+    800.0
+   ],
+   "triangles": 3860,
+   "bytes": 173448,
+   "sha256": "496979af27f7e3941a2b1ea227b9121624402144dbc285434a423ca687263b27",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_wooden_blocks": {
+   "name": "Pebble wooden blocks",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    520.2,
+    362.0,
+    319.4
+   ],
+   "triangles": 1736,
+   "bytes": 87452,
+   "sha256": "85d7bd5c815b1c84dde49601e610a1a85b8c8db4d21b8a45717530dc1f9a4cb2",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_soft_toys": {
+   "name": "Pebble three soft toys",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    703.2,
+    438.5,
+    274.9
+   ],
+   "triangles": 7408,
+   "bytes": 271956,
+   "sha256": "4f503b18ab142a16f4842187c0f7da29a3eef10ac39c0d2db2828c7e2556f082",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "pebble_scallop_rug": {
+   "name": "Pebble round scalloped rug",
+   "group": "Decor",
+   "type": "rug",
+   "size": [
+    1383.2,
+    14.1,
+    1400.0
+   ],
+   "triangles": 3692,
+   "bytes": 148572,
+   "sha256": "0f9ec89eafd5dc72b2fa407b17892a6ccc8612d91ed8f835c1c4427043ea82e2",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "pebble_bunting": {
+   "name": "Pebble bunting",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    2124.0,
+    322.0,
+    22.8
+   ],
+   "triangles": 1812,
+   "bytes": 108384,
+   "sha256": "f7c189f09ba0cecf79ac777e8dd2ec5baf148e7d5f09cb77d7fdcc85648adf36",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1900
+  },
+  "pebble_giraffe_height_chart": {
+   "name": "Pebble giraffe height chart",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    285.0,
+    1283.0,
+    36.9
+   ],
+   "triangles": 1724,
+   "bytes": 55380,
+   "sha256": "b27797aff1c5f0f14c0b2f6d083da621a9af2e9d08d14ef784cf979d0fd1a568",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 500
+  },
+  "pebble_animal_pictures": {
+   "name": "Pebble three animal pictures",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    1220.0,
+    460.0,
+    24.0
+   ],
+   "triangles": 3124,
+   "bytes": 159652,
+   "sha256": "f1b4d1120d6c22ac6a1d11d48fea821b4dd1dfdcd11d07d2943d26f84a5c978c",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1200
+  },
+  "pebble_baby_mobile": {
+   "name": "Pebble baby mobile",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    479.5,
+    773.2,
+    372.9
+   ],
+   "triangles": 1516,
+   "bytes": 99240,
+   "sha256": "c851a2b53a0fa653f4c4efdf67ee19e4aa1c20238bcd6da142304063e0f3a92a",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling"
+  },
+  "pebble_bunny_night_light": {
+   "name": "Pebble bunny night light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    132.0,
+    257.0,
+    136.5
+   ],
+   "triangles": 2016,
+   "bytes": 82956,
+   "sha256": "c81e1a3bf8012bfec7a4ad283a8e03a267e13eff52b44a5d21e1f02a926d26df",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true,
+   "lampWatts": 3,
+   "lampAt": 120
+  },
+  "pebble_cloud_pendant": {
+   "name": "Pebble cloud pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    599.0,
+    775.0,
+    306.4
+   ],
+   "triangles": 4744,
+   "bytes": 158896,
+   "sha256": "d223207fe0da7349a921e4eda5db8a445ae9b4f4bd695864f27b47f7f80a8c96",
+   "added": "2026-12-30",
+   "tags": [
+    "Kids",
+    "Pebble"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 18
+  }
+ }
+}
