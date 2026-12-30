@@ -16,6 +16,7 @@ Models and materials for [DraftTour](https://github.com/orcamedia/drafttour), be
 | [contemporary](contemporary) | 40 | Onyx: dark contemporary furniture, lamps and decoration for every room and the balcony, made for DraftTour | [CC0 1.0](contemporary/LICENCE.md) |
 | [coastal](coastal) | 26 | Lagoon: light coastal furniture in honey-coloured wood, cane and rattan, with lamps, a bathroom and a beach pavilion, made for DraftTour | [CC0 1.0](coastal/LICENCE.md) |
 | [kids](kids) | 30 | Pebble: children's rooms in pale birch, white and soft colours, with a cot, beds, storage, a desk, toys and lamps, made for DraftTour | [CC0 1.0](kids/LICENCE.md) |
+| [cafe](cafe) | 36 | Crema: cafes and restaurants in brown oak, bottle green, cognac leather, brass and terrazzo, with a counter, tables, wall seats, lamps and a terrace, made for DraftTour | [CC0 1.0](cafe/LICENCE.md) |
 
 ![The 34 models of the poly-haven library](poly-haven/preview.webp)
 
@@ -48,6 +49,10 @@ This one is `coastal/lagoon_slat_sofa` and so on. Its wood, upholstery and linen
 ![The 30 models of the kids library](kids/preview.webp)
 
 This one is `kids/pebble_house_bed` and so on. Its wood, most of its green cloth, its linen and its white cloth follow a palette; its painted parts and its other cloths stay as they are, unless a piece is given colours of its own. Visitors walk over the rug and the train track.
+
+![The 36 models of the cafe library](cafe/preview.webp)
+
+This one is `cafe/crema_service_counter` and so on. Its wood and its leather follow a palette; its green and the other painted parts stay as they are, unless a piece is given colours of its own. The counters and the pastry case stand in one row, and the espresso machine, the grinders and the till are turned around to face the person behind them. The cases have a frame and no glass.
 
 ## How a library is laid out
 

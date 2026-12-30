@@ -8,6 +8,13 @@
    "models": 19,
    "bytes": 13174444
   },
+  "cafe": {
+   "name": "Crema",
+   "about": "Cafes and restaurants: brown oak, bottle green, cognac leather, brass and terrazzo, for the counter, the tables, the wall seats and the terrace",
+   "licence": "CC0 1.0",
+   "models": 36,
+   "bytes": 5826500
+  },
   "classic": {
    "name": "Classic",
    "about": "Carved wood and brass in Victorian and Gothic styles, from Poly Haven, made lighter for the web",
