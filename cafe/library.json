@@ -1,0 +1,820 @@
+{
+ "format": 1,
+ "name": "Crema",
+ "about": "Cafes and restaurants: brown oak, bottle green, cognac leather, brass and terrazzo, for the counter, the tables, the wall seats and the terrace",
+ "licence": "CC0 1.0",
+ "models": {
+  "crema_bistro_chair": {
+   "name": "Crema bentwood bistro chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    426.0,
+    923.2,
+    487.1
+   ],
+   "triangles": 3644,
+   "bytes": 166936,
+   "sha256": "605ac69dcc035523b7bd79e15c19416824d00b9201aecae8d7ad970ace36d040",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_terrace_chair": {
+   "name": "Crema woven terrace chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    434.7,
+    903.5,
+    558.2
+   ],
+   "triangles": 4592,
+   "bytes": 187808,
+   "sha256": "587172c6c25d2c49331bfe5220b3aa20e54da348018663834732a14e00363c50",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_tub_chair": {
+   "name": "Crema leather tub chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    678.5,
+    761.4,
+    650.0
+   ],
+   "triangles": 1950,
+   "bytes": 50304,
+   "sha256": "2602461089247ef0767291aa2b65c8c2e636ca141dc65cc0f16b6c350bce7d0c",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_bar_stool": {
+   "name": "Crema bar stool with a back",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    382.0,
+    1031.2,
+    391.0
+   ],
+   "triangles": 2044,
+   "bytes": 45432,
+   "sha256": "7366b51311f7a140d8be042d47375c93217dad83f5161a7e3d74b4ef499ccd59",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_saddle_stool": {
+   "name": "Crema saddle counter stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    425.8,
+    677.2,
+    365.7
+   ],
+   "triangles": 1020,
+   "bytes": 67240,
+   "sha256": "b7f2808aba9138514fd99702dc151f86d41dede78b1219170dff2a9ad349bdec",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_high_chair": {
+   "name": "Crema children's high chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    529.8,
+    926.7,
+    594.7
+   ],
+   "triangles": 2236,
+   "bytes": 116900,
+   "sha256": "5abc3b8c22f06e86d82bbe9b789558017742b94574664989feb4354e2b59fe3a",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_banquette": {
+   "name": "Crema banquette",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    1876.0,
+    985.0,
+    619.8
+   ],
+   "triangles": 7252,
+   "bytes": 205564,
+   "sha256": "2dca41b75a7e00864758cb0b2a7da651575e780b3a28aa23cca88db4d00a165e",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_corner_banquette": {
+   "name": "Crema corner banquette",
+   "group": "Seating",
+   "type": "box",
+   "size": [
+    1868.0,
+    985.0,
+    1868.0
+   ],
+   "triangles": 14444,
+   "bytes": 381212,
+   "sha256": "df4f4c0012a485e52095ee4124381a9955b52314153e063f886030ac4d66192b",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_booth": {
+   "name": "Crema booth with a table",
+   "group": "Seating",
+   "type": "box",
+   "size": [
+    1256.0,
+    985.0,
+    1900.0
+   ],
+   "triangles": 11852,
+   "bytes": 411868,
+   "sha256": "56a3ae54ede99a5f1e502d370d9cf28958fc72798ae20dae3b0eed1c8e780c67",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_square_table": {
+   "name": "Crema square terrazzo table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    704.0,
+    750.0,
+    704.0
+   ],
+   "triangles": 1068,
+   "bytes": 115076,
+   "sha256": "30f7b364cfa1a0fc0fd6243c0b05185259615fa2f3ce38e260fff0e5c15d9e2c",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_round_table": {
+   "name": "Crema round marble table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    708.0,
+    750.0,
+    708.0
+   ],
+   "triangles": 1508,
+   "bytes": 69156,
+   "sha256": "24af8f383cad85f432883bfe759049eacfab07cae0638a1c73ae60eff0f91c05",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_table_for_four": {
+   "name": "Crema table for four",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1200.0,
+    750.0,
+    750.0
+   ],
+   "triangles": 1312,
+   "bytes": 65404,
+   "sha256": "34c97e6eac0cb696a0e143e7d335718a35b6bdf954348aa81cac61aa0d4341ec",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_shared_table": {
+   "name": "Crema long shared table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    2400.0,
+    1102.2,
+    900.0
+   ],
+   "triangles": 3210,
+   "bytes": 129188,
+   "sha256": "b63287d2f85c3708f54678593e78927ad9f8433162ab5829871ef3c06028311e",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_standing_table": {
+   "name": "Crema standing table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    650.0,
+    1075.0,
+    650.0
+   ],
+   "triangles": 1632,
+   "bytes": 84944,
+   "sha256": "d54983e20307525d069ba04e35f9dc6babce2063b3e7edc8165b238acef87612",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_folding_table": {
+   "name": "Crema folding terrace table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    692.0,
+    734.0,
+    680.0
+   ],
+   "triangles": 1388,
+   "bytes": 78936,
+   "sha256": "e8186690d91052b40cda11ed830c3a266208e9e853cc11a788061c13c26587df",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_service_counter": {
+   "name": "Crema service counter",
+   "group": "Kitchen",
+   "type": "box",
+   "size": [
+    2440.0,
+    1050.0,
+    760.0
+   ],
+   "triangles": 5304,
+   "bytes": 278620,
+   "sha256": "e33d1b9b3f1f7acce3de37e05ebb4b2078f1319f44b0643a44dd026e827bf167",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_short_counter": {
+   "name": "Crema short service counter",
+   "group": "Kitchen",
+   "type": "box",
+   "size": [
+    1240.0,
+    1050.0,
+    760.0
+   ],
+   "triangles": 3648,
+   "bytes": 225732,
+   "sha256": "2462552b2cf231ff4bfaabf5682de26105e1420038b7aa5f096f421368971398",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_pastry_case": {
+   "name": "Crema pastry case",
+   "group": "Kitchen",
+   "type": "box",
+   "size": [
+    1212.0,
+    1300.0,
+    679.0
+   ],
+   "triangles": 18660,
+   "bytes": 506012,
+   "sha256": "97276c6f01334ce9bbc0411ade8875cb0e8b9d31eaf446109fcac065627cc65a",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_drinks_fridge": {
+   "name": "Crema drinks fridge",
+   "group": "Kitchen",
+   "type": "box",
+   "size": [
+    700.0,
+    1960.0,
+    775.0
+   ],
+   "triangles": 5720,
+   "bytes": 132776,
+   "sha256": "c84e9a680453ebd450ce327948e3a67eb50935d36edd289698f1c44f7acf2838",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_back_bar": {
+   "name": "Crema back bar with shelves",
+   "group": "Kitchen",
+   "type": "cupboard",
+   "size": [
+    1820.0,
+    2150.0,
+    487.4
+   ],
+   "triangles": 15372,
+   "bytes": 612212,
+   "sha256": "d10a2ddb549bc44a84b47cb75cfb64eee674d9cf94a52863864fe176027f4409",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_espresso_machine": {
+   "name": "Crema espresso machine",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    782.0,
+    496.7,
+    561.5
+   ],
+   "triangles": 8428,
+   "bytes": 306652,
+   "sha256": "5ed74a35c7ce685d0c16297d0e8e2da098dbc3c26824a2d8fa257cb51350d23d",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "crema_coffee_grinders": {
+   "name": "Crema two coffee grinders",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    410.0,
+    524.0,
+    230.0
+   ],
+   "triangles": 2432,
+   "bytes": 62772,
+   "sha256": "4af2fefe375ae6c1d3629fcc7aa0239003a47f36e4e5d135033c3ebf966fa565",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "crema_till": {
+   "name": "Crema till with a card reader",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    373.0,
+    216.7,
+    179.9
+   ],
+   "triangles": 1088,
+   "bytes": 38360,
+   "sha256": "f0005afa4652797fdd060741f9964dfef62bcbeecd962e5e4c8e2e7d2f50b1b3",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "crema_cup_stacks": {
+   "name": "Crema stacks of cups",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    480.0,
+    243.9,
+    240.0
+   ],
+   "triangles": 6692,
+   "bytes": 234456,
+   "sha256": "059542fbf30d8cd798a802ecce1bbdc514ee94c922912839c11594f3b5da4740",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "crema_cake_stands": {
+   "name": "Crema two cake stands",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    633.0,
+    275.2,
+    318.0
+   ],
+   "triangles": 5984,
+   "bytes": 127296,
+   "sha256": "2a8e2375594101a425c6e728976b40a1ca22edd7565c4f11d17f28d9833fbaed",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "crema_coffee_for_two": {
+   "name": "Crema coffee for two",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    547.0,
+    214.4,
+    314.5
+   ],
+   "triangles": 2878,
+   "bytes": 73956,
+   "sha256": "c50815f2679ec8da2a01a88355fd2d9a4a58ce91e14f7f34d69b888380720445",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "crema_menu_board": {
+   "name": "Crema menu board",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    1300.0,
+    840.0,
+    26.0
+   ],
+   "triangles": 1428,
+   "bytes": 109436,
+   "sha256": "35bfc10e0556920c278e28a32df80a60dbabf24a03af7311b0d1e1d7f0898897",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1500
+  },
+  "crema_pavement_sign": {
+   "name": "Crema pavement sign",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    580.0,
+    997.5,
+    503.1
+   ],
+   "triangles": 1600,
+   "bytes": 102128,
+   "sha256": "cb6dda4faa3f990f51c934770b628bdc2d964595a10ad1077464d086d559bbba",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_self_service_station": {
+   "name": "Crema self-service station",
+   "group": "Storage",
+   "type": "cabinet",
+   "size": [
+    970.0,
+    1325.0,
+    472.0
+   ],
+   "triangles": 4476,
+   "bytes": 275312,
+   "sha256": "351922fb8cf801f2bcbf37d48be03e314b674eee3d231a033f8bb7dd1346a5bd",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_host_stand": {
+   "name": "Crema host stand",
+   "group": "Office",
+   "type": "box",
+   "size": [
+    560.0,
+    1424.8,
+    437.2
+   ],
+   "triangles": 2180,
+   "bytes": 113408,
+   "sha256": "4c5488a72dec0722def473a12a7c642a8bfe7a71a1f373e879bf719f77043076",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_dome_pendant": {
+   "name": "Crema dome pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    430.0,
+    950.5,
+    430.0
+   ],
+   "triangles": 2344,
+   "bytes": 49884,
+   "sha256": "ad7be9061e005455ba0774bf42db1d5a3bc7fadd8a3449513ee3e7468a4739c2",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 20
+  },
+  "crema_globe_bar_light": {
+   "name": "Crema bar light with five globes",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    1348.8,
+    850.0,
+    168.8
+   ],
+   "triangles": 3676,
+   "bytes": 81264,
+   "sha256": "61e16af5630816644643773b53e22e5baab6094560c8d512b00230b97d6825f1",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 30
+  },
+  "crema_globe_wall_light": {
+   "name": "Crema globe wall light",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    170.0,
+    232.3,
+    234.1
+   ],
+   "triangles": 1184,
+   "bytes": 26256,
+   "sha256": "c7b885866dd73167cbadff9fb7bb88ff4b0a73a2505ef7fcaf48bda75099d571",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1700,
+   "lampWatts": 10
+  },
+  "crema_planter_screen": {
+   "name": "Crema planter screen",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1250.5,
+    967.0,
+    453.0
+   ],
+   "triangles": 3468,
+   "bytes": 103272,
+   "sha256": "a749ad955a5b41b4bbc3c672dc1e2afe8b7e76c1c76704494441064592b9304a",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "crema_terrace_parasol": {
+   "name": "Crema striped terrace parasol",
+   "group": "Outdoor",
+   "type": "decor",
+   "size": [
+    2500.0,
+    2700.0,
+    2500.0
+   ],
+   "triangles": 1624,
+   "bytes": 107556,
+   "sha256": "bd8701385ed6961a400bd2061e3501dc029f7f7af5248b7e939b7d74972d0a99",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     0,
+     0,
+     60
+    ]
+   ]
+  },
+  "crema_terrace_screen": {
+   "name": "Crema canvas terrace screen",
+   "group": "Outdoor",
+   "type": "box",
+   "size": [
+    1760.0,
+    992.0,
+    298.4
+   ],
+   "triangles": 2212,
+   "bytes": 83172,
+   "sha256": "188f952e373e6d369d0b5c38bfbb5dd21402afca0f4e18f1584d6d0f8a413c19",
+   "added": "2026-12-30",
+   "tags": [
+    "Cafe",
+    "Crema"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  }
+ }
+}
