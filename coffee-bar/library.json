@@ -1,0 +1,545 @@
+{
+ "format": 1,
+ "name": "Cortado",
+ "about": "Coffee bars, taprooms and cat cafes: pale ash, cane, travertine, black steel and clay, for the bar, the tables, between the tables and for the cats",
+ "licence": "CC0 1.0",
+ "models": {
+  "cortado_cane_chair": {
+   "name": "Cortado cane chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    493.2,
+    855.0,
+    520.0
+   ],
+   "triangles": 2500,
+   "bytes": 143720,
+   "sha256": "d02233dda51b976ddb21a45e8064e59803d85f2a359cd381d0a9bc4b1dca06dd",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_cane_bar_chair": {
+   "name": "Cortado cane bar chair",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    510.9,
+    1110.1,
+    536.0
+   ],
+   "triangles": 2500,
+   "bytes": 145108,
+   "sha256": "cdace42374927c7a5681aba6f2684728f299c0afa2569535a832247c02c0c95c",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_turned_stool": {
+   "name": "Cortado turned stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    344.0,
+    458.7,
+    344.0
+   ],
+   "triangles": 6356,
+   "bytes": 241560,
+   "sha256": "2535c3644d1f700387b886389d6347a394d0db4fd34bc0146ba37dd4d2156c9c",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_turned_bar_stool": {
+   "name": "Cortado turned bar stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    380.0,
+    751.6,
+    380.0
+   ],
+   "triangles": 10416,
+   "bytes": 347004,
+   "sha256": "24048270e00225e2c0f700ebc543bf6c2acd84e37e10868f51b045d2859248b2",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_stone_stool": {
+   "name": "Cortado stone stool",
+   "group": "Seating",
+   "type": "chair",
+   "size": [
+    356.0,
+    454.1,
+    356.0
+   ],
+   "triangles": 1680,
+   "bytes": 68288,
+   "sha256": "387e9f356b6a184c6227ee05de66ec20668404dd2047d03daf497504beb410f1",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_cane_bench": {
+   "name": "Cortado cane-back bench",
+   "group": "Seating",
+   "type": "sofa",
+   "size": [
+    1600.0,
+    907.6,
+    624.5
+   ],
+   "triangles": 12052,
+   "bytes": 435072,
+   "sha256": "b3b8dddfb9cf54f7c6b988faa25227a79006f5f6d096f971154d3394f1ad758c",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_stone_table": {
+   "name": "Cortado fluted stone table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    800.0,
+    750.0,
+    800.0
+   ],
+   "triangles": 1820,
+   "bytes": 85220,
+   "sha256": "4bc6cfe7a138bf893be41e48baaff8402e58d1c022d1572aff041b81c61ad9b9",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_low_stone_table": {
+   "name": "Cortado low stone table",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    930.0,
+    350.0,
+    585.9
+   ],
+   "triangles": 1052,
+   "bytes": 62548,
+   "sha256": "f0071d3a11e1353417df996abefb689f2d22e307858eec90efc121f6796c7d28",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_ash_table": {
+   "name": "Cortado ash table for two",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    700.0,
+    750.0,
+    700.0
+   ],
+   "triangles": 6980,
+   "bytes": 232784,
+   "sha256": "f5cf01054298d3f292ce2fad6d323919165a80c3142dfed5c3ea40366be837d2",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_window_bar": {
+   "name": "Cortado window bar",
+   "group": "Tables",
+   "type": "coffee_table",
+   "size": [
+    1800.0,
+    1050.0,
+    380.0
+   ],
+   "triangles": 3388,
+   "bytes": 127324,
+   "sha256": "cdb359d6c3fdea4b738091d44a5bf19f6b88baa2de631c7f7327788d74a8b0aa",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_mesh_divider": {
+   "name": "Cortado wire mesh divider",
+   "group": "Decor",
+   "type": "box",
+   "size": [
+    1240.0,
+    1800.0,
+    400.0
+   ],
+   "triangles": 1368,
+   "bytes": 51916,
+   "sha256": "86a942ba222488c7e75028400420bce872209f6f484f34d4a73d7d0941aac533",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_planter_divider": {
+   "name": "Cortado planter with a climbing mesh",
+   "group": "Plants",
+   "type": "box",
+   "size": [
+    1271.3,
+    1800.0,
+    530.2
+   ],
+   "triangles": 5106,
+   "bytes": 160236,
+   "sha256": "e8e7b058207408d6f2705c10b0afc034b662d43b365792e3f0e9ad17dbce6a9d",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_folding_screen": {
+   "name": "Cortado folding cane screen",
+   "group": "Decor",
+   "type": "box",
+   "size": [
+    1401.3,
+    1723.0,
+    216.3
+   ],
+   "triangles": 6276,
+   "bytes": 266128,
+   "sha256": "0721b0b50837b1c394b7a4d406fab5af0fa6649be041a0955e82b03233ce382b",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_glass_rack": {
+   "name": "Cortado hanging glass rack",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    1400.0,
+    850.5,
+    360.0
+   ],
+   "triangles": 8716,
+   "bytes": 321176,
+   "sha256": "afa136594ae3295746050ce5b7830929d3c0130c49d8e97d821bae71d1124867",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling"
+  },
+  "cortado_beer_taps": {
+   "name": "Cortado five beer taps",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    660.5,
+    526.3,
+    242.0
+   ],
+   "triangles": 4858,
+   "bytes": 189652,
+   "sha256": "a849ce41123c379375f927524c8d2070745bf74b16cdd3710e3b99798c952acc",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "cortado_pour_over_stand": {
+   "name": "Cortado pour-over stand",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    620.0,
+    337.0,
+    281.9
+   ],
+   "triangles": 5060,
+   "bytes": 190124,
+   "sha256": "a013efff22d1c593c430e3d20a3f874eac1b8a99dd4a5b2a7af0585c432b01c4",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "cortado_cold_brew_tower": {
+   "name": "Cortado cold brew tower",
+   "group": "Kitchen",
+   "type": "decor",
+   "size": [
+    280.0,
+    894.0,
+    260.0
+   ],
+   "triangles": 8388,
+   "bytes": 257656,
+   "sha256": "8b227e1f21d610a3c94aaad0dd28a98b7876a5060a44eb77c14c044492e56c20",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "cortado_two_beers": {
+   "name": "Cortado two beers and nuts",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    264.0,
+    164.0,
+    211.7
+   ],
+   "triangles": 2584,
+   "bytes": 103120,
+   "sha256": "4a28bd9306b2c33f643441ac87947985e0c9836284b22fcfc875b0a9ef790f90",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "cortado_wine_rack": {
+   "name": "Cortado wine rack",
+   "group": "Storage",
+   "type": "cupboard",
+   "size": [
+    920.0,
+    1925.0,
+    320.0
+   ],
+   "triangles": 12040,
+   "bytes": 449916,
+   "sha256": "33f6bab29970bf13a4bc1ead3e888948232a95894e1f834a9d50565be669d409",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_blossom_tree": {
+   "name": "Cortado indoor blossom tree",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1298.2,
+    2356.4,
+    1501.6
+   ],
+   "triangles": 19734,
+   "bytes": 1271696,
+   "sha256": "615c9c55a5cb66f115425a3e2b87574db4b0545e2448907427584a40c8b62550",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_cat_tree": {
+   "name": "Cortado cat tree",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    771.0,
+    1566.0,
+    591.0
+   ],
+   "triangles": 5436,
+   "bytes": 233240,
+   "sha256": "476073b28fa188009bb4b2f9e910e596985b97bc834bc057f7db598da36b7fd1",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "cortado_cat_steps": {
+   "name": "Cortado cat steps for the wall",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    1640.0,
+    744.0,
+    280.0
+   ],
+   "triangles": 1324,
+   "bytes": 90128,
+   "sha256": "8501901a5fc3acac758eaefef910cfc5f1a246d06056c3e29bd4e1108ea50917",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": 1300
+  },
+  "cortado_sleeping_cat": {
+   "name": "Cortado sleeping cat",
+   "group": "Decor",
+   "type": "decor",
+   "size": [
+    371.0,
+    164.2,
+    298.2
+   ],
+   "triangles": 5124,
+   "bytes": 108004,
+   "sha256": "dcccaa03de981a9e756dc1afbb473283e50a2ce0c9ce1ac56e5235e393f3ccb5",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "rests": true
+  },
+  "cortado_cane_pendant": {
+   "name": "Cortado cane pendant",
+   "group": "Lighting",
+   "type": "decor",
+   "size": [
+    546.6,
+    907.0,
+    546.6
+   ],
+   "triangles": 4752,
+   "bytes": 210688,
+   "sha256": "a7c735880ecc0e71cc571a58841fff377e8f38fee6f8b5916a7989c0bf21326b",
+   "added": "2026-12-31",
+   "tags": [
+    "Cafe",
+    "Cortado"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "hangs": "ceiling",
+   "lampWatts": 20
+  }
+ }
+}

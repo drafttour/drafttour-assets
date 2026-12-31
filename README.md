@@ -17,6 +17,7 @@ Models and materials for [DraftTour](https://github.com/orcamedia/drafttour), be
 | [coastal](coastal) | 26 | Lagoon: light coastal furniture in honey-coloured wood, cane and rattan, with lamps, a bathroom and a beach pavilion, made for DraftTour | [CC0 1.0](coastal/LICENCE.md) |
 | [kids](kids) | 30 | Pebble: children's rooms in pale birch, white and soft colours, with a cot, beds, storage, a desk, toys and lamps, made for DraftTour | [CC0 1.0](kids/LICENCE.md) |
 | [cafe](cafe) | 36 | Crema: cafes and restaurants in brown oak, bottle green, cognac leather, brass and terrazzo, with a counter, tables, wall seats, lamps and a terrace, made for DraftTour | [CC0 1.0](cafe/LICENCE.md) |
+| [coffee-bar](coffee-bar) | 24 | Cortado: coffee bars, taprooms and cat cafes in pale ash, cane, travertine, black steel and clay, with bar chairs, stone tables, dividers, beer taps, a blossom tree and things for cats, made for DraftTour | [CC0 1.0](coffee-bar/LICENCE.md) |
 
 ![The 34 models of the poly-haven library](poly-haven/preview.webp)
 
@@ -53,6 +54,10 @@ This one is `kids/pebble_house_bed` and so on. Its wood, most of its green cloth
 ![The 36 models of the cafe library](cafe/preview.webp)
 
 This one is `cafe/crema_service_counter` and so on. Its wood and its leather follow a palette; its green and the other painted parts stay as they are, unless a piece is given colours of its own. The counters and the pastry case stand in one row, and the espresso machine, the grinders and the till are turned around to face the person behind them. The cases have a frame and no glass.
+
+![The 24 models of the coffee-bar library](coffee-bar/preview.webp)
+
+This one is `coffee-bar/cortado_cane_bar_chair` and so on. Its wood and its cushions follow a palette; its stone, steel and painted parts stay as they are, unless a piece is given colours of its own. It goes with the counters of `cafe`: the bar chair, the bar stool and the pieces for the bar fit a counter 1050 mm high. Glass is a pale solid colour.
 
 ## How a library is laid out
 

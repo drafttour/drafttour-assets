@@ -29,6 +29,13 @@
    "models": 26,
    "bytes": 4769640
   },
+  "coffee-bar": {
+   "name": "Cortado",
+   "about": "Coffee bars, taprooms and cat cafes: pale ash, cane, travertine, black steel and clay, for the bar, the tables, between the tables and for the cats",
+   "licence": "CC0 1.0",
+   "models": 24,
+   "bytes": 5792308
+  },
   "contemporary": {
    "name": "Onyx",
    "about": "Dark contemporary: low deep seating, marble and dark stone, smoked oak, black metal and bronze, for every room",
