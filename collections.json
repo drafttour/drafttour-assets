@@ -71,6 +71,13 @@
    "models": 30,
    "bytes": 5311984
   },
+  "maldives": {
+   "name": "Maldives",
+   "about": "Trees and shrubs of the islands: coconut palms, screwpine and sea lettuce for gardens, beaches and streets",
+   "licence": "CC0 1.0",
+   "models": 6,
+   "bytes": 3051608
+  },
   "mid-century": {
    "name": "Orbit",
    "about": "Mid-century modern: walnut on tapered legs, ochre tweed, teal and brass, for every room",

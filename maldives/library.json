@@ -1,0 +1,185 @@
+{
+ "format": 1,
+ "name": "Maldives",
+ "about": "Trees and shrubs of the islands: coconut palms, screwpine and sea lettuce for gardens, beaches and streets",
+ "licence": "CC0 1.0",
+ "models": {
+  "maldives_coconut_palm": {
+   "name": "Coconut palm",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    8268.0,
+    12090.2,
+    8519.9
+   ],
+   "triangles": 8404,
+   "bytes": 571320,
+   "sha256": "403e0a843ce0efa4abdf0ce945be3012d4a809e9955bab4a8de1ed637377c878",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -418,
+     200,
+     260
+    ]
+   ]
+  },
+  "maldives_leaning_palm": {
+   "name": "Coconut palm, leaning",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    9290.9,
+    10214.9,
+    7983.2
+   ],
+   "triangles": 8270,
+   "bytes": 560820,
+   "sha256": "85487adca28d429a5af431a6dafa8d914553debbfd893137c8767134cc28403d",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -4385,
+     30,
+     290
+    ]
+   ]
+  },
+  "maldives_young_palm": {
+   "name": "Coconut palm, young",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    6002.3,
+    3567.8,
+    6185.2
+   ],
+   "triangles": 4236,
+   "bytes": 353116,
+   "sha256": "bdb2a7d45e7e3670f7d0e9cd4d1cdf952c315fa7cb521aafc449018acbf89638",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -191,
+     161,
+     220
+    ]
+   ]
+  },
+  "maldives_palm_group": {
+   "name": "Coconut palms, group of three",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    12100.5,
+    12030.6,
+    11399.5
+   ],
+   "triangles": 11946,
+   "bytes": 724148,
+   "sha256": "3ae04a65e1644ca0aa51f97e0cf34d67f80da14dfbf767bfdd86beb0082d86c1",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -780,
+     -879,
+     260
+    ],
+    [
+     170,
+     -1079,
+     260
+    ],
+    [
+     -230,
+     -179,
+     260
+    ]
+   ]
+  },
+  "maldives_screwpine": {
+   "name": "Screwpine",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    6218.8,
+    5184.9,
+    5632.0
+   ],
+   "triangles": 8608,
+   "bytes": 345372,
+   "sha256": "6a0bc0d184605003215080f8888e506f10a6b12714da79491eeed0c8ebd6c467",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -624,
+     390,
+     620
+    ]
+   ]
+  },
+  "maldives_sea_lettuce": {
+   "name": "Sea lettuce bush",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    2574.0,
+    1533.4,
+    2335.7
+   ],
+   "triangles": 10188,
+   "bytes": 496832,
+   "sha256": "b4c893514ca021b60f86edd91bfe80b3342eb0c25ab14e4cb39fe98c6bdb09bf",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  }
+ }
+}

@@ -18,6 +18,7 @@ Models and materials for [DraftTour](https://github.com/orcamedia/drafttour), be
 | [kids](kids) | 30 | Pebble: children's rooms in pale birch, white and soft colours, with a cot, beds, storage, a desk, toys and lamps, made for DraftTour | [CC0 1.0](kids/LICENCE.md) |
 | [cafe](cafe) | 36 | Crema: cafes and restaurants in brown oak, bottle green, cognac leather, brass and terrazzo, with a counter, tables, wall seats, lamps and a terrace, made for DraftTour | [CC0 1.0](cafe/LICENCE.md) |
 | [coffee-bar](coffee-bar) | 24 | Cortado: coffee bars, taprooms and cat cafes in pale ash, cane, travertine, black steel and clay, with bar chairs, stone tables, dividers, beer taps, a blossom tree and things for cats, made for DraftTour | [CC0 1.0](coffee-bar/LICENCE.md) |
+| [maldives](maldives) | 6 | Maldives: trees and shrubs of the islands, with coconut palms, a screwpine on its stilts and a sea lettuce bush, made for DraftTour | [CC0 1.0](maldives/LICENCE.md) |
 
 ![The 34 models of the poly-haven library](poly-haven/preview.webp)
 
@@ -58,6 +59,10 @@ This one is `cafe/crema_service_counter` and so on. Its wood and its leather fol
 ![The 24 models of the coffee-bar library](coffee-bar/preview.webp)
 
 This one is `coffee-bar/cortado_cane_bar_chair` and so on. Its wood and its cushions follow a palette; its stone, steel and painted parts stay as they are, unless a piece is given colours of its own. It goes with the counters of `cafe`: the bar chair, the bar stool and the pieces for the bar fit a counter 1050 mm high. Glass is a pale solid colour.
+
+![The 6 models of the maldives library](maldives/preview.webp)
+
+This one is `maldives/maldives_coconut_palm` and so on. The trees are full size, up to 12 m high, and stand in a garden or on a beach. Visitors walk under the leaves and around the trunk; an older DraftTour keeps them out from under the whole tree. Its colours do not follow a palette.
 
 ## How a library is laid out
 
