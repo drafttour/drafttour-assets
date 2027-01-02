@@ -24,3 +24,6 @@ Every model here, where it comes from, who made it and its licence.
 | Sea hibiscus | `models/maldives_sea_hibiscus.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Sea lettuce bush | `models/maldives_sea_lettuce.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
 | Sea lettuce hedge | `models/maldives_sea_lettuce_hedge.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
+| Yam (taro) | `models/maldives_yam.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
+| Yam (taro), planted patch | `models/maldives_yam_patch.glb` | Made for DraftTour | DraftTour | CC0 1.0 |
+| Yam, giant (swamp taro) | `models/maldives_yam_giant.glb` | Made for DraftTour | DraftTour | CC0 1.0 |

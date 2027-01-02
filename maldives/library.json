@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Maldives",
- "about": "Trees and shrubs of the islands: palms, banyan, sea almond, breadfruit, bananas, frangipani and bougainvillea for gardens, beaches and streets",
+ "about": "Trees and shrubs of the islands: palms, banyan, sea almond, breadfruit, bananas, yam, frangipani and bougainvillea for gardens, beaches and streets",
  "licence": "CC0 1.0",
  "models": {
   "maldives_coconut_palm": {
@@ -617,6 +617,79 @@
      70,
      -136,
      200
+    ]
+   ]
+  },
+  "maldives_yam": {
+   "name": "Yam (taro)",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1092.1,
+    1141.8,
+    1342.2
+   ],
+   "triangles": 2708,
+   "bytes": 148812,
+   "sha256": "9d2cbadb3f3d899a286c7bc559414231186e2acf6b7be743fc6e33c1c2054882",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "maldives_yam_patch": {
+   "name": "Yam (taro), planted patch",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    3093.5,
+    1068.2,
+    1924.0
+   ],
+   "triangles": 11648,
+   "bytes": 430000,
+   "sha256": "98005fdbb2cc6480caaf9cc996a5783ef90d1daa6e5bfd793fdcbabb210526dd",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "maldives_yam_giant": {
+   "name": "Yam, giant (swamp taro)",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    2601.2,
+    2511.9,
+    2810.3
+   ],
+   "triangles": 2708,
+   "bytes": 148808,
+   "sha256": "c808bf09c1c6c45a6642b5fb970c50fc902015314b35d2ba9d9c2152a9550665",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -70,
+     -94,
+     300
     ]
    ]
   }
