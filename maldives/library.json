@@ -430,9 +430,9 @@
     3789.7,
     3737.1
    ],
-   "triangles": 2966,
-   "bytes": 128244,
-   "sha256": "dfbe93b4825f849c08edfd3bfcfc914308b5cdc41eae396b37e1f65ce161f93a",
+   "triangles": 5988,
+   "bytes": 236128,
+   "sha256": "395b3d74eafa4c7245d7647e0c04cae08f12159ea4b3ed233cc256d132529ad0",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -464,9 +464,9 @@
     4275.3,
     4093.5
    ],
-   "triangles": 5642,
-   "bytes": 231004,
-   "sha256": "acc01552c434d47b5483d491f27983b793538a02177cfc7326ea40e08b798adb",
+   "triangles": 8664,
+   "bytes": 338888,
+   "sha256": "70946f51beb7b819061dd7209ae22a982621ec85f3b1c9f9b9a7615eed055da4",
    "added": "2027-01-01",
    "tags": [
     "Garden",
