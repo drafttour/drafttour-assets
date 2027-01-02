@@ -192,7 +192,7 @@
    ],
    "triangles": 10244,
    "bytes": 514192,
-   "sha256": "59ee3b5831c5118422389ee8b12b2c5ef20211cca4e4a4d314046ef9e959fc03",
+   "sha256": "707ca6d4caa84966bf40f32c5d9d2618561be74867015363dade16484f94946e",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -237,13 +237,13 @@
    "group": "Plants",
    "type": "plant",
    "size": [
-    6127.1,
+    5997.0,
     10883.4,
-    5755.3
+    5610.1
    ],
    "triangles": 11670,
-   "bytes": 878020,
-   "sha256": "6aa5eb5106589d9feeb9ac2207c2c26b7cd7b51c8459ff1f7b81c117349474e7",
+   "bytes": 878024,
+   "sha256": "4084e951269f9d2cb2426f0ba569346efd8265ab214fe81652af1d72f727ab2f",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -255,8 +255,8 @@
    "by": "DraftTour",
    "posts": [
     [
-     -90,
-     -177,
+     -59,
+     -186,
      255
     ]
    ]
@@ -266,13 +266,13 @@
    "group": "Plants",
    "type": "plant",
    "size": [
-    5351.0,
-    3136.3,
-    5294.2
+    5321.2,
+    3133.6,
+    5321.8
    ],
-   "triangles": 11100,
-   "bytes": 631056,
-   "sha256": "e8f05599b865ba4f961851eaa7b498e8965952735cef7c6a72e57f53cd800641",
+   "triangles": 11520,
+   "bytes": 651496,
+   "sha256": "863825c403ae108d61475e1e8eb803c1745df7f54bf1ea47b0b9e2bd49d051a4",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -284,8 +284,8 @@
    "by": "DraftTour",
    "posts": [
     [
-     17,
-     32,
+     -9,
+     42,
      225
     ]
    ]
@@ -295,13 +295,13 @@
    "group": "Plants",
    "type": "plant",
    "size": [
-    6685.6,
-    5567.2,
-    6468.2
+    6485.0,
+    5584.5,
+    6285.7
    ],
-   "triangles": 11118,
-   "bytes": 683820,
-   "sha256": "0b7698e6f39c6133ff310cea09ee061aab99c44773ee972b41f2079611fcd1f8",
+   "triangles": 11346,
+   "bytes": 694916,
+   "sha256": "7cb8b619682961e34be389654ba2b586655f6f744382fce9dacadf65ffa2a677",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -313,8 +313,8 @@
    "by": "DraftTour",
    "posts": [
     [
-     52,
-     -40,
+     26,
+     -99,
      225
     ]
    ]
@@ -324,13 +324,13 @@
    "group": "Plants",
    "type": "plant",
    "size": [
-    8320.6,
-    9605.6,
-    8225.7
+    7754.3,
+    9358.2,
+    7814.1
    ],
-   "triangles": 11532,
-   "bytes": 600712,
-   "sha256": "54cb3ab4206ce026be87c6cf768c7956c4ee57f93932751b5e08ab2b85428558",
+   "triangles": 11652,
+   "bytes": 606556,
+   "sha256": "89714ba53d8a2738eebb4ba435f952df3e1ae3802218ce0acbe63c5d4cad793e",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -342,8 +342,8 @@
    "by": "DraftTour",
    "posts": [
     [
-     -127,
-     -98,
+     -253,
+     53,
      360
     ]
    ]
@@ -357,9 +357,9 @@
     8151.0,
     7706.4
    ],
-   "triangles": 10704,
-   "bytes": 625216,
-   "sha256": "818f585f30422e475449d983c914ed338605624b4c991f8768d1251add519796",
+   "triangles": 11946,
+   "bytes": 685660,
+   "sha256": "457dc4da0549422a611e85ca9da092214b12cbe293aacca4c2df95f80da3d2fb",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -382,13 +382,13 @@
    "group": "Plants",
    "type": "plant",
    "size": [
-    13185.8,
-    9295.2,
-    12739.9
+    12798.8,
+    9385.3,
+    12469.8
    ],
    "triangles": 11862,
    "bytes": 853380,
-   "sha256": "dd3e899f49510dd8d6f7f649ce4bab424d4e529a39c5c1b9fa933ef0db87baa4",
+   "sha256": "fa4dc2584c929250426f5cb2110d95580e1ff9988720768785d4b9bcb2f0e970",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -400,23 +400,23 @@
    "by": "DraftTour",
    "posts": [
     [
-     65,
-     -132,
+     54,
+     -287,
      950
     ],
     [
-     2919,
-     -256,
+     2908,
+     -411,
      140
     ],
     [
-     -782,
-     -2694,
+     -793,
+     -2849,
      140
     ],
     [
-     -2232,
-     1457,
+     -2243,
+     1302,
      140
     ]
    ]
@@ -513,9 +513,9 @@
     3255.0,
     3643.9
    ],
-   "triangles": 5244,
-   "bytes": 370880,
-   "sha256": "ff3028e39e7611908bca06c23a7723f02961fc80bd60314e6d0f37df7678262d",
+   "triangles": 5676,
+   "bytes": 391908,
+   "sha256": "a85b20d48f8fe53eee45b97666e5a840002f9b42413348381a040ddf9aeac86b",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -542,9 +542,9 @@
     2715.5,
     2731.8
    ],
-   "triangles": 5244,
-   "bytes": 370884,
-   "sha256": "60db283791bbbeb2f7ded6226512de78f41758d8e9e7c87b9378fcaabf45b861",
+   "triangles": 5676,
+   "bytes": 391908,
+   "sha256": "09c84cdefc3f9cfc9f2e949c647500bd5b7aa72483e549bfc227781e28b64dbb",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -567,13 +567,13 @@
    "group": "Plants",
    "type": "plant",
    "size": [
-    2574.3,
-    1651.9,
-    2510.1
+    2642.8,
+    1595.9,
+    2399.7
    ],
    "triangles": 11801,
-   "bytes": 883608,
-   "sha256": "1344cf4f08f05b0c63264d21a1d410bb7f5a72631b8341fd175d34c07370e667",
+   "bytes": 883592,
+   "sha256": "82d618a270879f59992d569a9aad971b97f42f23197be5e9798e16bfeeb31147",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -585,8 +585,8 @@
    "by": "DraftTour",
    "posts": [
     [
-     -85,
-     -14,
+     -11,
+     -9,
      500
     ]
    ]
@@ -596,13 +596,13 @@
    "group": "Plants",
    "type": "plant",
    "size": [
-    3133.6,
-    2852.4,
-    603.0
+    3011.2,
+    2805.7,
+    546.2
    ],
-   "triangles": 9313,
-   "bytes": 749332,
-   "sha256": "d77d8c35f0fe395f358972f4b97ae875209a5a931fd18677af170e80f4b5f4c8",
+   "triangles": 9208,
+   "bytes": 742132,
+   "sha256": "cecb2d20da1360aebd09bd9c41479d04fefec80999ecdca99ae42eba39f3b117",
    "added": "2027-01-01",
    "tags": [
     "Garden",
@@ -614,7 +614,7 @@
    "by": "DraftTour",
    "posts": [
     [
-     100,
+     70,
      -136,
      200
     ]
