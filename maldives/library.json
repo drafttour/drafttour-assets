@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Maldives",
- "about": "Trees and shrubs of the islands: coconut palms, screwpine and sea lettuce for gardens, beaches and streets",
+ "about": "Trees and shrubs of the islands: palms, banyan, sea almond, breadfruit, bananas, yam, frangipani and bougainvillea for gardens, beaches and streets",
  "licence": "CC0 1.0",
  "models": {
   "maldives_coconut_palm": {
@@ -180,6 +180,518 @@
    "licence": "CC0 1.0. An original design, made for DraftTour.",
    "source": "Made for DraftTour",
    "by": "DraftTour"
+  },
+  "maldives_sea_lettuce_hedge": {
+   "name": "Sea lettuce hedge",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    2523.8,
+    1251.9,
+    1194.3
+   ],
+   "triangles": 10244,
+   "bytes": 514192,
+   "sha256": "707ca6d4caa84966bf40f32c5d9d2618561be74867015363dade16484f94946e",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "maldives_screwpine_young": {
+   "name": "Screwpine, young",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    2481.2,
+    1558.5,
+    2307.8
+   ],
+   "triangles": 1984,
+   "bytes": 111340,
+   "sha256": "690426c8564fb1f6708f9f3e08ee7d8208f1c5027145f0cf1c833e1886a5d89a",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -43,
+     -27,
+     360
+    ]
+   ]
+  },
+  "maldives_ironwood": {
+   "name": "Ironwood",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    5997.0,
+    10883.4,
+    5610.1
+   ],
+   "triangles": 11670,
+   "bytes": 878024,
+   "sha256": "4084e951269f9d2cb2426f0ba569346efd8265ab214fe81652af1d72f727ab2f",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -59,
+     -186,
+     255
+    ]
+   ]
+  },
+  "maldives_octopus_bush": {
+   "name": "Octopus bush",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    5321.2,
+    3133.6,
+    5321.8
+   ],
+   "triangles": 11520,
+   "bytes": 651496,
+   "sha256": "863825c403ae108d61475e1e8eb803c1745df7f54bf1ea47b0b9e2bd49d051a4",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -9,
+     42,
+     225
+    ]
+   ]
+  },
+  "maldives_sea_hibiscus": {
+   "name": "Sea hibiscus",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    6485.0,
+    5584.5,
+    6285.7
+   ],
+   "triangles": 11346,
+   "bytes": 694916,
+   "sha256": "7cb8b619682961e34be389654ba2b586655f6f744382fce9dacadf65ffa2a677",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     26,
+     -99,
+     225
+    ]
+   ]
+  },
+  "maldives_breadfruit": {
+   "name": "Breadfruit tree",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    7754.3,
+    9358.2,
+    7814.1
+   ],
+   "triangles": 11652,
+   "bytes": 606556,
+   "sha256": "89714ba53d8a2738eebb4ba435f952df3e1ae3802218ce0acbe63c5d4cad793e",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -253,
+     53,
+     360
+    ]
+   ]
+  },
+  "maldives_sea_almond": {
+   "name": "Sea almond",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    7454.3,
+    8151.0,
+    7706.4
+   ],
+   "triangles": 11946,
+   "bytes": 685660,
+   "sha256": "457dc4da0549422a611e85ca9da092214b12cbe293aacca4c2df95f80da3d2fb",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -170,
+     117,
+     300
+    ]
+   ]
+  },
+  "maldives_banyan": {
+   "name": "Banyan",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    12798.8,
+    9385.3,
+    12469.8
+   ],
+   "triangles": 11862,
+   "bytes": 853380,
+   "sha256": "fa4dc2584c929250426f5cb2110d95580e1ff9988720768785d4b9bcb2f0e970",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     54,
+     -287,
+     950
+    ],
+    [
+     2908,
+     -411,
+     140
+    ],
+    [
+     -793,
+     -2849,
+     140
+    ],
+    [
+     -2243,
+     1302,
+     140
+    ]
+   ]
+  },
+  "maldives_banana": {
+   "name": "Banana plant",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    3998.1,
+    3885.6,
+    3631.2
+   ],
+   "triangles": 6608,
+   "bytes": 241000,
+   "sha256": "b67ede9d804230f7883a75c0cc2414a429191762080e80729717deb55ef3fee6",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -79,
+     2,
+     150
+    ],
+    [
+     261,
+     -198,
+     150
+    ]
+   ]
+  },
+  "maldives_banana_group": {
+   "name": "Banana plants, group",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    4984.4,
+    4204.2,
+    4225.1
+   ],
+   "triangles": 10216,
+   "bytes": 353192,
+   "sha256": "32a3ebe1c0c618a9544a1d11ff7a8527f1615b9138ad8e16a95842a49cbf0e64",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -651,
+     -142,
+     150
+    ],
+    [
+     499,
+     -292,
+     150
+    ],
+    [
+     -1,
+     558,
+     150
+    ],
+    [
+     -851,
+     508,
+     150
+    ],
+    [
+     849,
+     358,
+     150
+    ]
+   ]
+  },
+  "maldives_frangipani": {
+   "name": "Frangipani, white",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    3603.7,
+    3255.0,
+    3643.9
+   ],
+   "triangles": 5676,
+   "bytes": 391908,
+   "sha256": "a85b20d48f8fe53eee45b97666e5a840002f9b42413348381a040ddf9aeac86b",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -39,
+     185,
+     150
+    ]
+   ]
+  },
+  "maldives_frangipani_pink": {
+   "name": "Frangipani, pink",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    2541.6,
+    2715.5,
+    2731.8
+   ],
+   "triangles": 5676,
+   "bytes": 391908,
+   "sha256": "09c84cdefc3f9cfc9f2e949c647500bd5b7aa72483e549bfc227781e28b64dbb",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -270,
+     137,
+     150
+    ]
+   ]
+  },
+  "maldives_bougainvillea": {
+   "name": "Bougainvillea bush",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    2642.8,
+    1595.9,
+    2399.7
+   ],
+   "triangles": 11801,
+   "bytes": 883592,
+   "sha256": "82d618a270879f59992d569a9aad971b97f42f23197be5e9798e16bfeeb31147",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -11,
+     -9,
+     500
+    ]
+   ]
+  },
+  "maldives_bougainvillea_wall": {
+   "name": "Bougainvillea on a wall",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    3011.2,
+    2805.7,
+    546.2
+   ],
+   "triangles": 9208,
+   "bytes": 742132,
+   "sha256": "cecb2d20da1360aebd09bd9c41479d04fefec80999ecdca99ae42eba39f3b117",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     70,
+     -136,
+     200
+    ]
+   ]
+  },
+  "maldives_yam": {
+   "name": "Yam (taro)",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    1092.1,
+    1141.8,
+    1342.2
+   ],
+   "triangles": 2708,
+   "bytes": 148812,
+   "sha256": "9d2cbadb3f3d899a286c7bc559414231186e2acf6b7be743fc6e33c1c2054882",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "maldives_yam_patch": {
+   "name": "Yam (taro), planted patch",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    3093.5,
+    1068.2,
+    1924.0
+   ],
+   "triangles": 11648,
+   "bytes": 430000,
+   "sha256": "98005fdbb2cc6480caaf9cc996a5783ef90d1daa6e5bfd793fdcbabb210526dd",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour"
+  },
+  "maldives_yam_giant": {
+   "name": "Yam, giant (swamp taro)",
+   "group": "Plants",
+   "type": "plant",
+   "size": [
+    2601.2,
+    2511.9,
+    2810.3
+   ],
+   "triangles": 2708,
+   "bytes": 148808,
+   "sha256": "c808bf09c1c6c45a6642b5fb970c50fc902015314b35d2ba9d9c2152a9550665",
+   "added": "2027-01-01",
+   "tags": [
+    "Garden",
+    "Maldives"
+   ],
+   "supplier": "DraftTour",
+   "licence": "CC0 1.0. An original design, made for DraftTour.",
+   "source": "Made for DraftTour",
+   "by": "DraftTour",
+   "posts": [
+    [
+     -70,
+     -94,
+     300
+    ]
+   ]
   }
  }
 }
